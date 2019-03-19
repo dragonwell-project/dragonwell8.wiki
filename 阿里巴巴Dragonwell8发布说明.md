@@ -1,4 +1,4 @@
-# Dragonwell 8.0
+# Dragonwell 8.0-preview
 ## 特性
 ### 垃圾回收
 - 使用CMS (-XX:+UseConcMarkSweep) 作为默认GC策略。
