@@ -1,5 +1,5 @@
 # Dragonwell 8.0
-## 1, 特性
+## 特性
 ### 垃圾回收
 - 使用CMS (-XX:+UseConcMarkSweep) 作为默认GC策略。
 ### JFR (Java Flight Recorder)
@@ -14,6 +14,6 @@
 - 增加参数CompilationWarmUpRecording启用JWarmUp的记录模式，在指定的时间后，JVM会生成JWarmUp profile，包含JVM中的已加载类及热点方法。
 - 增加参数CompilationWarmUp启用JWarmUp的预热编译模式，根据指定的JWarmUp profile加载之前记录的热点方法，通过API可以通知JVM预热编译热点方法。
 - JDK中提供com.alibaba.jwarmup.JWarmUp类，应用可以使用该JAVA API控制JWarmUp，例如通知JVM开始WarmUp编译，检查编译情况，通知JVM退优化预热编译的方法。
-## 2, 问题修复
+## 问题修复
 - D13711 修复了在旧版本Linux上面DNS反解过慢的bug。
 - 修正在gc打印时的metaspace的显示错误，原本的gc打印不会在一次Full GC之后显示metaspace的改变。
