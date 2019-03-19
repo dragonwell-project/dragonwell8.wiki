@@ -80,7 +80,7 @@ The flag will print the histogram of the young generation after a ParNew GC. It 
 The flag will print the details of the ParNew GC phase. It helps user to find the problem of long GC pause time. This flag could be enabled by `jinfo`:
 ```
 jinfo -flag +PrintGCRootsTraceTime <pid> // turn on the flag
-jinfo -flag +PrintGCRootsTraceTime <pid> // turn off the flag
+jinfo -flag -PrintGCRootsTraceTime <pid> // turn off the flag
 ```
 4. Fixed incorrect metaspace usage after full GC
 Metaspace usage in the GC log are not correctly updated after a full GC. This issue has been fixed in Alibaba Dragonwell.
