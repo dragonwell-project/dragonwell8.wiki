@@ -86,7 +86,7 @@ jinfo -flag +PrintYoungGenHistoAfterParNewGC <pid>
 这个参数会打印一次ParNewGC的具体耗时，类似于G1的gclog显示，这个参数主要用于用户排查时间较长的gc暂停时间。该参数可以通过jinfo动态打开关闭:
 ```
 jinfo -flag +PrintGCRootsTraceTime <pid> // turn on the flag
-jinfo -flag +PrintGCRootsTraceTime <pid> // turn off the flag
+jinfo -flag -PrintGCRootsTraceTime <pid> // turn off the flag
 ```
 修正GC日志中metaspace数值显示错误
 原先GC日志中在每次Full GC之后显示metaspace数值可能是错误的，Alibaba Dragonwell修复了这个问题
@@ -96,7 +96,7 @@ jinfo -flag +PrintGCRootsTraceTime <pid> // turn off the flag
 
 该参数可以通过jinfo动态修改:
 ```
-// print the allocation stack of the 1M array
+// print the allocation stack if more than 1M array allocated
 jinfo -flag ArrayAllocationWarningSize=1048576 <pid>
 // back to default value(512M)
 jinfo -flag ArrayAllocationWarningSize=536870912 <pid>
