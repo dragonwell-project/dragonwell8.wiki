@@ -1,4 +1,4 @@
-Welcome to the dragonwell8 wiki!
+Welcome to the Alibaba Dragonwell8 wiki!
 
 [[/images/dragonwell_std_txt_horiz.png|Dragonwell Logo]]
 
