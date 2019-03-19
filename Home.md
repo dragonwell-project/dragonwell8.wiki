@@ -1,5 +1,7 @@
 Welcome to the dragonwell8 wiki!
 
+[[/images/dragonwell_std_txt_horiz.png|Dragonwell Logo]]
+
 Alibaba Dragonwell8 Documentation:
 - [Alibaba Dragonwell8 User Guide](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-User-Guide)
 - [Alibaba Dragonwell8 FAQ](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-FAQ)
