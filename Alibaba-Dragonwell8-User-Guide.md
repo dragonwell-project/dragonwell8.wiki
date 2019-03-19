@@ -29,6 +29,8 @@ To enable Alibaba Dragonwell JDK for your application, simply set `JAVA_HOME` to
 # JWarmup
 The rationale in JWarmup is to record profiling data in a "previous run" including hot compiled methods, ordering of class initialization, etc.  In a later "normal run", the JVM would eagerly load and resolve these classes based on the recorded profiling data, and proactively use C2 to compile the related methods.
 
+[[/images/jwarmup_flow.png|JWarmUp flow]]
+
 The typical usage is showed as above:
 - In beta stage,  the profiling data is recorded and stored into a file on disk with the generated loads.
 - In production stage, JVM proactively loads, resolves related classes and compiles the hot methods 
