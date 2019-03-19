@@ -1,1 +1,19 @@
-0-
+# Dragonwell 8.0
+## 1, 特性
+### 垃圾回收
+- 使用CMS (-XX:+UseConcMarkSweep) 作为默认GC策略。
+### JFR (Java Flight Recorder)
+- 从JDK11中backport到了Dragonwell-8版本中
+- 添加了EnbleJFR命令行选项，默认关闭，用于彻底隔离JFR相关逻辑，只有添加-XX:+EnableJFR到JVM命令行才可以使用JFR特性。
+### Serviceability支持
+- jmap的dump子命令支持“mini”选项，可以在做heapdump时忽略掉原始类型数组的内容，详情请参考jmap工具的帮助信息。
+- 增加参数PrintYoungGenHistoAfterParNewGC用于打印一次ParNew GC之后young区对象的histogram。该参数可以用jinfo动态打开
+- 增加参数PrintGCRootsTraceTime用于打印一次ParNew GC的具体耗时，主要用于排查长的ygc问题。该参数可以用jinfo动态打开关闭
+- 增加了参数ArrayAllocationWarningSize，默认值为512M。当分配的对象大小超过该值的时候，标准输出里会显示分配的堆栈。该参数可以通过jinfo动态修改
+### JWarmUp
+- 增加参数CompilationWarmUpRecording启用JWarmUp的记录模式，在指定的时间后，JVM会生成JWarmUp profile，包含JVM中的已加载类及热点方法。
+- 增加参数CompilationWarmUp启用JWarmUp的预热编译模式，根据指定的JWarmUp profile加载之前记录的热点方法，通过API可以通知JVM预热编译热点方法。
+- JDK中提供com.alibaba.jwarmup.JWarmUp类，应用可以使用该JAVA API控制JWarmUp，例如通知JVM开始WarmUp编译，检查编译情况，通知JVM退优化预热编译的方法。
+## 2, 问题修复
+- D13711 修复了在旧版本Linux上面DNS反解过慢的bug。
+- 修正在gc打印时的metaspace的显示错误，原本的gc打印不会在一次Full GC之后显示metaspace的改变。
