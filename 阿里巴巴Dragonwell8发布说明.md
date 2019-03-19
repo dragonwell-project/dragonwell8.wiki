@@ -1,4 +1,9 @@
 # Dragonwell 8.0-preview
+```
+openjdk version "1.8.0_202"
+OpenJDK Runtime Environment (Dragonwell 8.0-preview) (build 1.8.0_202-b27)
+OpenJDK 64-Bit Server VM (Dragonwell 8.0-preview) (build 25.202-b27, mixed mode)
+```
 ## 特性
 ### 垃圾回收
 - 使用CMS (-XX:+UseConcMarkSweep) 作为默认GC策略。
