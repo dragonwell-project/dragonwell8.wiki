@@ -48,13 +48,13 @@ The typical usage is showed as above:
 > Caveats: The warmup model does not support tiered compilation for now.
 
 3. Trigger compilation at appropriate time
-After all necessary initialization work of your application is done, call the following API to notify JVM:
+after all necessary initialization work of your application is done, call the following API to notify JVM:
 `com.alibaba.jwarmup.JWarmUp.notifyApplicationStartUpIsDone()`
 After that, the methods will be compiled by JVM proactively. 
 
 
 # Java Flight Recorder
-Java Flight Recorder (JFR) is a tool to collect diagnostic and profiling data for Java applications. It is closely integrated into JVM and its performance overhead is minimal. The overhead is minimal if the default JFR config (`-XX:+EnableJFR`) is enabled.
+Java Flight Recorder (JFR) is a tool to collect diagnostic and profiling data for Java applications. It is closely integrated into JVM and its performance overhead is minimal. The overhead is negligible if the default JFR config (`-XX:+EnableJFR`) is enabled.
 
 In Alibaba Dragonwell, an option called "EnableJFR" is used to enable/disable the JFR feature. It's disabled by default. To enable JFR, you may start java with "-XX:+EnableJFR".  For example:
 `java -XX:+EnableJFR -XX:StartFlightRecording=duration=1m,filename=rec.jfr MyApp`
@@ -62,7 +62,7 @@ In Alibaba Dragonwell, an option called "EnableJFR" is used to enable/disable th
 When running the JTreg test, please add the extra option `-vmoption:-XX:+EnableJFR`. Otherwise the test case will not run correctly. Here is an example of running JFR JTreg test:
 `make test JTREG_TEST_EXTRA_OPTIONS=-vmoption:-XX:+EnableJFR TEST=jdk_jfr`
 
-Java Mission Control (JMC) is the GUI to analyze JFR results. Please use JMC version 7.0 or later version to open the JFR record file. Currently, you may not use JMC to control JFR. But it will be supported in the future.
+Java Mission Control (JMC) is the GUI to analyze JFR results. Please use JMC version 7.0 or later version to open the JFR record file. Currently, you can not use JMC to control JFR. But it will be supported in the future.
 More details on JFR and JMC are available on the Oracle website.
 
 # Serviceability
@@ -77,18 +77,18 @@ The flag will print the histogram of the young generation after a ParNew GC. It 
 `jinfo -flag +PrintYoungGenHistoAfterParNewGC <PID>`
 
 3. `-XX:+PrintGCRootsTraceTime`
-The flag from this patch will print the details of the ParNew GC phase like G1GC. It helps user to find the problem of long GC pause time. This flag is supported in `jinfo`:
+The flag will print the details of the ParNew GC phase. It helps user to find the problem of long GC pause time. This flag could be enabled by `jinfo`:
 ```
 jinfo -flag +PrintGCRootsTraceTime <pid> // turn on the flag
 jinfo -flag +PrintGCRootsTraceTime <pid> // turn off the flag
 ```
-4. Fixed incorrect metaspace figures after full GC
-Metaspace figures in the GC log are not correctly updated after a full GC. This issue is fixed in Alibaba Dragonwell.
+4. Fixed incorrect metaspace usage after full GC
+Metaspace usage in the GC log are not correctly updated after a full GC. This issue has been fixed in Alibaba Dragonwell.
 
 5. -XX:ArrayAllocationWarningSize=<size>
-The flag will print the calling stack of an array allocation if the allocation size is greater than the ArrayAllocationWarningSize. The default value of this flag is 512M, this flag is supported in jinfo:
+The flag will print the calling stack of an array allocation if the allocation size is greater than the ArrayAllocationWarningSize. The default value is 512M, this flag could be enabled by jinfo:
 ```
-// print the allocation stack of the 1M array
+// print the allocation stack if more than 1M array allocated.
 jinfo -flag ArrayAllocationWarningSize=1048576 <pid>
 // back to default value(512M)
 jinfo -flag ArrayAllocationWarningSize=536870912 <pid>
