@@ -95,4 +95,6 @@ jinfo -flag ArrayAllocationWarningSize=536870912 <pid>
 # Support
 Please take a look at Alibaba Dragonwell FAQ for support.
 Or send mail to dragonwell_use@googlegroups.com for more help.
-Or you may scan QR code below with DingTalk to join the group chat
+Or you may scan QR code below with DingTalk to join the group chat.
+
+[[/images/dingtalk_group_QR.png|Dingtalk group "Dragonwell User Support"]]
