@@ -8,4 +8,4 @@ Alibaba Dragonwell8 Documentation:
 阿里巴巴Dragonwell8文档:
 - 阿里巴巴Dragonwell8用户指南
 - 阿里巴巴Dragonwell8常见问题
-- 阿里巴巴Dragonwell8发行说明
+- 阿里巴巴Dragonwell8发布说明
