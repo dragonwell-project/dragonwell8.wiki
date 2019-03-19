@@ -106,4 +106,5 @@ jinfo -flag ArrayAllocationWarningSize=536870912 <pid>
 如果您需要获取关于Alibaba Dragonwell的支持信息，请首先查看Alibaba Dragonwell FAQ文档。
 或者您也可以发送电子邮件到 dragonwell_use@googlegroups.com 寻找帮助。
 您也可以使用钉钉扫描下面二维码加入群聊获取支持
+
 [[/images/dingtalk_group_QR.png | 钉钉群“Dragonwell User Support”]]
