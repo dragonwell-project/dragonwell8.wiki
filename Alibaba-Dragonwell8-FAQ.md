@@ -16,7 +16,7 @@ A: Yes. Alibaba has been trying to contribute features such as JWarmup and JFR b
 
 5. Q: Is there any cost associated with using Alibaba Dragonwell?
 
-A: Alibaba Dragonwell is licensed under GPLv2 license. You may obtain binary builds and source code of Alibaba Dragonwell from its GitHub page. Alibaba does not charge for using or distributing Alibaba Dragonwell JDK.
+A: Alibaba Dragonwell is under the same licensing terms as the upstream OpenJDK. You may obtain binary builds and source code of Alibaba Dragonwell from its GitHub page. Alibaba does not charge for using or distributing Alibaba Dragonwell JDK.
 
 6. Q: What should I do if I need help with Alibaba Dragonwell?
 
