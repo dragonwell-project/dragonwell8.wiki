@@ -47,7 +47,7 @@ The typical usage is showed as above:
 `-XX:+CompilationWarmUp -XX:-TieredCompilation -XX:CompilationWarmUpLogfile=jwarmup.log -XX:CompilationWarmUpDeoptTime=0`
 > Caveats: The warmup model does not support tiered compilation for now.
 
-> Caveats: JWarmUp will deoptimize all warmup compilation methods. Disable it by setting CompilationWarmUpDeoptTime to 0.
+> Caveats: JWarmUp will deoptimize all warmup compilation methods after given time. Disable it by setting CompilationWarmUpDeoptTime to 0.
 
 3. Trigger compilation at appropriate time
 after all necessary initialization work of your application is done, call the following API to notify JVM:
