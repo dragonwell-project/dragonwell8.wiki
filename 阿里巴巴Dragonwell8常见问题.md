@@ -12,7 +12,7 @@ A: Dragonwell是阿里巴巴JVM团队维护的JDK版本，包含一些被阿里�
 
 4. Q: 阿里巴巴有计划把Dragonwell的独有patch贡献到OpenJDK上游吗？
 
-A: 是的，阿里巴巴JVM团队一直在尝试向OpenJDK社区贡献patch，包括大的特性（JWarupUp, JFR backport）和较小的bug修复。
+A: 是的，阿里巴巴JVM团队一直在尝试向OpenJDK社区贡献patch，包括大的特性（JWarmup, JFR backport）和较小的bug修复。
 
 5. Q: 使用Dragonwell需要支付任何费用吗?
 
