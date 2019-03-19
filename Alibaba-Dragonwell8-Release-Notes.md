@@ -27,4 +27,4 @@ OpenJDK 64-Bit Server VM (Dragonwell 8.0-preview) (build 25.202-b27, mixed mode)
 
 ## Bug fixes
 - D13711 Fixed slow DNS reverse resolution bugs on low versions of Linux kernel.
-- Fix incorrect metaspace figures after full GC
+- Fix incorrect metaspace usage in gc log after full GC
