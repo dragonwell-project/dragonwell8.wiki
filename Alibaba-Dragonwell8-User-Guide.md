@@ -23,6 +23,7 @@ Supports RedHat, CentOS, and AliOS only.
   - Install Alibaba Dragonwell using YUM: `yum install dragonwell-8`
 
 - Enable Alibaba Dragonwell for Java applications
+
 To enable Alibaba Dragonwell JDK for your application, simply set `JAVA_HOME` to point to the installation directory of Alibaba Dragonwell.
 
 
