@@ -34,7 +34,7 @@ JWarmup的基本原理: 根据前一次程序运行的情况，记录下热点�
 - 在Production环境，使用提前记录的profiling data提前编译热点方法。
 
 ### 使用步骤
-1. 记录阶段(一般是beta环境),  使用CMS的示例：
+1. 记录阶段(一般是beta环境),  使用CMS的示例，在5分钟后生成profiling data：
 ```
 java -XX:-ClassUnloading -XX:-CMSClassUnloadingEnabled -XX:-ClassUnloadingWithConcurrentMark -XX:CompilationWarmUpLogfile=jwarmup.log -XX:+CompilationWarmUpRecording -XX:CompilationWarmUpRecordTime=300
 ```
@@ -42,7 +42,7 @@ java -XX:-ClassUnloading -XX:-CMSClassUnloadingEnabled -XX:-ClassUnloadingWithCo
 
 2. 使用阶段(一般是生产环境）
 ```
--XX:+CompilationWarmUp -XX:-TieredCompilation -XX:CompilationWarmUpLogfile=jwarmup.log
+-XX:+CompilationWarmUp -XX:-TieredCompilation -XX:CompilationWarmUpLogfile=jwarmup.log -XX:+CompilationWarmUpExplicitDeopt
 ```
 > 注： 目前编译模式暂不支持分层编译。
 
