@@ -16,7 +16,7 @@ A: 是的，阿里巴巴JVM团队一直在尝试向OpenJDK社区贡献patch，�
 
 5. Q: 使用Dragonwell需要支付任何费用吗?
 
-A: Dragonwell使用GPL_v2发布，您可以从该项目的Github页面获取二进制和源码，阿里巴巴不会对使用、分发Dragonwell的行为收取费用。
+A: Dragonwell使用与OpenJDK一样的license发布，您可以从该项目的Github页面获取二进制和源码，阿里巴巴不会对使用、分发Dragonwell的行为收取费用。
 
 6. Q: 我在使用Dragonwell的过程中如果需要支持该怎么办?
 
