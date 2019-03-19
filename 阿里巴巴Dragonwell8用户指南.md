@@ -42,9 +42,11 @@ java -XX:-ClassUnloading -XX:-CMSClassUnloadingEnabled -XX:-ClassUnloadingWithCo
 
 2. 使用阶段(一般是生产环境）
 ```
--XX:+CompilationWarmUp -XX:-TieredCompilation -XX:CompilationWarmUpLogfile=jwarmup.log -XX:+CompilationWarmUpExplicitDeopt
+-XX:+CompilationWarmUp -XX:-TieredCompilation -XX:CompilationWarmUpLogfile=jwarmup.log -XX:CompilationWarmUpDeoptTime=0
 ```
 > 注： 目前编译模式暂不支持分层编译。
+
+> 注： JWarmUp会在指定时间退优化warmup编译的方法，设置CompilationWarmUpDeoptTime为0可以取消这个定时。
 
 3. 根据你的代码逻辑“个性化”JVM的编译时机
 在你的应用启动完成后（完成了非常必要的初始化），通过以下API通知JVM你的启动完成：
