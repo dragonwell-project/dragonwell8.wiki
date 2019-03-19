@@ -44,8 +44,10 @@ The typical usage is showed as above:
 > Caveats: The recording model does not support class unloading for now.
 
 2. In production stage, use the JVM options as below:
-`-XX:+CompilationWarmUp -XX:-TieredCompilation -XX:CompilationWarmUpLogfile=jwarmup.log -XX:+CompilationWarmUpExplicitDeopt`
+`-XX:+CompilationWarmUp -XX:-TieredCompilation -XX:CompilationWarmUpLogfile=jwarmup.log -XX:CompilationWarmUpDeoptTime=0`
 > Caveats: The warmup model does not support tiered compilation for now.
+
+> Caveats: JWarmUp will deoptimize all warmup compilation methods. Disable it by setting CompilationWarmUpDeoptTime to 0.
 
 3. Trigger compilation at appropriate time
 after all necessary initialization work of your application is done, call the following API to notify JVM:
