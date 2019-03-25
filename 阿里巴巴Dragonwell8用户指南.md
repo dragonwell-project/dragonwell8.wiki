@@ -68,7 +68,7 @@ make test JTREG_TEST_EXTRA_OPTIONS=-vmoption:-XX:+EnableJFR TEST=jdk_jfr
 ```
 
 JMC可以用于分析JFR产生的事件记录，需要使用7.0及以上版本。 目前JMC还不能用来控制Alibaba Dragonwell的JFR, 在下一个版本我们会修复这个问题。
-关于JFR及JMC更详细的信息，可以参考Orace的文档。
+关于JFR及JMC更详细的信息，可以参考Oracle的文档。
 
 # Serviceability
 1. 迷你Heapdump支持
