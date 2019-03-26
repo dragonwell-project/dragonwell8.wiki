@@ -21,7 +21,7 @@ bash get_source_dragonwell.sh -s github
 ```
 
 ## Issues and pull requests
-Issues/PullRequests are enabled on repository basis, which means if you wanna file a bug or contribute a patch to HotSpot module, you have to goto the [dragonwell8_hotspot](git@github.com:alibaba/dragonwell8_hotspot.git) sub-repo to operate.
+Issues/PullRequests are enabled on repository basis, which means if you wanna file a bug or contribute a patch to HotSpot module, you have to go to the [dragonwell8_hotspot](git@github.com:alibaba/dragonwell8_hotspot.git) sub-repo to operate.
 
 ## Synchronization with upstream
 There is a plan to synchronize with upstream periodically when there is a stable update release.
@@ -29,14 +29,22 @@ There is also a plan to push as many Dragonwell patches as possible to upstream 
 So the non-openjdk patches in Dragonwell repositories may change, but the final code will be kept consistent as much as possible.
 
 # Create a issue
-There is a issue template when you try to create a new issue, please follow that template.
-Otherwise your issue may be ignored or closed without notice.
+There is an issue template when you try to create a new issue, please do follow that template.
+Otherwise, the issue may be ignored or closed without notice.
 
 # Create a pull request
-There is a commit message template for `git commit` command, please follow that template, otherwise the pull request may be ignored.
+There is a commit message template for `git commit` command at,
+```
+.github/commit_message_template
+```
+Please do follow that template.
+Otherwise, the pull request may be ignored.
 
-Before starting a pull request, it is mandatory to create a issue before hand, the issue number will be used in the `Issue:` field of commit message.
+Before starting a pull request, it is mandatory to create a issue before hand, the issue number will be used in the `Issue:` field of the commit message.
 
-- Each pull request should include only one git commit
-- Only `rebase` approach can be used to merge a incoming pull request
-- 
+Each pull request should include only one git commit.
+you may use `git commit -a --amend && git push -f` to overwrite the commit when fixing a review comment.
+That's to keep aligned with the existing development process.
+
+Only `rebase` approach will be used to merge an incoming pull request.
+Which makes life easier when rebasing onto upstream releases.
