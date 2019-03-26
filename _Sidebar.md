@@ -9,4 +9,4 @@
     * [发布说明](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E)
     * [常见问题](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 * Developer Docs
-    * Create a patch
+    * [Developer Guide](https://github.com/alibaba/dragonwell8/wiki/Developer-Guide)
