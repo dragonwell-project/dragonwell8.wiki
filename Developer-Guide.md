@@ -28,7 +28,7 @@ There is a plan to synchronize with upstream periodically when there is a stable
 There is also a plan to push as many Dragonwell patches as possible to upstream OpenJDK community.
 So the non-openjdk patches in Dragonwell repositories may change, but the final code will be kept consistent as much as possible.
 
-# Create a issue
+# Create an issue
 There is an issue template when you try to create a new issue, please do follow that template.
 Otherwise, the issue may be ignored or closed without notice.
 
