@@ -37,8 +37,11 @@ There is a commit message template for `git commit` command at,
 ```
 .github/commit_message_template
 ```
-Please do follow that template.
-Otherwise, the pull request may be ignored.
+Please do follow that template. Otherwise, the pull request may be ignored.
+The command to use this file may be
+```
+git commit -a -t .github/commit_message_template
+```
 
 Before starting a pull request, it is mandatory to create an issue beforehand, the issue number will be used in the `Issue:` field of the commit message.
 
