@@ -23,7 +23,7 @@ bash get_source_dragonwell.sh -s github
 ## Issues and pull requests
 Issues/PullRequests are enabled on repository basis, which means if you wanna file a bug or contribute a patch to HotSpot module, you have to go to the [dragonwell8_hotspot](git@github.com:alibaba/dragonwell8_hotspot.git) sub-repo to operate.
 
-## Synchronization with upstream
+## Synchronize with upstream
 There is a plan to synchronize with upstream periodically when there is a stable update release.
 There is also a plan to push as many Dragonwell patches as possible to upstream OpenJDK community.
 So the non-openjdk patches in Dragonwell repositories may change, but the final code will be kept consistent as much as possible.
@@ -40,7 +40,7 @@ There is a commit message template for `git commit` command at,
 Please do follow that template.
 Otherwise, the pull request may be ignored.
 
-Before starting a pull request, it is mandatory to create a issue before hand, the issue number will be used in the `Issue:` field of the commit message.
+Before starting a pull request, it is mandatory to create an issue beforehand, the issue number will be used in the `Issue:` field of the commit message.
 
 Each pull request should include only one git commit.
 you may use `git commit -a --amend && git push -f` to overwrite the commit when fixing a review comment.
