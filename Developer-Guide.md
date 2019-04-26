@@ -2,7 +2,7 @@
 Source code of Alibaba Dragonwell8 was derived from the [OpenJDK 8u](http://hg.openjdk.java.net/jdk8u/jdk8u/) forest. So just like the OpenJDK 8u forest, there are multiple git repositories in Alibaba Dragonwell8's code base.
 
 - [dragonwell8](https://github.com/alibaba/dragonwell8)
-- [dragonwell8_hotspot](https://github.com/alibaba/dragonwell8_hostpot)
+- [dragonwell8_hotspot](https://github.com/alibaba/dragonwell8_hotspot)
 - [dragonwell8_jdk](https://github.com/alibaba/dragonwell8_jdk)
 - [dragonwell8_langtools](https://github.com/alibaba/dragonwell8_langtools)
 - [dragonwell8_jaxp](https://github.com/alibaba/dragonwell8_jaxp)
