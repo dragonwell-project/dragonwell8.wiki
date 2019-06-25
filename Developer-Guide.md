@@ -20,7 +20,7 @@ cd dragonwell8
 bash get_source_dragonwell.sh -s github
 ```
 
-## How to build
+## Build
 User can directly use make.sh to build Alibaba Draonwell 8.
 
 If seeing problem, refer to OpenJDK Build Readme or report issue to Alibaba Dragonwell.
