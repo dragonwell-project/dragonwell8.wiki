@@ -20,6 +20,11 @@ cd dragonwell8
 bash get_source_dragonwell.sh -s github
 ```
 
+## How to build
+User can directly use make.sh to build Alibaba Draonwell 8.
+
+If seeing problem, refer to OpenJDK Build Readme or report issue to Alibaba Dragonwell.
+
 ## Issues and pull requests
 Issues/PullRequests are enabled on repository basis, which means if you wanna file a bug or contribute a patch to HotSpot module, you have to go to the [dragonwell8_hotspot](git@github.com:alibaba/dragonwell8_hotspot.git) sub-repo to operate.
 
