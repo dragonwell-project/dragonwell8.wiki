@@ -1,3 +1,20 @@
+# Alibaba Dragonwell 8.0.0-b48
+```
+openjdk version "1.8.0_212"
+OpenJDK Runtime Environment (Alibaba Dragonwell 8.0.0-b48) (build 1.8.0_212-b04)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.0.0-b48) (build 25.212-b04, mixed mode)
+```
+
+## 问题修复
+- [Issue 33](https://github.com/alibaba/dragonwell8/issues/33) 同步OpenJDK上游212u-b04
+- [Issue 25](https://github.com/alibaba/dragonwell8/issues/25) 修正make.sh，补充版本信息
+- [Issue 5](https://github.com/alibaba/dragonwell8/issues/5) 修复在Debug版本中失败的JFR测试用例 TestThreadAllocationEvent.java
+- [Issue 6](https://github.com/alibaba/dragonwell8/issues/6) 增加JFR UnlockCommercialFeatures参数的兼容性支持
+- [Issue 29](https://github.com/alibaba/dragonwell8/issues/29) 增加Mozilla证书
+- [Issue 30](https://github.com/alibaba/dragonwell8/issues/30) [Issue 34](https://github.com/alibaba/dragonwell8/issues/34) 更新版本号
+- [Issue 11](https://github.com/alibaba/dragonwell8/issues/11) Backport JDK-8217359: 修复在 ConvI2LNode::Ideal 进行的代码变换后 C2 crash 的问题
+- [Issue 13](https://github.com/alibaba/dragonwell8/issues/13) Backport JDK-8010500: [parfait] 在hotspot/src/share/vm/opto/loopnode.hpp中可能发生的空指针引用
+
 # Dragonwell 8.0-preview
 ```
 openjdk version "1.8.0_202"
