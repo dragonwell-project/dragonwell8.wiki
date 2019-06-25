@@ -38,7 +38,7 @@ A: As of March 2019, Alibaba Dragonwell only supports JDK8.
 
 A: In order to facilitate the application development based on Alibaba Dragonwell specific APIs(e.g. JWarmUp, JFR..) on Windows/MacOS platform,  the user can download API Jars from [here](https://github.com/alibaba/dragonwell8/releases) and import them into the project class path in IDE.  If you are using maven, please ensure these API Jars are placed in the following correct location and also add proper dependencies in pom.xml.
 ```
-$HOME/.m2/repository/com/alibaba/ajdk/ajdk-api/8.0.0/ajdk-api-8.0.0.jar
+$HOME/.m2/repository/com/alibaba/dragonwell/java8-api/8.0.0/java8-api-8.0.0.jar
 $HOME/.m2/repository/jdk/jfr/1.0.0/jfr-1.0.0.jar
 ```
 ```
@@ -48,8 +48,8 @@ $HOME/.m2/repository/jdk/jfr/1.0.0/jfr-1.0.0.jar
   <version>1.0.0</version>
 </dependency>
 <dependency>
-  <groupId>com.alibaba.ajdk</groupId>
-  <artifactId>ajdk-api</artifactId>
+  <groupId>com.alibaba.dragonwell</groupId>
+  <artifactId>java8-api</artifactId>
   <version>8.0.0</version>
 </dependency>
 ```
