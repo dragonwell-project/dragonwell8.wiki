@@ -22,7 +22,7 @@ $ sudo docker run -v $PWD:$PWD -it --rm registry.cn-hangzhou.aliyuncs.com/dragon
 ```
 
 # `FROM` as base image
-Typically
+Just change the `FROM` line like below:
 
 ```
 FROM registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:8.0.0-GA_alpine_x86_64_8u212-b04
