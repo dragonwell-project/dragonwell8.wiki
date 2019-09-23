@@ -67,6 +67,11 @@ When running the JTreg test, please add the extra option `-vmoption:-XX:+EnableJ
 Java Mission Control (JMC) is the GUI to analyze JFR results. Please use JMC version 7.0 or later version to open the JFR record file. Currently, you can not use JMC to control JFR. But it will be supported in the future.
 More details on JFR and JMC are available on the Oracle website.
 
+# G1ElasticHeap
+G1ElasticHeap is a GC feature to return memory of Java heap to OS to reduce the memory footprint of Java process. To enable this feature, you need to use G1 GC by options: -XX:+UseG1GC -XX:+G1ElasticHeap.
+
+## 
+
 # Serviceability
 1. Mini-Heapdump support
 With Alibaba Dragonwell you may dump partial Java heap by omitting the content of all primitive type arrays.
