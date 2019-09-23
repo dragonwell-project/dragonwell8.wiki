@@ -111,6 +111,13 @@ ElasticHeapMXBean elasticHeapMXBean = ManagementFactory.newPlatformMXBeanProxy(s
 elasticHeapMXBean.setYoungGenCommitPercent(40);
 elasticHeapMXBean.setUncommitIHOP(40);
 ```
+### 3. Softmx mode
+Dynamically to limit the heap as a percentage of origin Xmx.
+Use jcmd:
+`jcmd PID ElasticHeap softmx_percent=60`
+Use MXBean:
+`elasticHeapMXBean.setSoftmxPercent(70);`
+
 # Serviceability
 1. Mini-Heapdump support
 With Alibaba Dragonwell you may dump partial Java heap by omitting the content of all primitive type arrays.
