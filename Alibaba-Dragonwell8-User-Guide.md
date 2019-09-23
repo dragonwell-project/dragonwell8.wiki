@@ -79,11 +79,11 @@ Memory will be uncommitted by periodic GC. To enable periodic uncommit, use opti
 
 Related options:
 
-ElasticHeapPeriodicYGCIntervalMillis, 15000 \
+> ElasticHeapPeriodicYGCIntervalMillis, 15000 \
 (target young GC interval 15 seconds in default) \
 (eg, if Java runs with MaxNewSize=4g, young GC every 30 seconds, G1ElasticHeap will keep 15s GC interval and make a max 2g young generation to uncommit 2g memory)
 
-ElasticHeapPeriodicInitialMarkIntervalMillis, 3600000 \
+> ElasticHeapPeriodicInitialMarkIntervalMillis, 3600000 \
 (Target initial mark interval, 1 hour in default. Unused memory of old generation will be uncommitted after last mixed GC.)
 
 ElasticHeapPeriodicUncommitStartupDelay, 300 \
