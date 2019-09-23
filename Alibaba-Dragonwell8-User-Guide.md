@@ -122,21 +122,26 @@ Use MXBean:
 
 `elasticHeapMXBean.setSoftmxPercent(70);`
 
-### Other advanced options:
+### Other G1ElasticHeap advanced options:
 > ElasticHeapMinYoungCommitPercent, 10 \
  (Mininum percentage of young generation)
-> ElasticHeapYGCIntervalMinMillis, 5000 
+
+> ElasticHeapYGCIntervalMinMillis, 5000 \
  (Mininum young GC interval)
-> ElasticHeapInitialMarkIntervalMinMillis, 60000
+
+> ElasticHeapInitialMarkIntervalMinMillis, 60000 \
 (Mininum initial mark interval)
-> ElasticHeapEagerMixedGCIntervalMillis, 15000 
+
+> ElasticHeapEagerMixedGCIntervalMillis, 15000 \
 (Guaranteed mixed GC interval, to make sure the mixed will happen in time to uncommit memory after last mixed GC)
-> ElasticHeapOldGenReservePercent, 5 
+
+> ElasticHeapOldGenReservePercent, 5 \
 (To keep a mininum percentage of Xmx for old generation in the uncommitment after last mixed GC)
-> ElasticHeapPeriodicYGCIntervalCeilingPercent, 25
-> ElasticHeapPeriodicYGCIntervalFloorPercent, 25
-(The actual young GC interval will fluctuate between
-ElasticHeapPeriodicYGCIntervalMillis * (100 - ElasticHeapPeriodicYGCIntervalFloorPercent) / 100 and
+
+> ElasticHeapPeriodicYGCIntervalCeilingPercent, 25 \
+ElasticHeapPeriodicYGCIntervalFloorPercent, 25 \
+(The actual young GC interval will fluctuate between \
+ElasticHeapPeriodicYGCIntervalMillis * (100 - ElasticHeapPeriodicYGCIntervalFloorPercent) / 100 and \
 ElasticHeapPeriodicYGCIntervalMillis * (100 + ElasticHeapPeriodicYGCIntervalCeilingPercent) / 100 )
 
 # Serviceability
