@@ -75,8 +75,32 @@ There are 3 modes which can be enabled in G1ElasticHeap.
 ### 1. Periodic uncommit
 Memory will be uncommitted by periodic GC. To enable periodic uncommit, use option -XX:+ElasticHeapPeriodicUncommit or dynamically enable the option via jinfo:
 > jinfo -flag +ElasticHeapPeriodicUncommit PID
+Related options:
+ElasticHeapPeriodicYGCIntervalMillis, 15000（target young GC interval 15 seconds in default）
+（eg, if Java runs with MaxNewSize=4g, young GC every 30 seconds, G1ElasticHeap will keep 15s GC interval and make a max 2g young generation to uncommit 2g memory）
+ElasticHeapPeriodicInitialMarkIntervalMillis, 3600000（Target initial mark interval, 1 hour in default. Unused memory of old generation will be uncommitted after last mixed GC.）
 
+Periodic uncommit mode的其他参数：
+ElasticHeapPeriodicUncommitStartupDelay, 300
+(Delay after startup to do memory uncommit, 300 seconds in default)
+ElasticHeapPeriodicMinYoungCommitPercent, 50
+(Percentage of young generation to keep, default 50% of the young generation will not be uncommitted)
 
+### 2. Generation limit
+To limit the young/old generation separately. Use jcmd or MXBean to enable.
+Example:
+> jcmd PID ElasticHeap young_commit_percent=40 uncommit_ihop=40
+young_commit_percent: percentage of young generation to keep, rest of young generation will be uncommitted
+uncommit_ihop: Percentage to trigger G1 concurrent cycle and mixed GC(like InitiatingHeapOccupancyPercent). Unused memory of old generation will be uncommitted after last mixed GC.
+
+Use MXBean:
+> MBeanServer server = ManagementFactory.getPlatformMBeanServer();
+> ElasticHeapMXBean elasticHeapMXBean = ManagementFactory.newPlatformMXBeanProxy(server,
+>                                                     "com.alibaba.management:type=ElasticHeap",
+>                                                      ElasticHeapMXBean.class);
+> elasticHeapMXBean.setYoungGenCommitPercent(40);
+> elasticHeapMXBean.setUncommitIHOP(40);
+ 
 # Serviceability
 1. Mini-Heapdump support
 With Alibaba Dragonwell you may dump partial Java heap by omitting the content of all primitive type arrays.
