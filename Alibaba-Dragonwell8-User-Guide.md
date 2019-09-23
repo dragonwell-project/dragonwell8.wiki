@@ -86,10 +86,10 @@ Related options:
 > ElasticHeapPeriodicInitialMarkIntervalMillis, 3600000 \
 (Target initial mark interval, 1 hour in default. Unused memory of old generation will be uncommitted after last mixed GC.)
 
-ElasticHeapPeriodicUncommitStartupDelay, 300 \
+> ElasticHeapPeriodicUncommitStartupDelay, 300 \
 (Delay after startup to do memory uncommit, 300 seconds in default)
 
-ElasticHeapPeriodicMinYoungCommitPercent, 50 \
+> ElasticHeapPeriodicMinYoungCommitPercent, 50 \
 (Percentage of young generation to keep, default 50% of the young generation will not be uncommitted)
 
 ### 2. Generation limit
@@ -98,19 +98,19 @@ Example:
 
 `jcmd PID ElasticHeap young_commit_percent=40 uncommit_ihop=40`
 
-young_commit_percent: percentage of young generation to keep, rest of young generation will be uncommitted
+> young_commit_percent: percentage of young generation to keep, rest of young generation will be uncommitted
 
-uncommit_ihop: Percentage to trigger G1 concurrent cycle and mixed GC (like InitiatingHeapOccupancyPercent). Unused memory of old generation will be uncommitted after last mixed GC.
+> uncommit_ihop: Percentage to trigger G1 concurrent cycle and mixed GC (like InitiatingHeapOccupancyPercent). Unused memory of old generation will be uncommitted after last mixed GC.
 
 Use MXBean:
-
-`MBeanServer server = ManagementFactory.getPlatformMBeanServer(); `
-`ElasticHeapMXBean elasticHeapMXBean = ManagementFactory.newPlatformMXBeanProxy(server,`
-`                                                     "com.alibaba.management:type=ElasticHeap", `
-`                                                      ElasticHeapMXBean.class); `
-`elasticHeapMXBean.setYoungGenCommitPercent(40); `
-`elasticHeapMXBean.setUncommitIHOP(40);`
- 
+```
+MBeanServer server = ManagementFactory.getPlatformMBeanServer(); 
+ElasticHeapMXBean elasticHeapMXBean = ManagementFactory.newPlatformMXBeanProxy(server,
+                                                     "com.alibaba.management:type=ElasticHeap", 
+                                                      ElasticHeapMXBean.class); 
+elasticHeapMXBean.setYoungGenCommitPercent(40);
+elasticHeapMXBean.setUncommitIHOP(40);
+```
 # Serviceability
 1. Mini-Heapdump support
 With Alibaba Dragonwell you may dump partial Java heap by omitting the content of all primitive type arrays.
