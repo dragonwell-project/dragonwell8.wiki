@@ -74,7 +74,7 @@ G1ElasticHeap is a GC feature to return memory of Java heap to OS to reduce the 
 There are 3 modes which can be enabled in G1ElasticHeap.
 ### 1. Periodic uncommit
 Memory will be uncommitted by periodic GC. To enable periodic uncommit, use option -XX:+ElasticHeapPeriodicUncommit or dynamically enable the option via jinfo:
-> jinfo -flag +ElasticHeapPeriodicUncommit PID
+`jinfo -flag +ElasticHeapPeriodicUncommit PID`
 Related options:
 ElasticHeapPeriodicYGCIntervalMillis, 15000（target young GC interval 15 seconds in default）
 （eg, if Java runs with MaxNewSize=4g, young GC every 30 seconds, G1ElasticHeap will keep 15s GC interval and make a max 2g young generation to uncommit 2g memory）
@@ -89,17 +89,17 @@ ElasticHeapPeriodicMinYoungCommitPercent, 50
 ### 2. Generation limit
 To limit the young/old generation separately. Use jcmd or MXBean to enable.
 Example:
-> jcmd PID ElasticHeap young_commit_percent=40 uncommit_ihop=40
+`jcmd PID ElasticHeap young_commit_percent=40 uncommit_ihop=40`
 young_commit_percent: percentage of young generation to keep, rest of young generation will be uncommitted
 uncommit_ihop: Percentage to trigger G1 concurrent cycle and mixed GC(like InitiatingHeapOccupancyPercent). Unused memory of old generation will be uncommitted after last mixed GC.
 
 Use MXBean:
-> MBeanServer server = ManagementFactory.getPlatformMBeanServer();
-> ElasticHeapMXBean elasticHeapMXBean = ManagementFactory.newPlatformMXBeanProxy(server,
->                                                     "com.alibaba.management:type=ElasticHeap",
->                                                      ElasticHeapMXBean.class);
-> elasticHeapMXBean.setYoungGenCommitPercent(40);
-> elasticHeapMXBean.setUncommitIHOP(40);
+`MBeanServer server = ManagementFactory.getPlatformMBeanServer();
+ ElasticHeapMXBean elasticHeapMXBean = ManagementFactory.newPlatformMXBeanProxy(server,
+                                                     "com.alibaba.management:type=ElasticHeap",
+                                                      ElasticHeapMXBean.class);
+elasticHeapMXBean.setYoungGenCommitPercent(40);
+elasticHeapMXBean.setUncommitIHOP(40);`
  
 # Serviceability
 1. Mini-Heapdump support
