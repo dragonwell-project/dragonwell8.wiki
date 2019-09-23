@@ -70,7 +70,12 @@ More details on JFR and JMC are available on the Oracle website.
 # G1ElasticHeap
 G1ElasticHeap is a GC feature to return memory of Java heap to OS to reduce the memory footprint of Java process. To enable this feature, you need to use G1 GC by options: -XX:+UseG1GC -XX:+G1ElasticHeap.
 
-## 
+## Usage
+There are 3 modes which can be enabled in G1ElasticHeap.
+### 1. Periodic uncommit
+Memory will be uncommitted by periodic GC. To enable periodic uncommit, use option -XX:+ElasticHeapPeriodicUncommit or dynamically enable the option via jinfo:
+> jinfo -flag +ElasticHeapPeriodicUncommit PID
+
 
 # Serviceability
 1. Mini-Heapdump support
