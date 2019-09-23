@@ -79,7 +79,8 @@ Memory will be uncommitted by periodic GC. To enable periodic uncommit, use opti
 
 Related options:
 
-ElasticHeapPeriodicYGCIntervalMillis, 15000 (target young GC interval 15 seconds in default) \
+ElasticHeapPeriodicYGCIntervalMillis, 15000 \
+(target young GC interval 15 seconds in default) \
 (eg, if Java runs with MaxNewSize=4g, young GC every 30 seconds, G1ElasticHeap will keep 15s GC interval and make a max 2g young generation to uncommit 2g memory)
 
 ElasticHeapPeriodicInitialMarkIntervalMillis, 3600000 \
@@ -103,12 +104,12 @@ uncommit_ihop: Percentage to trigger G1 concurrent cycle and mixed GC (like Init
 
 Use MXBean:
 
-`MBeanServer server = ManagementFactory.getPlatformMBeanServer(); \
- ElasticHeapMXBean elasticHeapMXBean = ManagementFactory.newPlatformMXBeanProxy(server, \
-                                                     "com.alibaba.management:type=ElasticHeap", \
-                                                      ElasticHeapMXBean.class); \
-elasticHeapMXBean.setYoungGenCommitPercent(40); \
-elasticHeapMXBean.setUncommitIHOP(40);`
+`MBeanServer server = ManagementFactory.getPlatformMBeanServer(); `
+`ElasticHeapMXBean elasticHeapMXBean = ManagementFactory.newPlatformMXBeanProxy(server,`
+`                                                     "com.alibaba.management:type=ElasticHeap", `
+`                                                      ElasticHeapMXBean.class); `
+`elasticHeapMXBean.setYoungGenCommitPercent(40); `
+`elasticHeapMXBean.setUncommitIHOP(40);`
  
 # Serviceability
 1. Mini-Heapdump support
