@@ -11,8 +11,8 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.1.1-b67) (build 25.222-b10, mixed
 - [Issue 52](https://github.com/alibaba/dragonwell8/issues/52) Disable JFR support in windows/Mac build
 - [Issue 51](https://github.com/alibaba/dragonwell8/issues/51) [JWarmUp] support windows build
 - [Issue 47](https://github.com/alibaba/dragonwell8/issues/47) [Enhancement] rebase to OpenJDK 8u222-b10 (GA)
-- [Issue 46](https://github.com/alibaba/dragonwell8/issues/46)[GC] Port G1ElasticHeap to dragonwell
-- [Issue 45](https://github.com/alibaba/dragonwell8/issues/45)[Bug] Mini-heapdump might be the default mode when FGC happens
+- [Issue 46](https://github.com/alibaba/dragonwell8/issues/46) [GC] Port G1ElasticHeap to dragonwell
+- [Issue 45](https://github.com/alibaba/dragonwell8/issues/45) [Bug] Mini-heapdump might be the default mode when FGC happens
 
 # Alibaba Dragonwell 8.0.0-GA
 ```
