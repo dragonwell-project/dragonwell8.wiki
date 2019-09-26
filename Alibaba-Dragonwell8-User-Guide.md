@@ -98,7 +98,7 @@ Example:
 
 `jcmd PID ElasticHeap young_commit_percent=40 uncommit_ihop=40`
 
-> young_commit_percent: percentage of young generation to keep, rest of young generation will be uncommitted
+> young_commit_percent: percentage of young generation(MaxNewSize) to keep, rest of young generation will be uncommitted
 
 > uncommit_ihop: Percentage to trigger G1 concurrent cycle and mixed GC (like InitiatingHeapOccupancyPercent). Unused memory of old generation will be uncommitted after last mixed GC.
 
