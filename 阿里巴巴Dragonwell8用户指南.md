@@ -70,6 +70,83 @@ make test JTREG_TEST_EXTRA_OPTIONS=-vmoption:-XX:+EnableJFR TEST=jdk_jfr
 JMC可以用于分析JFR产生的事件记录，需要使用7.0及以上版本。 目前JMC还不能用来控制Alibaba Dragonwell的JFR, 在下一个版本我们会修复这个问题。
 关于JFR及JMC更详细的信息，可以参考Oracle的文档。
 
+# G1ElasticHeap
+G1ElasticHeap支持在G1中动态归还堆物理内存并降低Java进程的内存占用。使用此功能需要添加选项:-XX:+UseG1GC -XX:+G1ElasticHeap.
+
+## 使用方式
+G1ElasticHeap有三种不同的模式开启内存归还和调整
+### 1. 周期GC释放内存
+需要开启选项-XX:+ElasticHeapPeriodicUncommit或者使用jinfo动态开启:
+
+`jinfo -flag +ElasticHeapPeriodicUncommit PID`
+
+相关参数：
+
+> ElasticHeapPeriodicYGCIntervalMillis, 15000 \
+(期望目标young gc间隔，默认15秒) \
+(例如当Java运行在MaxNewSize=4g, young GC每30秒一次, G1ElasticHeap可以保持15秒一次的GC，并把young区控制在2G，节约2G的内存)
+
+> ElasticHeapPeriodicInitialMarkIntervalMillis, 3600000 \
+(期望的目标并发GC的间隔, 默认一小时。未被使用的老区内存会在最后一次mixed GC后释放)
+
+> ElasticHeapPeriodicUncommitStartupDelay, 300 \
+(Java启动延迟一段时间后开启归还, 默认300秒)
+
+> ElasticHeapPeriodicMinYoungCommitPercent, 50 \
+(保持至少MaxNewSize的比例，默认最少保留50%)
+
+### 2. 分代限制模式
+分别限制新区和老区的大小。使用jcmd或者MXBean开启。
+用例：
+
+`jcmd PID ElasticHeap young_commit_percent=40 uncommit_ihop=40`
+
+> young_commit_percent: 保持新区（MaxNewSize）的比例，剩余的部分将被归还
+
+> uncommit_ihop: 触发老区concurrent mark/mixed GC的阈值(类似InitiatingHeapOccupancyPercent)。老区不使用的内存将在最后一次mixed GC后被归还。
+
+使用MXBean:
+```
+MBeanServer server = ManagementFactory.getPlatformMBeanServer(); 
+ElasticHeapMXBean elasticHeapMXBean = ManagementFactory.newPlatformMXBeanProxy(server,
+                                                     "com.alibaba.management:type=ElasticHeap", 
+                                                      ElasticHeapMXBean.class); 
+elasticHeapMXBean.setYoungGenCommitPercent(40);
+elasticHeapMXBean.setUncommitIHOP(40);
+```
+### 3. Softmx模式
+动态限制整堆为Xmx的一个百分比。
+
+使用jcmd:
+
+`jcmd PID ElasticHeap softmx_percent=60`
+
+使用MXBean:
+
+`elasticHeapMXBean.setSoftmxPercent(70);`
+
+### 其他G1ElasticHeap 高阶选项：
+> ElasticHeapMinYoungCommitPercent, 10 \
+ (保留新区MaxNewSize的最小比例)
+
+> ElasticHeapYGCIntervalMinMillis, 5000 \
+ (保持young gc的最小间隔)
+
+> ElasticHeapInitialMarkIntervalMinMillis, 60000 \
+(保持concurrent mark周期的最小间隔)
+
+> ElasticHeapEagerMixedGCIntervalMillis, 15000 \
+(保障mixed GC的间隔，使得当需要在最后一次mixed gc归还时，保障mixed GC能及时发生)
+
+> ElasticHeapOldGenReservePercent, 5 \
+(当在最后一次mixed GC归还老区内存时，保留不归还的最小比例)
+
+> ElasticHeapPeriodicYGCIntervalCeilingPercent, 25 \
+ElasticHeapPeriodicYGCIntervalFloorPercent, 25 \
+(保持实际young GC的间隔在这2个值之间 \
+ElasticHeapPeriodicYGCIntervalMillis * (100 - ElasticHeapPeriodicYGCIntervalFloorPercent) / 100 and \
+ElasticHeapPeriodicYGCIntervalMillis * (100 + ElasticHeapPeriodicYGCIntervalCeilingPercent) / 100 )
+
 # Serviceability
 1. 迷你Heapdump支持
 Alibaba Dragonwell允许您在使用 `jmap` 工具生成heapdump的时候忽略掉所有原始类型数组的内容，只dump出对象引用等信息，从而缩小生成的Heapdump文件大小。使用时，只需要给`-dump`子命令添加`mini`参数即可。
