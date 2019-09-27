@@ -22,10 +22,10 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.1.1-b67) (build 25.222-b10, mixed
 - 支持通过 jcmd 调用 JWarmup APIs
 - Usage: jcmd JWarmup <pid> [options]
 - where options include:
-  --notify: Notify JVM that application startup is done
-  --check: Check if the last compilation submitted by JWarmup is completed
-  --deopt: Notify JVM to de-optimize warmup methods
-  --help: Print help information
+* -notify: Notify JVM that application startup is done
+* -check: Check if the last compilation submitted by JWarmup is completed
+* -deopt: Notify JVM to de-optimize warmup methods
+* -help: Print help information
 
 ### 多平台支持
 - windows/mac平台可以正常编译
