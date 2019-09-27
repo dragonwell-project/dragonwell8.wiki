@@ -14,6 +14,21 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.1.1-b67) (build 25.222-b10, mixed
 - [Issue 46](https://github.com/alibaba/dragonwell8/issues/46) [GC] Port G1ElasticHeap to dragonwell
 - [Issue 45](https://github.com/alibaba/dragonwell8/issues/45) [Bug] Mini-heapdump might be the default mode when FGC happens
 
+## 特性
+###G1ElasticHeap
+G1下可以动态的归还物理内存，降低Java进程memory footprint，增加参数-XX:+G1ElasticHeap，详情请参阅用户手册
+###JWarmUp
+支持通过 jcmd 调用 JWarmup APIs
+Usage: jcmd JWarmup <pid> [options]
+where options include:
+  -notify: Notify JVM that application startup is done
+  -check: Check if the last compilation submitted by JWarmup is completed
+  -deopt: Notify JVM to de-optimize warmup methods
+  -help: Print help information
+###多平台支持
+windows/mac平台可以正常编译
+提供windows下experimental build
+
 # Alibaba Dragonwell 8.0.0-GA
 ```
 openjdk version "1.8.0_212"
