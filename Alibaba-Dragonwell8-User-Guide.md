@@ -96,7 +96,7 @@ Related options:
 To limit the young/old generation separately. Use jcmd or MXBean to enable.
 Example:
 
-`jcmd PID ElasticHeap young_commit_percent=40 uncommit_ihop=40`
+`jcmd PID GC.elastic_heap young_commit_percent=40 uncommit_ihop=40`
 
 > young_commit_percent: percentage of young generation(MaxNewSize) to keep, rest of young generation will be uncommitted
 
@@ -116,7 +116,7 @@ Dynamically to limit the heap as a percentage of origin Xmx.
 
 Use jcmd:
 
-`jcmd PID ElasticHeap softmx_percent=60`
+`jcmd PID GC.elastic_heap softmx_percent=60`
 
 Use MXBean:
 
