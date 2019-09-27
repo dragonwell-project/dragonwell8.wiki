@@ -99,7 +99,7 @@ G1ElasticHeap有三种不同的模式开启内存归还和调整
 分别限制新区和老区的大小。使用jcmd或者MXBean开启。
 用例：
 
-`jcmd PID ElasticHeap young_commit_percent=40 uncommit_ihop=40`
+`jcmd PID GC.elastic_heap young_commit_percent=40 uncommit_ihop=40`
 
 > young_commit_percent: 保持新区（MaxNewSize）的比例，剩余的部分将被归还
 
@@ -119,7 +119,7 @@ elasticHeapMXBean.setUncommitIHOP(40);
 
 使用jcmd:
 
-`jcmd PID ElasticHeap softmx_percent=60`
+`jcmd PID GC.elastic_heap softmx_percent=60`
 
 使用MXBean:
 
