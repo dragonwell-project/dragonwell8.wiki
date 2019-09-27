@@ -21,10 +21,10 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.1.1-b67) (build 25.222-b10, mixed
 - Support invoking JWarmUp via jcmd
 - Usage: jcmd JWarmup  [options]
 - where options include:
--- -notify: Notify JVM that application startup is done
--- -check: Check if the last compilation submitted by JWarmup is completed
--- -deopt: Notify JVM to de-optimize warmup methods
--- -help: Print help information
+  - -notify: Notify JVM that application startup is done
+  - -check: Check if the last compilation submitted by JWarmup is completed
+  - -deopt: Notify JVM to de-optimize warmup methods
+  - -help: Print help information
 ### Multi-platform support
 - Windows/mac platform can compile normally
 - Provide experimental Alibaba Dragonwell JDK for Windows
