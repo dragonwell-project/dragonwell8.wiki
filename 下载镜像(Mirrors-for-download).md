@@ -1,4 +1,4 @@
-If you are suffering from networking issue, please try following mirrors.
+If you are suffering from a slow network, the following mirrors might help.
 
 # 8.1.1GA
 
