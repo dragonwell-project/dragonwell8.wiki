@@ -13,3 +13,4 @@
     * [Developer Guide](https://github.com/alibaba/dragonwell8/wiki/Developer-Guide)
     * [Run Dragonwell on Alibaba Cloud](https://api.aliyun.com/new?#/tutorial?action=git_open&git_repo=https://code.aliyun.com/webplus-courses/using-dragonwell.git&tutorial=README.md)
     * [Use Dragonwell8 docker images](https://github.com/alibaba/dragonwell8/wiki/Use-Dragonwell8-docker-image)
+    * [下载镜像(mirrors for download)](https://github.com/alibaba/dragonwell8/wiki/%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F(Mirror-for-download))
