@@ -2,7 +2,7 @@ If you are suffering from networking issue, please try following mirrors for dow
 
 # 8.1.1GA
 
-| File name | PRC mirror |
+| File name | China mainland |
 |---|---|
 | Alibaba_Dragonwell_8.1.1-GA_Linux_x64.tar.gz| [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/Alibaba_Dragonwell_8.1.1-GA_Linux_x64.tar.gz) |
 |Alibaba_Dragonwell_8.1.1-GA_source.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/Alibaba_Dragonwell_8.1.1-GA_source.tar.gz) |
