@@ -5,7 +5,7 @@ You may [raise a Dragonwell bug](https://github.com/alibaba/dragonwell8/issues) 
 | Image:Tag | arch | OS | slim? |
 |---|---|---|---|
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:8.1.1-GA_alpine_x86_64_8u222-b67 | x86_64 | alpine | No |
-| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:8.1.1-GA_alpine_x86_64_8u222-b67_slim | x86_64 | alpine | No |
+| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:8.1.1-GA_alpine_x86_64_8u222-b67_slim | x86_64 | alpine | Yes |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:8.0.0-GA_alpine_x86_64_8u212-b04 | x86_64 | alpine | No|
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:8.0.0-GA_alpine_x86_64_8u212-b04_slim | x86_64 | alpine | Yes |
 
