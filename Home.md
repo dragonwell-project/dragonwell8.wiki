@@ -16,4 +16,4 @@ Developer Guide
 - [Developer Guide](https://github.com/alibaba/dragonwell8/wiki/Developer-Guide)
 - [Run Java applications on Alibaba Cloud using Alibaba Dragonwell (zh-CN)](https://api.aliyun.com/new?#/tutorial?action=git_open&git_repo=https://code.aliyun.com/webplus-courses/using-dragonwell.git&tutorial=README.md)
 - [Use Dragonwell8 docker images](https://github.com/alibaba/dragonwell8/wiki/Use-Dragonwell8-docker-image)
-- [下载链接(mirrors for download)](https://github.com/alibaba/dragonwell8/wiki/%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F(Mirrors-for-download))
+- [下载镜像(mirrors for download)](https://github.com/alibaba/dragonwell8/wiki/%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F(Mirrors-for-download))
