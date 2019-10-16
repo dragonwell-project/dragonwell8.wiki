@@ -1,4 +1,4 @@
-If you are suffering from networking issue, please try following mirrors for download.
+If you are suffering from networking issue, please try following mirrors.
 
 # 8.1.1GA
 
