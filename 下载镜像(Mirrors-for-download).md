@@ -2,14 +2,15 @@ If you are suffering from networking issue, please try following mirrors for dow
 
 # 8.1.1GA
 
-| File name | China mainland |
-|---|---|
-| Alibaba_Dragonwell_8.1.1-GA_Linux_x64.tar.gz| [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/Alibaba_Dragonwell_8.1.1-GA_Linux_x64.tar.gz) |
-|Alibaba_Dragonwell_8.1.1-GA_source.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/Alibaba_Dragonwell_8.1.1-GA_source.tar.gz) |
-| java8-api-8.1.1-javadoc.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/java8-api-8.1.1-javadoc.jar) |
-| java8-api-8.1.1-sources.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/java8-api-8.1.1-sources.jar) |
-| java8-api-8.1.1.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/java8-api-8.1.1.jar) |
-| jfr-1.1.1.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/jfr-1.1.1.jar) |
+| File name | China mainland | United States |
+|---|---|---|
+| Alibaba_Dragonwell_8.1.1-GA_Linux_x64.tar.gz| [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/Alibaba_Dragonwell_8.1.1-GA_Linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/v8.1.1-GA/Alibaba_Dragonwell_8.1.1-GA_Linux_x64.tar.gz) |
+|Alibaba_Dragonwell_8.1.1-GA_source.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/Alibaba_Dragonwell_8.1.1-GA_source.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/v8.1.1-GA/Alibaba_Dragonwell_8.1.1-GA_source.tar.gz) |
+| Alibaba_Dragonwell_8.1.1-Experimental_Windows_x64.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/Alibaba_Dragonwell_8.1.1-Experimental_Windows_x64.zip) | [download](https://github.com/alibaba/dragonwell8/releases/download/v8.1.1-GA/Alibaba_Dragonwell_8.1.1-Experimental_Windows_x64.zip) |
+| java8-api-8.1.1-javadoc.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/java8-api-8.1.1-javadoc.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/v8.1.1-GA/java8-api-8.1.1-javadoc.jar) |
+| java8-api-8.1.1-sources.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/java8-api-8.1.1-sources.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/v8.1.1-GA/java8-api-8.1.1-sources.jar) |
+| java8-api-8.1.1.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/java8-api-8.1.1.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/v8.1.1-GA/java8-api-8.1.1.jar) |
+| jfr-1.1.1.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/jfr-1.1.1.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/v8.1.1-GA/jfr-1.1.1.jar) |
 
 | File name | SHA256 checksum |
 |---|---|
