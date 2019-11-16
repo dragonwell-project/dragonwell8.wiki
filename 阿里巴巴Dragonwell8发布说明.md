@@ -18,14 +18,14 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.1.1-b67) (build 25.222-b10, mixed
 ### G1ElasticHeap
 - G1下可以动态的归还物理内存，降低Java进程memory footprint，增加参数-XX:+G1ElasticHeap，详情请参阅用户手册
 
-### JWarmUp
+### JWarmup
 - 支持通过 jcmd 调用 JWarmup APIs
-- Usage: jcmd JWarmup <pid> [options]
-- where options include:
-  - -notify: Notify JVM that application startup is done
-  - -check: Check if the last compilation submitted by JWarmup is completed
-  - -deopt: Notify JVM to de-optimize warmup methods
-  - -help: Print help information
+- 用法: jcmd JWarmup <pid> [options]
+- JVM选项包括：
+  - -notify: 通知JVM应用启动已经完成
+  - -check: 检查JWarmup提交的最后一次编译是否结束
+  - -deopt: 通知JVM对warmup方法进行de-optimize
+  - -help: 打印帮助信息
 
 ### 多平台支持
 - windows/mac平台可以正常编译
@@ -65,7 +65,7 @@ OpenJDK 64-Bit Server VM (Dragonwell 8.0-preview) (build 25.202-b27, mixed mode)
 - 增加参数PrintYoungGenHistoAfterParNewGC用于打印一次ParNew GC之后young区对象的histogram。该参数可以用jinfo动态打开
 - 增加参数PrintGCRootsTraceTime用于打印一次ParNew GC的具体耗时，主要用于排查长的ygc问题。该参数可以用jinfo动态打开关闭
 - 增加了参数ArrayAllocationWarningSize，默认值为512M。当分配的对象大小超过该值的时候，标准输出里会显示分配的堆栈。该参数可以通过jinfo动态修改
-### JWarmUp
+### JWarmup
 - 增加参数CompilationWarmUpRecording启用JWarmUp的记录模式，在指定的时间后，JVM会生成JWarmUp profile，包含JVM中的已加载类及热点方法。
 - 增加参数CompilationWarmUp启用JWarmUp的预热编译模式，根据指定的JWarmUp profile加载之前记录的热点方法，通过API可以通知JVM预热编译热点方法。
 - JDK中提供com.alibaba.jwarmup.JWarmUp类，应用可以使用该JAVA API控制JWarmUp，例如通知JVM开始WarmUp编译，检查编译情况，通知JVM退优化预热编译的方法。
