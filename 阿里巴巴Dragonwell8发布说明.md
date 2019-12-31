@@ -1,4 +1,4 @@
-# Alibaba Dragonwell 8.1.1-GA
+# Alibaba Dragonwell 8.2.2-GA
 
 ## 问题修复
 
