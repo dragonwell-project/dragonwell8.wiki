@@ -173,6 +173,36 @@ jinfo -flag ArrayAllocationWarningSize=1048576 <pid>
 jinfo -flag ArrayAllocationWarningSize=536870912 <pid>
 ```
 
+# JFR Object Allocation Profiling
+> Download JMC tools: [Linux](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-linux.gtk.x86_64.tar.gz), [OSX](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-macosx.cocoa.x86_64.tar.gz), [Windows](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-win32.win32.x86_64.zip)
+
+Use `-XX:FlightRecorderOptions=sampleobjectallocations=true` to enable this feature, which allows to sample object allocation happened in C2 compiler. Users can use `-XX:FlightRecorderOptions=sampleobjectallocations=true,objectallocationssamplinginterval=512` to set the sampling interval, the default value is 1024.  Follow below steps to use this feature: 
+1. Use `jcmd <pid> JFR.start settings=ObjectProfiling.jfc name=MyRecording` to start a JFR recording, the following configurations need to be set in ObjectProfiling.jfc: 
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration version="2.0">
+  <event name="com.oracle.jdk.OptoInstanceObjectAllocation">
+    <setting name="enabled">true</setting>
+  </event>
+  <event name="com.oracle.jdk.OptoArrayObjectAllocation">
+    <setting name="enabled">true</setting>
+  </event>
+</configuration>
+```
+2. Use `jcmd <pid> JFR.stop name=MyRecording filename=dump.jfr` to generate JFR dump file.
+
+Users can use JMC to parse the JFR dump file and analyze the hot path of objects allocation. We did the following enhancements in JMC:
+
+Add object profiling tab, used to identify the hot objects frequently allocated in C2 compiler:
+[[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_tab-en.png | ]]
+
+Enhance the flame graph view to support aggregating the allocation thread stacks by allocation size:
+[[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_flame_graph-en.png | ]]
+
+> How to open flame view:  
+> 1.Go to Window | Show View | Other...  
+> 2.Select Mission Control / Flame View  
+
 # Support
 Please take a look at Alibaba Dragonwell FAQ for support.
 Or send mail to dragonwell_use@googlegroups.com for more help.
