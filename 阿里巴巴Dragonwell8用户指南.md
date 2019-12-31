@@ -180,6 +180,37 @@ jinfo -flag ArrayAllocationWarningSize=1048576 <pid>
 // back to default value(512M)
 jinfo -flag ArrayAllocationWarningSize=536870912 <pid>
 ```
+# JFR Object Profiling
+
+> Download JMC tools: [Linux](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-linux.gtk.x86_64.tar.gz), [OSX](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-macosx.cocoa.x86_64.tar.gz), [Windows](https://dragonwell.oss-cn-shanghai.aliyuncs.com/11/linux/x64/11.0.5.1-preview/org.openjdk.jmc-win32.win32.x86_64.zip)
+
+在启动阶段通过参数 `-XX:FlightRecorderOptions=sampleobjectallocations=true` 开启这个特性。目前该特性使用当前线程在 C2 中创建的新对象数量作为采样的依据，用户可以通过 `-XX:FlightRecorderOptions=sampleobjectallocations=true,objectallocationssamplinginterval=512` 设置采样的间隔，默认值为1024。
+然后可以通过以下步骤生成记录文件: 
+1. 通过 `jcmd <pid> JFR.start settings=ObjectProfiling.jfc name=MyRecording` 开启一次 JFR 记录, ObjectProfiling.jfc 需要包含以下内容: 
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration version="2.0">
+  <event name="com.oracle.jdk.OptoInstanceObjectAllocation">
+    <setting name="enabled">true</setting>
+  </event>
+  <event name="com.oracle.jdk.OptoArrayObjectAllocation">
+    <setting name="enabled">true</setting>
+  </event>
+</configuration>
+```
+2. 运行一定时间后, 通过 `jcmd <pid> JFR.stop name=MyRecording filename=dump.jfr` 生成记录文件。  
+
+得到记录文件之后，用户可以通过 JMC 进行对象创建的热点路径分析。为了更直观的分析，我们提供了经过简单增强后的 JMC 构建，效果图如下：  
+
+增加 Object Profiling Tab，可以清楚的分析出热点对象：
+[[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_tab.png | ]]
+
+增强 Flame 功能，可以按照对象分配大小计算权重：
+[[https://github.com/alibaba/dragonwell8/wiki/images/object_profiling_flame_graph.png | ]]
+
+> 如何打开火焰图:  
+> 1.窗口 | 显示视图 | 其他...  
+> 2.选择 Mission Control / Flame View  
 
 # 获取支持
 如果您需要获取关于Alibaba Dragonwell的支持信息，请首先查看Alibaba Dragonwell FAQ文档。
