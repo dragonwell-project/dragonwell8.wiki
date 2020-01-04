@@ -16,13 +16,13 @@ You may [raise a Dragonwell bug](https://github.com/alibaba/dragonwell8/issues) 
 # Pull the image
 For example:
 ```
-docker pull registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:8.1.1-GA_alpine_x86_64_8u222-b67
+docker pull registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:8.2.2-GA_alpine_x86_64_8u232-b82
 ```
 
 # Run in command line
 Just like other images
 ```
-$ sudo docker run -v $PWD:$PWD -it --rm registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:8.1.1-GA_alpine_x86_64_8u222-b67 /bin/sh
+$ sudo docker run -v $PWD:$PWD -it --rm registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:8.2.2-GA_alpine_x86_64_8u232-b82 /bin/sh
 ```
 
 # `FROM` as base image
