@@ -1,12 +1,18 @@
 # Alibaba Dragonwell 8.2.2-GA
+```
+openjdk version "1.8.0_232"
+OpenJDK Runtime Environment (Alibaba Dragonwell 8.2.2-b82) (build 1.8.0_232-b09)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.2.2-b82) (build 25.232-b09, mixed mode)
+```
 
 ## 特性
 ### JFR
 - 增加 Object Profiling 的支持，使用`-XX:FlightRecorderOptions=sampleobjectallocations=true`开启这个功能。在当前版本中，这个特性会对C2分配的新对象（实例或者数组）进行采样，在命中采样间隔时会发送相应的 JFR 事件（OptoInstanceObjectAllocation/OptoArrayObjectAllocation）对命中的新对象分配进行追踪。用户可以使用 JMC 分析对象创建的热点路径。更多的细节请参考用户指南。
 
 ## 问题修复
-
-## 特性
+- [Issue 74](https://github.com/alibaba/dragonwell8/issues/74) [JFR] Fix build issues caused by object allocation profiling on Windows/Mac
+- [Issue 73](https://github.com/alibaba/dragonwell8/issues/73) [Misc] Build fails after rebasing 8u232, fix it by porting 8202353 from upstream
+- [Issue 72](https://github.com/alibaba/dragonwell8/issues/72) [Misc] Update the cacerts file
 
 # Alibaba Dragonwell 8.1.1-GA
 ```
