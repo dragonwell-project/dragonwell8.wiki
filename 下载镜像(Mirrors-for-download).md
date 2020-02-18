@@ -15,9 +15,9 @@ If you are suffering from a slow network, the following mirrors might help.
 
 | File name | SHA256 checksum |
 |---|---|
-| Alibaba_Dragonwell_8.2.2-GA_Linux_x64.tar.gz |dbb89fc77b16722ecf34a9a20aedbdc59cff68033630309497100674a51a4948|
+| Alibaba_Dragonwell_8.2.2-GA_Linux_x64.tar.gz | dbb89fc77b16722ecf34a9a20aedbdc59cff68033630309497100674a51a4948|
 | Alibaba_Dragonwell_8.2.2-GA_source.tar.gz |90aebfd16f7a6ff124273b8960b2d8be4bb0d8b268f052a78fb871f532fe679b |
-| Alibaba_Dragonwell_8.2.2-Experimental_Windows_x64.zip | d3beea99fae3f491e4edb244a778ba77e796d468906c07c1fd24b904aaa18536 |
+| Alibaba_Dragonwell_8.2.2-Experimental_Windows_x64.zip | fe5f4c420f10e20bd8a6de5325aacdfc4c0b4f908885c17929a015ff69994d22 |
 | java8-api-8.2.2.jar | 98e95971defad826ef21f14834ab350e62be5a9d260829e4a1bcbece6a72e940 |
 | java8-api-8.2.2-javadoc.jar | 2056d007fca6ccfe2798e7a961d592f30c396a427497028512ad162fb616175d |
 | java8-api-8.2.2-sources.jar | ed8299669a464aebbe14d47c3645024cc912df9cedd809a827aa662bb3f4dc63 |
