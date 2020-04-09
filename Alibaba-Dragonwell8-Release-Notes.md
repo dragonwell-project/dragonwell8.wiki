@@ -1,3 +1,22 @@
+# Alibaba Dragonwell 8.3.3-GA
+```
+openjdk version "1.8.0_242"
+OpenJDK Runtime Environment (Alibaba Dragonwell 8.3.3) (build 1.8.0_242-b98)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.3.3) (build 25.242-b98, mixed mode)
+```
+## Features
+### MutiTenant
+- Added new resource control management (RCM) framework, in package com.alibaba.rcm
+- Ported MultiTenant framework from Alibaba internal AJDK to Alibaba Dragonwell JDK
+  - Enable user application to control CPU and memory resource
+  - Fundamental data isolation API
+### Base JDK
+- Upgraded to OpenJDK8u242-ga
+### Bug fixes
+- Fixed GCC 7.4 compatibility issue
+- Fixed fastdebug build failure
+- Added github workflow to build and test for each pull request
+
 # Alibaba Dragonwell 8.2.2-GA
 ```
 openjdk version "1.8.0_232"
