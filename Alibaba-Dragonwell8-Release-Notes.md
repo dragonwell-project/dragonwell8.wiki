@@ -5,7 +5,7 @@ OpenJDK Runtime Environment (Alibaba Dragonwell 8.3.3) (build 1.8.0_242-b98)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.3.3) (build 25.242-b98, mixed mode)
 ```
 ## Features
-### MutiTenant
+### MultiTenant
 - Added new resource control management (RCM) framework, in package com.alibaba.rcm
 - Ported MultiTenant framework from Alibaba internal AJDK to Alibaba Dragonwell JDK
   - Enable user application to control CPU and memory resource
