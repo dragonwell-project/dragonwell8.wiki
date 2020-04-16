@@ -6,16 +6,17 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.3.3) (build 25.242-b98, mixed mod
 ```
 ## 特性
 ### 多租户
-- 添加了新的资源管控（RCM）框架，位于com.alibaba.rcm包中。
-- 从阿里巴巴AJDK移植了多租户框架到Alibaba Dragonwell JDK
+- [Issue 87](https://github.com/alibaba/dragonwell8/issues/87), [Issue 95](https://github.com/alibaba/dragonwell8/issues/95)添加了新的资源管控（RCM）框架，位于com.alibaba.rcm包中。
+- [Issue 84](https://github.com/alibaba/dragonwell8/issues/84), [Issue 90](https://github.com/alibaba/dragonwell8/issues/90), [Issue 91](https://github.com/alibaba/dragonwell8/issues/91)从阿里巴巴AJDK移植了多租户框架到Alibaba Dragonwell JDK
   - 提供了针对CPU、内存两种资源的管控能力
   - 提供了数据隔离的API
 ### 基础JDK
-- 升级到OpenJDK8u242-ga
+- [Issue 92](https://github.com/alibaba/dragonwell8/issues/92)升级到OpenJDK8u242-ga
 ### 问题修复
-- 修复了GCC 7.4版本编译器兼容性问题
-- 修复了fastdebug版JDK编译失败的问题
-- 添加了github workflow来针对每个pull request执行编译和sanity test。
+- [Issue 79](https://github.com/alibaba/dragonwell8/issues/79) 修复了GCC 7.4版本编译器兼容性问题
+- [Issue 82](https://github.com/alibaba/dragonwell8/issues/82) 修复了fastdebug版JDK编译失败的问题
+- [Issue 80](https://github.com/alibaba/dragonwell8/issues/80) 添加了github workflow来针对每个pull request执行编译和sanity test。
+- [Issue 85](https://github.com/alibaba/dragonwell8/issues/85) 修复了make.sh和`sh`不能一起工作的问题
 
 # Alibaba Dragonwell 8.2.2-GA
 ```
