@@ -6,16 +6,17 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.3.3) (build 25.242-b98, mixed mod
 ```
 ## Features
 ### MultiTenant
-- Added new resource control management (RCM) framework, in package com.alibaba.rcm
-- Ported MultiTenant framework from Alibaba internal AJDK to Alibaba Dragonwell JDK
+- [Issue 87](https://github.com/alibaba/dragonwell8/issues/87), [Issue 95](https://github.com/alibaba/dragonwell8/issues/95) Added new resource control management (RCM) framework, in package com.alibaba.rcm
+- [Issue 84](https://github.com/alibaba/dragonwell8/issues/84), [Issue 90](https://github.com/alibaba/dragonwell8/issues/90), [Issue 91](https://github.com/alibaba/dragonwell8/issues/91) Ported MultiTenant framework from Alibaba internal AJDK to Alibaba Dragonwell JDK
   - Enable user application to control CPU and memory resource
   - Fundamental data isolation API
 ### Base JDK
-- Upgraded to OpenJDK8u242-ga
+- [Issue 92](https://github.com/alibaba/dragonwell8/issues/92) Upgraded to OpenJDK8u242-ga
 ### Bug fixes
-- Fixed GCC 7.4 compatibility issue
-- Fixed fastdebug build failure
-- Added github workflow to build and test for each pull request
+- [Issue 79](https://github.com/alibaba/dragonwell8/issues/79) Fixed GCC 7.4 compatibility issue
+- [Issue 82](https://github.com/alibaba/dragonwell8/issues/82) Fixed fastdebug build failure
+- [Issue 80](https://github.com/alibaba/dragonwell8/issues/80) Added github workflow to build and test for each pull request
+- [Issue 85](https://github.com/alibaba/dragonwell8/issues/85) Fixed make.sh not working with `sh`
 
 # Alibaba Dragonwell 8.2.2-GA
 ```
