@@ -16,11 +16,20 @@ Two options to install Alibaba Dragonwell are described below.
 - Option 1: Download and install pre-built Alibaba Dragonwell
   - You may download a pre-built Alibaba Dragonwell JDK from its GitHub page: https://github.com/alibaba/dragonwell8/releases
   - Uncompress the package to the installation directory.
-- Option 2: Install via YUM
-(Please stay tuned, will be available soon)
-Supports RedHat, CentOS, and AliOS only. 
-  - Add Aliyun's RPM repository to your /etc/repos.d/.
-  - Install Alibaba Dragonwell using YUM: `yum install dragonwell-8`
+- Option 2, Install via YUM
+
+Alibaba Dragonwell is officially supported and maintained in Alibaba Cloud Linux 2 (Aliyun Linux 2) YUM repository, and this repo should be also compatible with Aliyun Linux 17.1, Red Hat Enterprise Linux 7 and CentOS 7.
+
+* For users running Alibaba Cloud Linux 2 OS, you should be able to install Alibaba Dragonwell by simply running: `sudo yum install -y java-1.8.0-alibaba-dragonwell`;
+* For users running with aforementioned compatible distros, place a new repository file under `/etc/yum.repos.d` (e.g.: `/etc/repos.d/alinux-plus.repo`) with contents as follows, then you should be able to install Alibaba Dragonwell by executing: `sudo yum install -y java-1.8.0-alibaba-dragonwell`:
+```
+# plus packages provided by Aliyun Linux dev team
+[plus]
+name=AliYun-2.1903 - Plus - mirrors.aliyun.com
+baseurl=http://mirrors.aliyun.com/alinux/2.1903/plus/$basearch/
+gpgcheck=1
+gpgkey=http://mirrors.aliyun.com/alinux/RPM-GPG-KEY-ALIYUN
+```
 
 ### Enable Alibaba Dragonwell for Java applications.  
 To enable Alibaba Dragonwell JDK for your application, simply set `JAVA_HOME` to point to the installation directory of Alibaba Dragonwell.
