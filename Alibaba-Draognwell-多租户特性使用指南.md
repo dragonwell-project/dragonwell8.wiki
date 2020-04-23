@@ -8,18 +8,21 @@
 # 2, 基本用法
 ##
 使用多租户特性只需要下面两步：
-• 修改JVM参数添加多租户相关选项；
-• 修改使用应用、中间件等组件的Java代码，把相关代码逻辑改到租户中运行。
+- 修改JVM参数添加多租户相关选项；
+- 修改使用应用、中间件等组件的Java代码，把相关代码逻辑改到租户中运行。
 1.0, 初始化cgroup（如果需要CPU资源支持）
+
 如果不需要CPU资源支持(-XX:+TenantCpuThrottling)可以跳过这一步
 本步骤需要安装libcgroup-tools这个rpm包
 一般情况下使用下面命令可以初始化cgroup
-sudo <jdk_home>/bin/jgroup -g <group> -u <user>
-• <user>，<group>是执行多租户Java进程的Linux用户对应的Linux用户名和组。
-• 一般需要sudo权限了来操作cgroup
+`sudo <jdk_home>/bin/jgroup -g <group> -u <user>`
+- <user>，<group>是执行多租户Java进程的Linux用户对应的Linux用户名和组。
+- 一般需要sudo权限了来操作cgroup
 如果下面命令能正常执行就证明初始化成功了
-<jdk_home>/bin/java -XX:+MultiTenant -XX:+TenantCpuThrottling -version
+`<jdk_home>/bin/java -XX:+MultiTenant -XX:+TenantCpuThrottling -version`
 如果无法执行成功，可以用下面命令调试下看看哪一步出错
+```
 export JGROUP_DEBUG=true
 <jdk_home>/bin/java -XX:+MultiTenant -XX:+TenantCpuThrottling -version
-阿里经济体的机器上cgroup配置五花八门，配置错误的也不在少数，请先参考文档保证cgroup配置正确 https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/resource_management_guide/ch01
+```
+> 不同集群cgroup配置五花八门，配置错误的也不在少数，请先参考文档保证cgroup配置正确 https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/resource_management_guide/ch01
