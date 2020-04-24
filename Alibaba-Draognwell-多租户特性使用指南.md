@@ -12,6 +12,7 @@ JDK多租户技术的目的就是为平台型Java应用提供一个细粒度资�
 并不是为了普通单目的业务应用设计的，也不会让此类Java应用受益。
 
 ## 1.2, 实现原理
+[[/images/tenant-arch.png|Multi-tenant Architecture]]
 Alibaba Dragonwell多租户技术通过在JDK中创建虚拟的进程内容器“租户”，来让JVM可以识别出运行时代码所持有的资源组。
 
 # 2, 基本用法
