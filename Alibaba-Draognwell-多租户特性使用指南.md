@@ -17,11 +17,11 @@ JDK多租户技术的目的就是为平台型Java应用提供一个细粒度资�
 Alibaba Dragonwell多租户技术通过在JDK中创建虚拟的进程内容器“租户”，来让JVM可以识别出运行时代码所持有的资源组。
 
 # 2, 基本用法
-##
-使用多租户特性只需要下面两步：
+## 使用多租户特性只需要下面两步：
 - 修改JVM参数添加多租户相关选项；
 - 修改使用应用、中间件等组件的Java代码，把相关代码逻辑改到租户中运行。
-1.0, 初始化cgroup（如果需要CPU资源支持）
+
+## 2.0, 初始化cgroup（如果需要CPU资源支持）
 
 如果不需要CPU资源支持(-XX:+TenantCpuThrottling)可以跳过这一步
 本步骤需要安装libcgroup-tools这个rpm包
@@ -37,3 +37,32 @@ export JGROUP_DEBUG=true
 <jdk_home>/bin/java -XX:+MultiTenant -XX:+TenantCpuThrottling -version
 ```
 > 不同集群cgroup配置五花八门，配置错误的也不在少数，请先参考文档保证cgroup配置正确 https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/resource_management_guide/ch01
+
+## 2.1, 修改JVM参数添加多租户支持
+Dragonwell 8.3.3中添加了一些新的JVM参数用来精细的控制多租户特性的行为，应用可以根据需要打开、关闭部分的资源控制特性。
+| JVM选项 | 说明 | 必填？|
+|---|---|---|
+| -XX:+MultiTenant | 打开多租户功能，必须添加此参数才能使用任何多租户功能 | 是 |
+|-XX:+TenantHeapThrottling | 启用租户内存资源隔离，必须和-XX:+UseG1GC配合使用，不能和CMS、PS等GC策略搭配使用 | 否|
+|-XX:+TenantCpuThrottling | 启用租户CPU资源控制，基于Linux cgroup实现，需要安装libcgroup、libcgroup-tools才可以工作，如果使用RPM方式安装AJDK8，会自动处理依赖 | 否 |
+| -XX:+TenantDataIsolation | 启动系统静态变量隔离功能，JDK里面效果上静态的变量（static变量，threadlocal变量)将会被按照租户隔离，不同租户看到的是不同静态变量的副本，应用代码的静态变量不受影响; JDK的properties也会被按租户隔离，租户里调用System.setProperty不会影响其他租户 | 否 |
+
+## 2.2, 将受控代码移入租户
+Dragonwell 8.3.3提供了一套新的API位于`com.alibaba.tenant` 和`com.alibaba.rcm`包内，用来把代码放到租户空间执行。
+一个简单的HelloWorld例子
+```
+import com.alibaba.tenant.*;
+import com.alibaba.rcm.*;
+
+Iterable<Constraint> constraints = Stream.of(ResourceType.CPU_PERCENT.newConstraint(40),
+                                             ResourceType.HEAP_RETRAINED.newConstraint(64 * 1024 * 1024))
+                                         .collect(Collectors.toList());
+ResourceContainer tenant = TenantContainerFactory.instance().createContainer(constraints);
+Runnable task = ()->{
+    System.out.println("Hello from tenant container!");
+}
+tenant.run(task);
+```
+任意的Java逻辑包装成一个`Runnable`之后放到一个租户的`TenantContainer.run()`中执行，这个Runnable对象使用的任何资源都会受到该租户的控制
+
+# RCM API
