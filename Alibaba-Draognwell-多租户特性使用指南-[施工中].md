@@ -66,7 +66,11 @@ tenant.run(task);
 # RCM API
 Alibaba Dragonwell提供了一套抽象的管控受控代码执行的框架，我们称之为RCM框架（Resource Control Management），他为平台型应用提供了同意的抽象接口，多租户功能（MultiTenant）是针对RCM框架的一个具体实现。
 
-## 创建多租户ResourceContainer
+# ResourceContainer和TenantContainer
+
+
+# 资源管控实战
+## 创建多租户TenantContainer
 代码可以能通过静态方法`TenantContainer.create()`来创建租户对象，示例代码如下
 ```
 TenantContainer tenant = TenantContainer.create(new TenantConfiguration()
