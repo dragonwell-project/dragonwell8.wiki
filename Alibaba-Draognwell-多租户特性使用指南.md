@@ -48,12 +48,10 @@ Dragonwell 8.3.3中添加了一些新的JVM参数用来精细的控制多租户�
 | -XX:+TenantDataIsolation | 启动系统静态变量隔离功能，JDK里面效果上静态的变量（static变量，threadlocal变量)将会被按照租户隔离，不同租户看到的是不同静态变量的副本，应用代码的静态变量不受影响; JDK的properties也会被按租户隔离，租户里调用System.setProperty不会影响其他租户 | 否 |
 
 ## 2.2, 将受控代码移入租户
-Dragonwell 8.3.3提供了一套新的API位于`com.alibaba.tenant` 和`com.alibaba.rcm`包内，用来把代码放到租户空间执行。
-一个简单的HelloWorld例子
+平台型Java应用需要使用多租户API，通过编程的方式配置受控代码可以使用的资源上限，并把受控代码包装起来执行，这样受控代码才消耗的资源才可以被管控起来。
+Dragonwell 8.3.3提供了一套新的API位于`com.alibaba.tenant` 和`com.alibaba.rcm`包内，用来把代码放到租户空间执行，后面会详细介绍。
+下面是一个简单的HelloWorld例子
 ```
-import com.alibaba.tenant.*;
-import com.alibaba.rcm.*;
-
 Iterable<Constraint> constraints = Stream.of(ResourceType.CPU_PERCENT.newConstraint(40),
                                              ResourceType.HEAP_RETRAINED.newConstraint(64 * 1024 * 1024))
                                          .collect(Collectors.toList());
@@ -63,6 +61,7 @@ Runnable task = ()->{
 }
 tenant.run(task);
 ```
-任意的Java逻辑包装成一个`Runnable`之后放到一个租户的`TenantContainer.run()`中执行，这个Runnable对象使用的任何资源都会受到该租户的控制
+上面的task是一段Java逻辑，可以看作受控的轻量级应用代码，`tenant.run(task)`调用将会在当前线程执行这段代码，并且控制它消耗的CPU资源不超过单核心的40%，最大内存资源不超过64MB。
 
 # RCM API
+Alibaba Dragonwell提供了一套抽象的管控受控代码执行的框架，我们称之为RCM框架（Resource Control Management），他为平台型应用提供了同意的抽象接口，多租户功能（MultiTenant）是针对RCM框架的一个具体实现。
