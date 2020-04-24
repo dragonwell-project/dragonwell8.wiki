@@ -65,3 +65,65 @@ tenant.run(task);
 
 # RCM API
 Alibaba Dragonwell提供了一套抽象的管控受控代码执行的框架，我们称之为RCM框架（Resource Control Management），他为平台型应用提供了同意的抽象接口，多租户功能（MultiTenant）是针对RCM框架的一个具体实现。
+
+## 创建多租户ResourceContainer
+代码可以能通过静态方法`TenantContainer.create()`来创建租户对象，示例代码如下
+```
+TenantContainer tenant = TenantContainer.create(new TenantConfiguration()
+                              .limitMemory(64 * 1024 * 1024)
+                              .limitCpuShares(1024));
+```
+
+## 将代码移入租户空间执行
+多租户JVM启动之后并不会自动创建任何租户，如果没有显示的调用TenantContainer.run，所有的Java代码运行于默认的非租户空间，我们称之为“ROOT租户”，这些代码是不受多租户资源管控的。
+ROOT租户和一般租户的分界线就在`TenantContainer.run(Runnable task)`中task参数的run方法，如下面代码所示：
+```
+/*租户外*/
+tenant.run (
+    ()-> {
+         /*租户内*/
+    }
+}
+/*租户外*/
+```
+
+## 已经运行起来的ROOT租户的线程attach进一般租户
+已经运行起来的线程，只能通过`TenantContainer.run()`把应用的代码逻辑放到租户空间执行，这个方法实现上是修改了当前线程对象的一些状态（在JVM中，java层不可见），使得在`TenantContainer.run()`这个方法执行期间所有资源消耗挂靠在该租户上。
+```
+Thread t = new Thread(
+    ()->{
+        tenant.run(
+            ()-> {
+                /*这个作用域的代码将被Root租户创建的线程t执行，并且运行在tenant租户里，受tenant租户的资源管控*/
+            });
+    });
+t.start();
+```
+> 目前禁止嵌套执行TenantContainer.run()方法，不能从租户A的run方法里面调用租户B的run方法。
+
+## 完全在租户内执行的线程
+如下面代码所示的线程创建出来后就会一直租户空间执行，一般Java线程的入口Thread.run()会被多租户功能修改掉。
+```
+tenant.run(
+    ()-> {
+         Thread threadInTenant = new Thread(task);
+         threadInTenant.start(); /* threadInTenant这个线程会一启动就在租户tenant里运行 */
+    });
+```
+
+## 从租户内临时切换到ROOT租户执行一段代码
+从租户内临时切换到ROOT租户执行一段代码
+```
+tenant.run(()-> {
+    /*租户内*/
+    TenantContainer.primitiveRunInRoot(()->{
+        /*这里面的代码会临时切换到ROOT租户执行，所消耗资源不会算在当前租户*/
+    });
+    /*租户内*/
+   long data = TenantContainer.primitiveRunInRoot(()->{
+        /*这里面的代码会临时切换到ROOT租户执行，所消耗资源不会算在当前租户*/
+        return 0;
+   });
+   /*租户内*/
+});
+```
