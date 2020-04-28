@@ -55,7 +55,7 @@ Dragonwell 8.3.3中添加了一些新的JVM参数用来精细的控制多租户�
 |---|---|---|
 | -XX:+MultiTenant | 打开多租户功能，必须添加此参数才能使用任何多租户功能 | 是 |
 |-XX:+TenantHeapThrottling | 启用租户内存资源隔离，必须和-XX:+UseG1GC配合使用，不能和CMS、PS等GC策略混合使用 | 否|
-|-XX:+TenantCpuThrottling | 启用租户CPU资源控制，基于Linux cgroup实现，需要安装libcgroup、libcgroup-tools才可以工作，如果使用RPM方式安装AJDK8，会自动处理依赖 | 否 |
+|-XX:+TenantCpuThrottling | 启用租户CPU资源控制，基于Linux cgroup实现，RHEL兼容的发行版上需要安装libcgroup、libcgroup-tools RPM包才可以工作，其他发行版请安装对应的软件包。 | 否 |
 | -XX:+TenantDataIsolation | 启动系统静态变量隔离功能，JDK里面效果上静态的变量（static变量，threadlocal变量)将会被按照租户隔离，不同租户看到的是不同静态变量的副本，应用代码的静态变量不受影响; JDK的properties也会被按租户隔离，租户里调用System.setProperty不会影响其他租户 | 否 |
 
 ## 2.3 将受控代码移入租户
