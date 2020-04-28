@@ -19,9 +19,9 @@ Alibaba Dragonwell多租户技术通过在JDK中创建虚拟的进程内容器�
 # 2 基本用法
 ## 使用多租户特性只需要下面三步：
 - 初始化多租户能力
-多租户CPU管控的能力在Linux上面是依赖于[cgroup(Linux control groups)](http://man7.org/linux/man-pages/man7/cgroups.7.html)这个特性来实现的，所以需要root权限做一些初始化工作。
+多租户CPU管控的能力在Linux上面是依赖于[cgroup(Linux control groups)](http://man7.org/linux/man-pages/man7/cgroups.7.html)这个特性来实现的，所以需要root权限做一些初始化工作。主要目的是为了特定用户创建一个顶级的有读写权限的cgroup目录，这样后续启动租户就不再需要root权限。
 > 如果不使用基于线程（未来会开源基于协程的管控能力）的CPU管控能力，可以忽略这一步。
-
+> 这个目录层级是面向单个用户的运行时环境，目前不支持为同一个容器中多个用户同时初始化。
 - 修改JVM参数添加多租户相关选项；
 Alibaba Dragonwell JDK的多租户特性以及每个子特性，都可以通过JVM选项的方式打开或关闭，这样应用可以方便的根据实际需求要求JVM只管控部分资源或提供部分隔离支持。
 - 修改使用应用、中间件等组件的Java代码，把相关代码逻辑改到租户中运行。
