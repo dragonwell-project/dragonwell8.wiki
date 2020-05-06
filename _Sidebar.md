@@ -1,4 +1,4 @@
-* [Home](https://github.com/alibaba/dragonwell8/wiki)
+* [Home](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell-8-Wiki)
 * User Docs
   * English
     * [User Guide](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-User-Guide)
