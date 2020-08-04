@@ -1,4 +1,15 @@
 If you are suffering from a slow network, the following mirrors might help.
+# 8.4.4GA
+| File name | China mainland | United States |
+|---|---|---|
+| Alibaba_Dragonwell_8.4.4-GA_Linux_x64.tar.gz| [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.4.4-GA/Alibaba_Dragonwell_8.4.4-GA_Linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.4.4_jdk8u262-ga/Alibaba_Dragonwell_8.4.4-GA_Linux_x64.tar.gz) |
+| Alibaba_Dragonwell_8.4.4-GA_source.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.4.4-GA/Alibaba_Dragonwell_8.4.4-GA_source.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.4.4_jdk8u262-ga/Alibaba_Dragonwell_8.4.4-GA_source.tar.gz) |
+| Alibaba_Dragonwell_8.4.4-Experimental_Windows_x64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.4.4-GA/Alibaba_Dragonwell_8.4.4-Experimental_Windows_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.4.4_jdk8u262-ga/Alibaba_Dragonwell_8.4.4-Experimental_Windows_x64.tar.gz) |
+| java8-api-8.4.4-javadoc.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.4.4-GA/java8-api-8.4.4-javadoc.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.4.4_jdk8u262-ga/java8-api-8.4.4-javadoc.jar) |
+| java8-api-8.4.4-sources.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.4.4-GA/java8-api-8.4.4-sources.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.4.4_jdk8u262-ga/java8-api-8.4.4-sources.jar) |
+| java8-api-8.4.4.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.4.4-GA/java8-api-8.4.4.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.4.4_jdk8u262-ga/java8-api-8.4.4.jar) |
+
+
 # 8.3.3GA
 | File name | China mainland | United States |
 |---|---|---|
