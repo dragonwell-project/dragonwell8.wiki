@@ -8,8 +8,11 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.4.4) (build 25.262-b10, mixed mod
 ### Wisp
 - [Issue 113](https://github.com/alibaba/dragonwell8/issues/113)
 ### JFR
-- [Issue 108](https://github.com/alibaba/dragonwell8/issues/108)
-- [Issue 112](https://github.com/alibaba/dragonwell8/issues/112)
+- Revert old JFR implementation
+  - [Issue 108](https://github.com/alibaba/dragonwell8/issues/108)
+- Backport JEP: JFR Event Streaming and some related issues
+  - [Issue 112](https://github.com/alibaba/dragonwell8/issues/112)
+  - https://openjdk.java.net/jeps/349
 ### Base JDK
 - [Issue 108](https://github.com/alibaba/dragonwell8/issues/108) Upgraded to OpenJDK8u262-ga
 ### Bug fixes
