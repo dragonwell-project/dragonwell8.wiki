@@ -63,10 +63,10 @@ After enabling Wisp2, the execution performance has increased by nearly ten time
 In the history of Java, J2EE specifications provide guiding suggestions for Java Server Application Programming Models. Some specifications such as Servlet and JDBC are providing concurrency capabilities based on threads: Servlet containers usually use thread pools to handle concurrent services for multiple requests. During request processing, databases CRUD are invoked through JDBC, which requires blocking threads. However, this request is handled in a separate thread, so we don't need to worry about this kind of blocking.
 
 
-In recent years, we can see that the server side programming ecosystem has turned to asynchronously. For example, the asynchronous support of Servlet 3.0 and Vert.X all use asynchronous technology. The fundamental reason to promote the development of these technologies is that the rapid increase of the Internet, which rise the extreme requirements for single-machine processing capability. However, thread blocking models are usually limited by the scheduling capability of the OS on threads.The asynchronous model can starts only a small number of threads and perform batch callback processing for different requests, and minimize the intervention of OS in thread scheduling to achieve higher performance.
+In recent years, we can see that the server-side programming ecosystem has turned to asynchronously. For example, the asynchronous support of Servlet 3.0 and Vert.X all use asynchronous technology. The fundamental reason to promote the development of these technologies is that the rapid increase of the Internet, which rise the extreme requirements for single-machine processing capability. However, thread blocking models are usually limited by the scheduling capability of the OS on threads. The asynchronous model can starts only a small number of threads and perform batch callback processing for different requests, and minimize the intervention of OS in thread scheduling to achieve higher performance.
 
 
-Java provides the fundamental I/O infrastructure such as NIO and AIO, which can help us create high-performance java server programs in a non-blocking event-driven model. In this context, excellent IO frameworks like Netty gives us a new choice to write pure Asynchronous Service. When programming in this kind of framework, we need to be very careful . Usually, callbacks of IO events occur in the IO thread. If a blocking call is accidentally introduced into the callback, as a result, subsequent I/O events can't be processed in time, which affects the processing of the entire event framework. Therefore, we introduce coroutine to reduce the difficulty of writing asynchronous programs.
+Java provides the fundamental I/O infrastructure such as NIO and AIO, which can help us create high-performance java server programs in a non-blocking event-driven model. In this context, excellent IO frameworks like Netty gives us a new choice to write pure Asynchronous Service. When programming in this kind of framework, we need to be very careful. Usually, callbacks of IO events occur in the IO thread. If a blocking call is accidentally introduced into the callback, as a result, subsequent I/O events can't be processed in time, which affects the processing of the entire event framework. Therefore, we introduce coroutine to reduce the difficulty of writing asynchronous programs.
 ### 
 ## Improve performance by using asynchronous and coroutine
 ```java
@@ -120,7 +120,7 @@ Wisp is based on JVM stack operation, combined with Runtime's supports for block
 # Scope
 
 
-Based on the JKU coroutine of the DaVinci project, Wisp is a native context switching solution of JVM. It does not affect the efficiency of code execution, and can suspend the coroutine without maintenance costs, completely transparent to application code.
+Based on the JKU coroutine of the DaVinci project, Wisp is a native context switching solution of JVM. It does not affect the efficiency of code execution and can suspend the coroutine without maintenance costs, completely transparent to application code.
 
 
 Loom, as a future standard, proposes the `VirtualThread` API to allow users to explicitly create coincidences. Wisp2 chooses not to provide APIs, instead, and provides a new implementation mechanism for `Thread` (the standard does not specify the implementation method of Thread, which can be pthread or user-level Thread), from the user's point of view, it is fully compatible with the current Java standard. Orientations are different from each other from this perspective, and the reason is simple:
@@ -187,7 +187,7 @@ The Wisp implementation contains some specific threads:
 
 
 ## Scheduling
-The carrier thread itself continuously pulls a coroutine from the workQueue, which will be scheduled for execution. In this case, the coroutine is bond to the carrier. When the coroutine needs to be suspended during execution, it will switch to the context of the carrier thread and continue to trigger scheduling. When the carrier finds its queue empty, it will consider stealing tasks to help other carriers reduce pressure. Let's take JDBC running in coroutine as an example:
+The carrier thread itself continuously pulls a coroutine from the workQueue, which will be scheduled for execution. In this case, the coroutine is bond to the carrier. When the coroutine needs to be suspended during execution, it will switch to the context of the carrier thread and continue to trigger schedule. When the carrier finds its queue empty, it will consider stealing tasks to help other carriers reduce pressure. Let's take JDBC running in coroutine as an example:
 
 
 1. The coroutine reads the socket at the bottom of the JDBC driver. At this time, the data packet has not been received. The coroutine needs to wait, so it
@@ -238,17 +238,17 @@ The `ThreadLocal` class is semantically equivalent to "CoroutineLocal" when runn
 - `public StackTraceElement[] getStackTrace()`: Returns an array of stack trace elements representing the stack dump of this coroutine.
 - `public static void yield()`: A hint to the scheduler that the current coroutine is willing to yield its current use of a processor.
 - `public static void sleep(long millis) throws InterruptedException`: Causes the currently executing coroutine to sleep (temporarily cease execution) for the specified number of milliseconds, subject to the precision and accuracy of system timers and schedulers. The coroutine does not lose ownership of any monitors.
-- `public void start()`: All newly opened Threads will be transformd to a new Wisp coroutine and the Thread.run() method will be converted to run in a coroutine: causes this coroutine to begin execution; the Java Virtual Machine calls the `run` method of this coroutine.
+- `public void start()`: All newly opened Threads will be transformed to a new Wisp coroutine and the Thread.run() method will be converted to run in a coroutine: causes this coroutine to begin execution; the Java Virtual Machine calls the `run` method of this coroutine.
 - `public void interrupt()`: Interrupts this coroutine.
 - `public static boolean interrupted()`: Tests whether the current coroutine has been interrupted.
 - `public boolean isInterrupted()`: Tests whether this coroutine has been interrupted.
-- `public final void setDaemon(boolean on)`: Marks this coroutine as either a daemon coroutine or a user coroutine.
+- `public final void setDaemon(boolean on)`: Marks this coroutine as either a daemon coroutine or a user coroutine.
 - `public final boolean isDaemon()`: Tests if this coroutine is a daemon coroutine.
-- `public final void setName(String name)`: Changes the name of this coroutine to be equal to the argument `name`.
+- `public final void setName(String name)`: Changes the name of this coroutine to be equal to the argument `name`.
 - `public final String getName()`: Returns this coroutine's name.
 - `public final boolean isAlive()`: Tests if this coroutine is alive. A coroutine is alive if it has been started and has not yet died.
 - `public final void join() throws InterruptedException`: Waits for this coroutine to die.
-- `public static boolean holdsLock(Object obj)`: Returns `true` if and only if the current coroutine holds the monitor lock on the specified object.
+- `public static boolean holdsLock(Object obj)`: Returns `true` if and only if the current coroutine holds the monitor lock on the specified object.
 - `public long getId()`: Returns the identifier of this coroutine.
 
 
@@ -267,9 +267,9 @@ All uses of methods in the `ThreadLocal` class are isolated at a coroutine level
 
 
 ### java.lang.Object APIs
-`public final void wait() throws InterruptedException`: Causes the current coroutine to wait until it is awakened, typically by being notified or interrupted. During this time, the current coroutine will be scheduled to another coroutine.
-`public final void notify()`: Wakes up a single coroutine that is waiting on this object's monitor.
-`public final void notifyAll()`: Wakes up all coroutines that are waiting on this object's monitor.
+`public final void wait() throws InterruptedException`: Causes the current coroutine to wait until it is awakened, typically by being notified or interrupted. During this time, the current coroutine will be scheduled to another coroutine.
+`public final void notify()`: Wakes up a single coroutine that is waiting on this object's monitor.
+`public final void notifyAll()`: Wakes up all coroutines that are waiting on this object's monitor.
 
 
 ## Locking
@@ -293,27 +293,28 @@ Inside the Java Virtual Machine, ObjectMonitor changes from thread-level object 
 
 
 ## Biased Lock
-The biased lock, which Wisp does not support due to the complexity of the internal implementation and  the removal in the future, will be forcibly closed.
+The biased lock, which Wisp does not support due to the complexity of the internal implementation and the removal in the future, will be forcibly closed.
 
 ## JNI blocking
 If the user code is blocking in self-written JNI, which at this point does not have Wisp scheduling logic,  it will block the entire carrier thread, resulting in a large number of coroutines that cannot be scheduled. Currently, most IO operations are carried out through Netty, JDBC, HttpClient, etc., hence, it is rare to encounter self-written blocking JNI, nevertheless, there are some exceptions:
-• Netty: Netty has a native-transport mode, which will directly block in Epoll JNI, see #FAQ
-• UNIXProcess: If you use the `Process` interface to create a child process, the wait system call will be blocked. See #Blacklist for the solution
+
+- Netty: Netty has a native-transport mode, which will directly block in Epoll JNI, see [faq](https://github.com/alibaba/dragonwell8/wiki/Wisp-Documentation#faq)
+- UNIXProcess: If you use the `Process` interface to create a child process, the wait system call will be blocked. See [exclude list](https://github.com/alibaba/dragonwell8/wiki/Wisp-Documentation#the-allthreadsaswisp-exclude-list) for the solution
 
 
 ## Disk IO
 IO events are mainly monitored and distributed through epoll, which does not support disk file fd, hence the nonsupport for coroutines among this part of APIs. The carrier will be blocked once blocking happens while reading and writing disk files. In the follow-up, we will consider for support through io_uring.
 
 
-## Muiti-core performance
-Since most of the existing business scenarios use 4-16 core virtual machines and containers, Wisp has performed indepth performance tuning for them. When the number of cores increases (such as 64 cores), a lot of resources will be wasted in terms of scheduling, which is our subsequent optimization goal.
+## Multi-core performance
+Since most of the existing business scenarios use 4-16 core virtual machines and containers, Wisp has deeply optimized for these configurations. When the number of cores increases (such as 64 cores), a lot of resources will be wasted in terms of scheduling, which is our subsequent optimization goal.
 
 
 # Advanced options
 
 
 ## The AllThreadsAsWisp exclude list
-The `-Dcom.alibaba.wisp.threadAsWisp.black` option can prohibit some threads from being converted into coroutines, which can avoid some threads that are blocked in JNI for a long time from affecting coroutine scheduling. Three approaches are supported:
+The `-Dcom.alibaba.wisp.threadAsWisp.black` option can prohibit some threads from being converted into coroutines, which can avoid some threads that are blocked in JNI for a long time from affecting coroutine scheduling. Three approaches are supported:
 
 - Thread name: start with `name:`, support wildcards, for example: `-Dcom.alibaba.wisp.threadAsWisp.black=name:biz-thread-*`
 - Package name: start with `package:`, wildcards are not supported
@@ -326,16 +327,16 @@ Support for combined usages, threads will not be converted into coroutines if th
 
 
 
-# Performance 
+# Performance 
 
 
 ## Switching of Coroutines
 Tested on a physical machine with a CPU frequency of 2.5GHz, coroutine switching can happen 14 million times per second on average.
-In a typical scenario with 2000qps and 10 RPCs per request on an 8-core machine, each core needs to be switched 20000 * 2 * 2/8 = 10000 times per second, every time it occupies about 1/1400 of the CPU, less than one thousandth.
+In a typical scenario with 2000qps and 10 RPCs per request on an 8-core machine, each core needs to be switched 20000 * 2 * 2/8 = 10000 times per second, every time it occupies about 1/1400 of the CPU, less than one-thousandth.
 
 
 ## Web Framework Benchmarks
-Techempower Web Framework Benchmarks is the authoritative test framework in the webserver field. Wisp mainly optimizes IO-intensive scenarios, hence, we use this framework for performance verification, and a 10% to 30% growth is obtained. For more details, please check the performance section of [http://dragonwell-jdk.io/.](http://dragonwell-jdk.io/.)
+Techempower Web Framework Benchmarks is the authoritative test framework in the webserver field. Wisp mainly optimizes IO-intensive scenarios, hence, we use this framework for performance verification, and a 10% to 30% growth is obtained. For more details, please check the performance section of [dragonwell-jdk.io](http://dragonwell-jdk.io/)
 
 
 ## Applications for production environments
@@ -354,7 +355,7 @@ Wisp has undergone 4 years of R&D iteration. There are about 100 thousand instan
 # FAQ
 
 
-Q: Why does the overhead remain diminutive despite the cost on coroutine switching?
+Q: Why does the overhead remain diminutive despite the cost of coroutine switching?
 A: We have always emphasized that coroutines are suitable for IO-intensive scenarios, which means that usually tasks will be blocked on IO events for a short period of time, and then scheduled. In this case, as long as the system's CPU is not being fully occupied, using a simple FIFO(First-In First-Out) scheduling strategy can basically ensure a fair scheduling. At the same time, we use a completely lock-free scheduling implementation, which considerably reduces the scheduling overhead compared with the cost of kernel.
 
 
@@ -384,7 +385,6 @@ Wisp supports coroutine stacktrace display in jstack as the form below:
 - `steal` indicates the number of times that work stealing has occurred
 - `preempt` indicates the number of coroutine preemptions
 - Stacktraces of this coroutine will be shown below
-
 
 
 
