@@ -429,9 +429,9 @@ A: ForkJoinPool本身十分优秀，但是不太适合Wisp2的场景。
 
 jstack工具已经支持了协程，格式如下
 
-
+```
  - Coroutine [0x7f227dae47e0] "http-nio--exec-5" #643 active=2394347 steal=378779 steal_fail=968 preempt=0 park=0/-1
-
+```
 
 - "http-nio--exec-5" 里面显示的是被转成协程的线程名字
 - active表示协程被调度的次数
