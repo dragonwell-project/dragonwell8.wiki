@@ -340,8 +340,8 @@ carrier线程本身会执行不断从workQueue上拉取协程，并切换至该�
 假如用户代码阻塞在了JNI，这个阻塞点没有Wisp调度相关的逻辑，因此会阻塞整个carrier，导致大量协程没法被调度。在当今大部分IO都通过netty、JDBC、HttpClient来进行，因此很少会遇到自行编写阻塞JNI，但是有一些例外
 
 
-- Netty: netty有一个native-transport模式，会直接阻塞在Epoll JNI，解决办法见 #FAQ
-- UNIXProcess: 使用Process接口创建子进程是，会阻塞在wait系统调用，解决办法见 #全转黑名单
+- Netty: netty有一个native-transport模式，会直接阻塞在Epoll JNI，解决办法见 [FAQ](https://github.com/alibaba/dragonwell8/wiki/Wisp%E6%96%87%E6%A1%A3#faq)
+- UNIXProcess: 使用Process接口创建子进程是，会阻塞在wait系统调用，解决办法见 [全转黑名单](https://github.com/alibaba/dragonwell8/wiki/Wisp%E6%96%87%E6%A1%A3#%E5%85%A8%E8%BD%AC%E9%BB%91%E5%90%8D%E5%8D%95)
 
 
 
