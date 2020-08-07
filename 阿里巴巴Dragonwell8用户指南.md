@@ -255,6 +255,7 @@ $ jstack $! | grep -A1 -- '- Coroutine'
 ```
 可以看到最上方的frame上的方法是协程切换，因为线程调用了sleep，yield出了执行权。
 
+更多Wisp的设计实现与API相关信息，请参考[Wisp文档](https://github.com/alibaba/dragonwell8/wiki/Wisp%E6%96%87%E6%A1%A3)。
 
 # 获取支持
 如果您需要获取关于Alibaba Dragonwell的支持信息，请首先查看Alibaba Dragonwell FAQ文档。
