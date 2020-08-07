@@ -212,6 +212,41 @@ Enhance the flame graph view to support aggregating the allocation thread stacks
 > 1.Go to Window | Show View | Other...  
 > 2.Select Mission Control / Flame View  
 
+# Wisp
+Wisp provides a user-mode thread implementation on the JVM. When Wisp2 feature is turned on, Java threads are no longer simply mapped to kernel-level threads but correspond to a coroutine. The JVM schedules a large number of coroutines on a small number of core lines to reduce the scheduling overhead of the kernel and improve the performance of the webserver. For more technical details, see Wisp documentation.
+[[https://github.com/alibaba/dragonwell8/wiki/images/wisp_framework.png | ]]
+
+## Usage
+Just add JVM parameters to starting the use of Wisp2. Let's introduce a simple test:
+```Java
+public class Sleep {
+    public static void main(String[] args) {
+        for (int i = 0; i < 1000; i++) {
+            new Thread(() -> {
+                try {
+                    Thread.sleep(1000);
+                } catch (InterruptedException e) { /* pass */}
+            }).start();
+        }
+    }
+}
+```
+```Shell
+$ javac Sleep.java
+$ java -XX:+UnlockExperimentalVMOptions -XX:+UseWisp2 Sleep &
+$ jstack $! | grep -A1 -- '- Coroutine' 
+```
+```
+ - Coroutine [0x7f6d6d60fb20] "Thread-978" #1076 active=1 steal=0 steal_fail=0 preempt=0 park=0/-1
+        at java.dyn.CoroutineSupport.unsafeSymmetricYieldTo(CoroutineSupport.java:138)
+--
+ - Coroutine [0x7f6d6d60f880] "Thread-912" #1009 active=1 steal=0 steal_fail=0 preempt=0 park=0/-1
+        at java.dyn.CoroutineSupport.unsafeSymmetricYieldTo(CoroutineSupport.java:138)
+
+...
+```
+We can see that the method on the top frame is the `coroutine switch` because the thread calls sleep and yielding the execution flow.
+
 # Support
 Please take a look at Alibaba Dragonwell FAQ for support.
 Or send mail to dragonwell_use@googlegroups.com for more help.
