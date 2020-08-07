@@ -6,7 +6,8 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.4.4) (build 25.262-b10, mixed mod
 ```
 ## Features
 ### Wisp
-- [Issue 113](https://github.com/alibaba/dragonwell8/issues/113)
+- [Wisp Documentation](https://github.com/alibaba/dragonwell8/wiki/Wisp-Documentation)
+  - [Issue 113](https://github.com/alibaba/dragonwell8/issues/113) 
 ### JFR
 - Revert old JFR implementation
   - [Issue 108](https://github.com/alibaba/dragonwell8/issues/108)
