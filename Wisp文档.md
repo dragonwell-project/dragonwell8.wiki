@@ -205,7 +205,7 @@ Wisp2实现依赖了epoll专有特性，目前仅支持Linux操作系统。
 
 
 ## 工作线程
-![wisp2.png](https://intranetproxy.alipay.com/skylark/lark/0/2020/png/129931/1591321843955-740d6b7a-c144-40ee-803f-e5dad5798d19.png#align=left&display=inline&height=812&margin=%5Bobject%20Object%5D&name=wisp2.png&originHeight=812&originWidth=1620&size=323897&status=done&style=none&width=1620)
+![wisp2.png](https://github.com/alibaba/dragonwell8/wiki/images/wisp_workers.png#align=left&display=inline&height=812&margin=%5Bobject%20Object%5D&name=wisp2.png&originHeight=812&originWidth=1620&size=323897&status=done&style=none&width=1620)
 
 
 Wisp实现内部包含一些线程:
@@ -237,7 +237,7 @@ carrier线程本身会执行不断从workQueue上拉取协程，并切换至该�
 
 ## 全转
 使用 `-XX:+UseWisp2` 开启Wisp2后，提供了一种新的线程实现。用户代码继续使用Thread接口，而pthread(内核级线程)被替换成WispTask(用户态线程)。
-![image.png](https://intranetproxy.alipay.com/skylark/lark/0/2020/png/10801/1596531353449-5c9702a5-c940-40e5-8aa8-4f8017955d16.png#align=left&display=inline&height=475&margin=%5Bobject%20Object%5D&name=image.png&originHeight=950&originWidth=926&size=179006&status=done&style=none&width=463)
+![image.png](https://github.com/alibaba/dragonwell8/wiki/images/wisp_framework.png#align=left&display=inline&height=475&margin=%5Bobject%20Object%5D&name=image.png&originHeight=950&originWidth=926&size=179006&status=done&style=none&width=463)
 
 
 
