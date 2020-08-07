@@ -219,6 +219,43 @@ jinfo -flag ArrayAllocationWarningSize=536870912 <pid>
 > 1.窗口 | 显示视图 | 其他...  
 > 2.选择 Mission Control / Flame View  
 
+# Wisp
+Wisp在JVM上提供了一种用户态的线程实现。开启Wisp2后，Java线程不再简单地映射到内核级线程，而是对应到一个协程，JVM在少量内核线上调度大量协程执行，以减少内核的调度开销，提供web服务器的性能。更多技术细节详见Wisp文档。
+[[https://github.com/alibaba/dragonwell8/wiki/images/wisp_framework.png | ]]
+
+## 用法
+只需添加JVM参数即可开启Wisp2。引入一个简单测试：
+```Java
+public class Sleep {
+    public static void main(String[] args) {
+        for (int i = 0; i < 1000; i++) {
+            new Thread(() -> {
+                try {
+                    Thread.sleep(1000);
+                } catch (InterruptedException e) { /* pass */}
+            }).start();
+        }
+    }
+}
+```
+```Shell
+$ javac Sleep.java
+$ java -XX:+UnlockExperimentalVMOptions -XX:+UseWisp2 Sleep &
+$ jstack $! | grep -A1 -- '- Coroutine' 
+```
+随后可以通过jstack观察到起来的线程都以协程的方式在运行了。
+```
+ - Coroutine [0x7f6d6d60fb20] "Thread-978" #1076 active=1 steal=0 steal_fail=0 preempt=0 park=0/-1
+        at java.dyn.CoroutineSupport.unsafeSymmetricYieldTo(CoroutineSupport.java:138)
+--
+ - Coroutine [0x7f6d6d60f880] "Thread-912" #1009 active=1 steal=0 steal_fail=0 preempt=0 park=0/-1
+        at java.dyn.CoroutineSupport.unsafeSymmetricYieldTo(CoroutineSupport.java:138)
+
+...
+```
+可以看到最上方的frame上的方法是协程切换，因为线程调用了sleep，yield出了执行权。
+
+
 # 获取支持
 如果您需要获取关于Alibaba Dragonwell的支持信息，请首先查看Alibaba Dragonwell FAQ文档。
 或者您也可以发送电子邮件到 dragonwell_use@googlegroups.com 寻找帮助。
