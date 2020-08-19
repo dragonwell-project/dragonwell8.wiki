@@ -355,15 +355,18 @@ Wisp has undergone 4 years of R&D iteration. There are about 100 thousand instan
 # FAQ
 
 
-Q: Why does the overhead remain diminutive despite the cost of coroutine switching?
+Q: Why the scheduling overhead of coroutines is smaller?
+
 A: We have always emphasized that coroutines are suitable for IO-intensive scenarios, which means that usually tasks will be blocked on IO events for a short period of time, and then scheduled. In this case, as long as the system's CPU is not being fully occupied, using a simple FIFO(First-In First-Out) scheduling strategy can basically ensure a fair scheduling. At the same time, we use a completely lock-free scheduling implementation, which considerably reduces the scheduling overhead compared with the cost of kernel.
 
 
 Q: Netty's native-transport blocks coroutine scheduling
+
 A: You can also use `-Dio.netty.noUnsafe=true`, despite that, other unsafe functions might be affected. For netty version 4.1.25 and above, it is supported to close jni epoll only through `-Dio.netty.transport.noNative=true`, see [358249e5](https://github.com/netty/netty/commit/358249e5c9b3f832ae88b3ae9cf9f692106d4cc6#diff-0ff9e09231c1b84a4f2cd0436dd5e86e)
 
 
 Q: Why doesn't Wisp2 use the ForkJoinPool to implement scheduling
+
 A: ForkJoinPool itself is excellent, nonetheless, it is not suitable for Wisp2 scenarios. 
 For easy understanding, we can regard a coroutine wake up as an `Executor.execute()` operation. Although `ForkJoinPool` supports task stealing, the `execute()` is a random or a current thread queue operation (depending on whether it is asynchronous), which will cause a coroutine to be awakened in a random thread.
 The cost of a coroutine stealing operation is a bit high while in Wisp, so we need an affinity to keep the coroutine tied to a fixed thread as much as possible. Work-stealing only occurs when the thread is busy. We implemented the work-stealing strategy to support this feature. Judging from various indicators such as scheduling overhead/delay, the performance is basically the same as `ForkJoinPool`.
