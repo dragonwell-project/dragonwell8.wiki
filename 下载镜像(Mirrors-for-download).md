@@ -1,4 +1,14 @@
 If you are suffering from a slow network, the following mirrors might help.
+# 8.5.4GA
+| File name | China mainland | United States |
+|---|---|---|
+| Alibaba_Dragonwell_8.5.4-GA_Linux_x64.tar.gz| [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.4-GA/Alibaba_Dragonwell_8.5.4-GA_Linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.4_jdk8u272-ga/Alibaba_Dragonwell_8.5.4-GA_Linux_x64.tar.gz) |
+| Alibaba_Dragonwell_8.5.4-Experimental_Windows_x64.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.4-GA/Alibaba_Dragonwell_8.5.4-GA_Experimental_Windows_x64.zip) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.4_jdk8u272-ga/Alibaba_Dragonwell_8.5.4-GA_Experimental_Windows_x64.zip) |
+| java8-api-8.5.4-javadoc.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.4-GA/java8-api-8.5.4-javadoc.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.4_jdk8u272-ga/java8-api-8.5.4-javadoc.jar) |
+| java8-api-8.5.4-sources.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.4-GA/java8-api-8.5.4-sources.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.4_jdk8u272-ga/java8-api-8.5.4-sources.jar) |
+| java8-api-8.5.4.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.4-GA/java8-api-8.5.4.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.4_jdk8u272-ga/java8-api-8.5.4.jar) |
+
+> [SHA256 checksum](https://github.com/alibaba/dragonwell8/releases/tag/dragonwell-8.4.4_jdk8u262-ga)
 # 8.4.4GA
 | File name | China mainland | United States |
 |---|---|---|
@@ -9,7 +19,7 @@ If you are suffering from a slow network, the following mirrors might help.
 | java8-api-8.4.4-sources.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.4.4-GA/java8-api-8.4.4-sources.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.4.4_jdk8u262-ga/java8-api-8.4.4-sources.jar) |
 | java8-api-8.4.4.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.4.4-GA/java8-api-8.4.4.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.4.4_jdk8u262-ga/java8-api-8.4.4.jar) |
 
-> [SHA256 checksum](https://github.com/alibaba/dragonwell8/releases/tag/dragonwell-8.4.4_jdk8u262-ga)
+> [SHA256 checksum](https://github.com/alibaba/dragonwell8/releases/tag/dragonwell-8.5.4_jdk8u272-ga)
 
 # 8.3.3GA
 | File name | China mainland | United States |
