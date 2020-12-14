@@ -65,7 +65,7 @@ $java PingPong
 13212 ms
 
 // 开启Wisp2
-$java -XX:+UseWisp2 -XX:ActiveProcessorCount=1 PingPong
+$java -XX:+UnlockExperimentalVMOptions -XX:+UseWisp2 -XX:ActiveProcessorCount=1 PingPong
 882 ms
 ```
 
