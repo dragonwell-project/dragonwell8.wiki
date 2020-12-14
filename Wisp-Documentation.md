@@ -52,7 +52,7 @@ $java PingPong
 13212 ms
 
 // Enable Wisp2
-$java -XX:+UseWisp2 -XX:ActiveProcessorCount=1 PingPong
+$java -XX:+UnlockExperimentalVMOptions -XX:+UseWisp2 -XX:ActiveProcessorCount=1 PingPong
 882 ms
 ```
 After enabling Wisp2, the execution performance has increased by nearly ten times. What happened? The coroutines are on the same carrier, and they can be scheduled without the participation of the OS. The efficiency can be very high.
