@@ -1,4 +1,15 @@
 If you are suffering from a slow network, the following mirrors might help.
+# 8.5.5GA
+| File name | China mainland | United States |
+|---|---|---|
+| Alibaba_Dragonwell_8.5.4-Experimental_Windows_x64.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-GA/Alibaba_Dragonwell_8.5.5-Experimental_Windows_x64.zip)| [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-ga/Alibaba_Dragonwell_8.5.5-Experimental_Windows_x64.zip)|
+| Alibaba_Dragonwell_8.5.5-GA_Linux_x64.tar.gz| [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-GA/Alibaba_Dragonwell_8.5.5-GA_Linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-ga/Alibaba_Dragonwell_8.5.5-GA_Linux_x64.tar.gz) |
+| Alibaba_Dragonwell_8.5.5-GA_Linux_aarch64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-GA/Alibaba_Dragonwell_8.5.5-GA_Linux_aarch64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-ga/Alibaba_Dragonwell_8.5.5-GA_Linux_aarch64.tar.gz) |
+| Alibaba_Dragonwell_8.5.5-GA_source.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-GA/Alibaba_Dragonwell_8.5.5-GA_source.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-ga/Alibaba_Dragonwell_8.5.5-GA_source.tar.gz) |
+| java8-api-8.5.5-javadoc.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-GA/java8-api-8.5.5-javadoc.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-ga/java8-api-8.5.5-javadoc.jar) |
+| java8-api-8.5.5-sources.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-GA/java8-api-8.5.5-sources.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-ga/java8-api-8.5.5-sources.jar) |
+| java8-api-8.5.5.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-GA/java8-api-8.5.5.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-ga/java8-api-8.5.5.jar) |
+
 # 8.5.4GA
 | File name | China mainland | United States |
 |---|---|---|
