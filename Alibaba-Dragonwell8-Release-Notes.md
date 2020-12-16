@@ -12,6 +12,9 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.5.5) (build 25.275-b00, mixed mod
 ### GC optimizations
 - Backport Several GC optimizations
 ### Bug fixes
+- [Issue 154](https://github.com/alibaba/dragonwell8/issues/154) Backport 8204524: Remove memory barriers in copy operations for G1 and ParNew (AArch64)
+- [Issue 155](https://github.com/alibaba/dragonwell8/issues/155) Backport 8164948: Place memory barriers for accessing G1 heap regions (AArch64)
+
 # Alibaba Dragonwell 8.4.4-GA
 ```
 openjdk version "1.8.0_262"
