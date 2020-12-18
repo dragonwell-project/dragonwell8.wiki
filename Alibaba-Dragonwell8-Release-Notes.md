@@ -14,6 +14,10 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.5.5) (build 25.275-b1, mixed mode
 ### Bug fixes
 - [Issue 154](https://github.com/alibaba/dragonwell8/issues/154) Backport 8204524: Remove memory barriers in copy operations for G1 and ParNew (AArch64)
 - [Issue 155](https://github.com/alibaba/dragonwell8/issues/155) Backport 8164948: Place memory barriers for G1 heap region access (AArch64)
+### Wisp
+- 支持使用ThreadMXBean中获取cpu时间的接口
+- 支持阻塞模式的NIO读写切换
+- [Issue 124] 修复处理EOF错误导致全转下行为不一致
 
 # Alibaba Dragonwell 8.4.4-GA
 ```
