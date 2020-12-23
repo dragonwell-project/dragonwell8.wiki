@@ -1,3 +1,23 @@
+# Alibaba Dragonwell 8.5.5-GA
+```
+openjdk version "1.8.0_275"
+OpenJDK Runtime Environment (Alibaba Dragonwell 8.5.5) (build 1.8.0_275-b1)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.5.5) (build 25.275-b1, mixed mode)
+```
+## 特性
+### 基础JDK
+- 升级到OpenJDK8u275-ga
+### 支持AArch64
+- Backport AArch64 supports
+### GC优化
+- Backport Several GC optimizations
+### Bug修复
+- [Issue 154](https://github.com/alibaba/dragonwell8/issues/154) Backport 8204524: Remove memory barriers in copy operations for G1 and ParNew (AArch64)
+- [Issue 155](https://github.com/alibaba/dragonwell8/issues/155) Backport 8164948: Place memory barriers for G1 heap region access (AArch64)
+### Wisp
+- Wisp2中支持使用CPU时间相关的ThreadMXBean接口 
+- 支持阻塞模式的NIU的读写切换
+- [Issue 124] 修复处理EOF错误导致全转下行为不一致
 # Alibaba Dragonwell 8.4.4-GA
 ```
 openjdk version "1.8.0_262"
