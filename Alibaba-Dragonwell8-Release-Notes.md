@@ -14,9 +14,6 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.5.5) (build 25.275-b1, mixed mode
 - [Issue 148](https://github.com/alibaba/dragonwell8/issues/148) Backport JDK-8204947: Optimize work stealing of GC threads
 - [Issue 146](https://github.com/alibaba/dragonwell8/issues/146) Backport JDK-8205921: Optimize work stealing of GC threads
 - [Issue 155](https://github.com/alibaba/dragonwell8/issues/155) Backport 8164948: Add memory barrier instruction in G1 (AArch64)
-### Bug fixes
-- [Issue 154](https://github.com/alibaba/dragonwell8/issues/154) Backport 8204524: Remove memory barriers in copy operations for G1 and ParNew (AArch64)
-- [Issue 155](https://github.com/alibaba/dragonwell8/issues/155) Backport 8164948: Place memory barriers for G1 heap region access (AArch64)
 ### Wisp
 - Support CPU Time-related ThreadMXBean interface in Wisp2 
 - Support Wisp Coroutine Switch in blocking NIO mode
