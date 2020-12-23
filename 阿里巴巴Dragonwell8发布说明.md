@@ -14,10 +14,11 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.4.4) (build 25.262-b10, mixed mod
   - [Issue 112](https://github.com/alibaba/dragonwell8/issues/112)
 ### 基础JDK
 - [Issue 108](https://github.com/alibaba/dragonwell8/issues/108) 升级到OpenJDK8u262-ga
-### 问题修复
-- [Issue 154](https://github.com/alibaba/dragonwell8/issues/154) Backport 8204524: 删除G1和ParNew的对象拷贝操作中的内存屏障 (AArch64)
+### GC优化
+- [Issue 154](https://github.com/alibaba/dragonwell8/issues/154) Backport JDK-8204524: 优化G1和ParNew的对象拷贝操作中的内存屏障 (AArch64)
+- [Issue 148 & 146] (https://github.com/alibaba/dragonwell8/issues/148, https://github.com/alibaba/dragonwell8/issues/146)
+    Backport JDK-8204947 & JDK-8205921: 优化GC 多线程working stealing
 - [Issue 155](https://github.com/alibaba/dragonwell8/issues/155) Backport 8164948: 增加G1区域访问的内存屏障 (AArch64)
-
 # Alibaba Dragonwell 8.3.3-GA
 ```
 openjdk version "1.8.0_242"
