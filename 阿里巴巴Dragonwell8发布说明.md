@@ -10,6 +10,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.5.5) (build 25.275-b1, mixed mode
 ### 支持AArch64
 - Backport AArch64 supports
 - AArch64版本暂不支持Wisp
+- AArch64版本暂不支持多租户
 ### GC优化
 - [Issue 154](https://github.com/alibaba/dragonwell8/issues/154) Backport JDK-8204524: Optimize memory barrier instructions in object copy in G1 and parNew (AArch64)
 - [Issue 148](https://github.com/alibaba/dragonwell8/issues/148) Backport JDK-8204947: Optimize work stealing of GC threads
