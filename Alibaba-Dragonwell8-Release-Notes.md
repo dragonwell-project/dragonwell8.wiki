@@ -1,3 +1,12 @@
+# Alibaba Dragonwell 8.5.5-FP1
+```
+openjdk version "1.8.0_275"
+OpenJDK Runtime Environment (Alibaba Dragonwell 8.5.5) (build 1.8.0_275-b2)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.5.5) (build 25.275-b2, mixed mode)
+```
+### Bug fixes
+- [Issue 157](https://github.com/alibaba/dragonwell8/issues/157) Proper unsupported notification in arm
+
 # Alibaba Dragonwell 8.5.5-GA
 ```
 openjdk version "1.8.0_275"
@@ -9,8 +18,12 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.5.5) (build 25.275-b1, mixed mode
 - Upgraded to OpenJDK8u275-ga
 ### AArch64 support
 - Backport AArch64 supports
-- Wisp2 is not supported on AArch64 platform yet
-- MultiTenant is not supported on AArch64 platform yet
+- Supported features:
+    - Jwarmup 
+    - Elastic-Heap
+- Not yet supported features:
+    - Wisp2
+    - MultiTenant
 
 ### GC optimizations
 - [Issue 154](https://github.com/alibaba/dragonwell8/issues/154) Backport JDK-8204524: Optimize memory barrier instructions in object copy in G1 and parNew (AArch64)
