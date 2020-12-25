@@ -10,6 +10,8 @@ If you are suffering from a slow network, the following mirrors might help.
 | java8-api-8.5.5-sources.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-FP1/java8-api-8.5.5-sources.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-b2/java8-api-8.5.5-sources.jar) |
 | java8-api-8.5.5.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-FP1/java8-api-8.5.5.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-b2/java8-api-8.5.5.jar) |
 
+> [SHA256 checksum](https://github.com/alibaba/dragonwell8/releases/tag/dragonwell-8.5.5_jdk8u275-b2)
+
 # 8.5.5GA
 | File name | China mainland | United States |
 |---|---|---|
@@ -21,6 +23,7 @@ If you are suffering from a slow network, the following mirrors might help.
 | java8-api-8.5.5-sources.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-GA/java8-api-8.5.5-sources.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-ga/java8-api-8.5.5-sources.jar) |
 | java8-api-8.5.5.jar | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-GA/java8-api-8.5.5.jar) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-ga/java8-api-8.5.5.jar) |
 
+> [SHA256 checksum](https://github.com/alibaba/dragonwell8/releases/tag/dragonwell-8.5.5_jdk8u275-ga)
 # 8.5.4GA
 | File name | China mainland | United States |
 |---|---|---|
