@@ -4,7 +4,7 @@ A: Alibaba Dragonwell is the long-term supported JDK (Java Development Kit) dist
 
 2. Q: Why should I use Alibaba Dragonwell?
 
-A: Alibaba Dragonwell is the officially supported JDK distribution on Aliyun. It keeps full compatibility with OpenJDK, ships extra features widely used in Alibaba's production environment, and includes the latest bug-fixing patches.
+A: Alibaba Dragonwell is the officially supported JDK distribution on Aliyun. It ships extra features widely used in Alibaba's production environment, and includes the latest bug-fixing patches.
 
 3. Q: How is Alibaba Dragonwell different from OpenJDK?
 
