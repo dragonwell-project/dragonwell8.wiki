@@ -123,8 +123,7 @@ Wisp is based on JVM stack operation, combined with Runtime's supports for block
 Based on the JKU coroutine of the DaVinci project, Wisp is a native context switching solution of JVM. It does not affect the efficiency of code execution and can suspend the coroutine without maintenance costs, completely transparent to application code.
 
 
-Loom, as a future standard, proposes the `VirtualThread` API to allow users to explicitly create coincidences. Wisp2 chooses not to provide APIs, instead, and provides a new implementation mechanism for `Thread` (the standard does not specify the implementation method of Thread, which can be pthread or user-level Thread), from the user's point of view, it is fully compatible with the current Java standard. Orientations are different from each other from this perspective, and the reason is simple:
-
+Loom, as a future standard, proposes the `VirtualThread` API to allow users to explicitly create coincidences. Wisp2 chooses not to provide APIs, instead, and provides a new implementation mechanism for `Thread`. Moreover:
 
 - Loom: Shared stacks consume less memory. A new programming model that supports millions of coroutines.
 - Wisp2: Independent stacks which have a fast switching speed. Based on the existing programming model, performance is improved by reducing OS interventions and efficient scheduling transparency.
