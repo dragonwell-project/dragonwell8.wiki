@@ -1,6 +1,6 @@
 1. Q: What is Alibaba Dragonwell?
 
-A: Alibaba Dragonwell is the long-term supported JDK (Java Development Kit) distribution from Alibaba. It is  based on OpenJDK, TCK certified, and packaged with some Alibaba value-add patches.
+A: Alibaba Dragonwell is the long-term supported JDK (Java Development Kit) distribution from Alibaba. It is  based on OpenJDK, and packaged with some Alibaba value-add patches.
 
 2. Q: Why should I use Alibaba Dragonwell?
 
