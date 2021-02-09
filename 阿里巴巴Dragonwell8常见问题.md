@@ -1,6 +1,6 @@
 1. Q: 什么是阿里巴巴Dragonwell?
 
-A: Dragonwell是阿里巴巴公司制作、发布并长期支持的一款JDK发行版，它基于OpenJDK项目，通过Java TCK测试，并包含了一些在阿里内部广泛使用的附加特性。
+A: Dragonwell是阿里巴巴公司制作、发布并长期支持的一款JDK发行版，它基于OpenJDK项目，并包含了一些在阿里内部广泛使用的附加特性。
 
 2. Q: 为什么要使用Dragonwell?
 
