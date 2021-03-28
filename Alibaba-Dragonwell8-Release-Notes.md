@@ -29,7 +29,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.5.5) (build 25.275-b1, mixed mode
 ### AArch64 support
 - Backport AArch64 supports
 - Supported features:
-    - Jwarmup 
+    - JWarmup 
     - Elastic-Heap
 - Not yet supported features:
     - Wisp2
