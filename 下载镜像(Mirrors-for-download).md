@@ -1,4 +1,11 @@
 If you are suffering from a slow network, the following mirrors might help.
+# 8.6.6
+| File name | China mainland | United States |
+|---|---|---|
+| Alibaba_Dragonwell_8.6.6-Experimental_Windows_x64.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-FP1/Alibaba_Dragonwell_8.5.5-Experimental_Windows_x64.zip)| [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.6.6_jdk8u282-ga/Alibaba_Dragonwell_8.6.6_x64_windows.zip)|
+| Alibaba_Dragonwell_8.6.6_Linux_x64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.6.6/Alibaba_Dragonwell_8.6.6_x64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.6.6_jdk8u282-ga/Alibaba_Dragonwell_8.6.6_x64_linux.tar.gz) |
+| Alibaba_Dragonwell_8.6.6_Linux_aarch64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.6.6/Alibaba_Dragonwell_8.6.6_aarch64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.6.6_jdk8u282-ga/Alibaba_Dragonwell_8.6.6_aarch64_linux.tar.gz) |
+
 # 8.5.5FP1
 | File name | China mainland | United States |
 |---|---|---|
