@@ -1,3 +1,18 @@
+# Alibaba Dragonwell 8.6.6-GA
+```
+openjdk version "1.8.0_282"
+OpenJDK Runtime Environment (Alibaba Dragonwell 8.6.6) (build 1.8.0_282-b1)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.6.6) (build 25.282-b1, mixed mode)
+```
+## Features
+- [Wisp] 不再支持Threadmxbean接口
+- [Wisp] 更强抢占语义
+- [RCM] 增加RCM MXbean 监控
+## Bug fix
+- [Wisp] 修复爬协程栈可能导致hang住的严重问题
+- [Wisp] 修复可能触发的C1 Crash问题
+### Base JDK
+- OpenJDK8u282-ga
 # Alibaba Dragonwell 8.5.5-FP1
 ```
 openjdk version "1.8.0_275"
