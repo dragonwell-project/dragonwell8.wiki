@@ -1,4 +1,4 @@
-# Alibaba Dragonwell 8.6.5-GA
+# Alibaba Dragonwell 8.6.6-GA
 ```
 openjdk version "1.8.0_282"
 OpenJDK Runtime Environment (Alibaba Dragonwell 8.6.6) (build 1.8.0_282-b1)
