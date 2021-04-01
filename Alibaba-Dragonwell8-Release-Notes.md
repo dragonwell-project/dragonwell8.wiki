@@ -11,6 +11,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.6.6) (build 25.282-b1, mixed mode
 ## Bug fix
 - [Wisp] Fix Critical bug in coroutine stack dump which may lead to VM hang
 - [Wisp] Fix multiple issues in shutdown
+- [Wisp] Fix critical C1 Crash
 ### Base JDK
 - OpenJDK8u282-ga
 
