@@ -1,6 +1,6 @@
 If you are suffering from a slow network, the following mirrors might help.
 # 8.6.6
-| File name | China mainland | United States |
+| File name | OSS | Github |
 |---|---|---|
 | Alibaba_Dragonwell_8.6.6-Experimental_Windows_x64.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-FP1/Alibaba_Dragonwell_8.5.5-Experimental_Windows_x64.zip)| [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.6.6_jdk8u282-ga/Alibaba_Dragonwell_8.6.6_x64_windows.zip)|
 | Alibaba_Dragonwell_8.6.6_Linux_x64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.6.6/Alibaba_Dragonwell_8.6.6_x64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.6.6_jdk8u282-ga/Alibaba_Dragonwell_8.6.6_x64_linux.tar.gz) |
@@ -9,7 +9,7 @@ If you are suffering from a slow network, the following mirrors might help.
 ## dragonwell-api
 https://github.com/dragonwell-releng/dragonwell-api/releases/tag/dragonwell-8.6.6_jdk8u282-ga
 # 8.5.5FP1
-| File name | China mainland | United States |
+| File name | OSS | Github |
 |---|---|---|
 | Alibaba_Dragonwell_8.5.5-Experimental_Windows_x64.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-FP1/Alibaba_Dragonwell_8.5.5-Experimental_Windows_x64.zip)| [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-b2/Alibaba_Dragonwell_8.5.5-Experimental_Windows_x64.zip)|
 | Alibaba_Dragonwell_8.5.5-FP1_Linux_x64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-FP1/Alibaba_Dragonwell_8.5.5-FP1_Linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-b2/Alibaba_Dragonwell_8.5.5-FP1_Linux_x64.tar.gz) |
@@ -22,7 +22,7 @@ https://github.com/dragonwell-releng/dragonwell-api/releases/tag/dragonwell-8.6.
 > [SHA256 checksum](https://github.com/alibaba/dragonwell8/releases/tag/dragonwell-8.5.5_jdk8u275-b2)
 
 # 8.5.5GA
-| File name | China mainland | United States |
+| File name | OSS | Github |
 |---|---|---|
 | Alibaba_Dragonwell_8.5.5-Experimental_Windows_x64.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-GA/Alibaba_Dragonwell_8.5.5-Experimental_Windows_x64.zip)| [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-ga/Alibaba_Dragonwell_8.5.5-Experimental_Windows_x64.zip)|
 | Alibaba_Dragonwell_8.5.5-GA_Linux_x64.tar.gz| [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.5-GA/Alibaba_Dragonwell_8.5.5-GA_Linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.5_jdk8u275-ga/Alibaba_Dragonwell_8.5.5-GA_Linux_x64.tar.gz) |
@@ -34,7 +34,7 @@ https://github.com/dragonwell-releng/dragonwell-api/releases/tag/dragonwell-8.6.
 
 > [SHA256 checksum](https://github.com/alibaba/dragonwell8/releases/tag/dragonwell-8.5.5_jdk8u275-ga)
 # 8.5.4GA
-| File name | China mainland | United States |
+| File name | OSS | Github |
 |---|---|---|
 | Alibaba_Dragonwell_8.5.4-GA_Linux_x64.tar.gz| [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.4-GA/Alibaba_Dragonwell_8.5.4-GA_Linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.4_jdk8u272-ga/Alibaba_Dragonwell_8.5.4-GA_Linux_x64.tar.gz) |
 | Alibaba_Dragonwell_8.5.4-Experimental_Windows_x64.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.5.4-GA/Alibaba_Dragonwell_8.5.4-GA_Experimental_Windows_x64.zip) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.5.4_jdk8u272-ga/Alibaba_Dragonwell_8.5.4-GA_Experimental_Windows_x64.zip) |
@@ -44,7 +44,7 @@ https://github.com/dragonwell-releng/dragonwell-api/releases/tag/dragonwell-8.6.
 
 > [SHA256 checksum](https://github.com/alibaba/dragonwell8/releases/tag/dragonwell-8.4.4_jdk8u262-ga)
 # 8.4.4GA
-| File name | China mainland | United States |
+| File name | OSS | Github |
 |---|---|---|
 | Alibaba_Dragonwell_8.4.4-GA_Linux_x64.tar.gz| [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.4.4-GA/Alibaba_Dragonwell_8.4.4-GA_Linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.4.4_jdk8u262-ga/Alibaba_Dragonwell_8.4.4-GA_Linux_x64.tar.gz) |
 | Alibaba_Dragonwell_8.4.4-GA_source.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.4.4-GA/Alibaba_Dragonwell_8.4.4-GA_source.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.4.4_jdk8u262-ga/Alibaba_Dragonwell_8.4.4-GA_source.tar.gz) |
@@ -56,7 +56,7 @@ https://github.com/dragonwell-releng/dragonwell-api/releases/tag/dragonwell-8.6.
 > [SHA256 checksum](https://github.com/alibaba/dragonwell8/releases/tag/dragonwell-8.5.4_jdk8u272-ga)
 
 # 8.3.3GA
-| File name | China mainland | United States |
+| File name | OSS | Github |
 |---|---|---|
 | Alibaba_Dragonwell_8.3.3-GA_Linux_x64.tar.gz| [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.3.3-GA/Alibaba_Dragonwell_8.3.3-GA_Linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.3.3-GA/Alibaba_Dragonwell_8.3.3-GA_Linux_x64.tar.gz) |
 | Alibaba_Dragonwell_8.3.3-GA_source.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.3.3-GA/Alibaba_Dragonwell_8.3.3-GA_source.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.3.3-GA/Alibaba_Dragonwell_8.3.3-GA_source.tar.gz) |
@@ -69,7 +69,7 @@ https://github.com/dragonwell-releng/dragonwell-api/releases/tag/dragonwell-8.6.
 > [SHA256 checksum](https://github.com/alibaba/dragonwell8/releases/tag/dragonwell-8.3.3-GA)
 
 # 8.2.2GA
-| File name | China mainland | United States |
+| File name | OSS | Github |
 |---|---|---|
 | Alibaba_Dragonwell_8.2.2-GA_Linux_x64.tar.gz| [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.2.2-GA/Alibaba_Dragonwell_8.2.2-GA_Linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/v8.2.2-GA/Alibaba_Dragonwell_8.2.2-GA_Linux_x64.tar.gz) |
 | Alibaba_Dragonwell_8.2.2-GA_source.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.2.2-GA/Alibaba_Dragonwell_8.2.2-GA_source.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/v8.2.2-GA/Alibaba_Dragonwell_8.2.2-GA_source.tar.gz) |
@@ -83,7 +83,7 @@ https://github.com/dragonwell-releng/dragonwell-api/releases/tag/dragonwell-8.6.
 
 # 8.1.1GA
 
-| File name | China mainland | United States |
+| File name | OSS | Github |
 |---|---|---|
 | Alibaba_Dragonwell_8.1.1-GA_Linux_x64.tar.gz| [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/Alibaba_Dragonwell_8.1.1-GA_Linux_x64.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/v8.1.1-GA/Alibaba_Dragonwell_8.1.1-GA_Linux_x64.tar.gz) |
 | Alibaba_Dragonwell_8.1.1-GA_source.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/x64/8.1.1-GA/Alibaba_Dragonwell_8.1.1-GA_source.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/v8.1.1-GA/Alibaba_Dragonwell_8.1.1-GA_source.tar.gz) |
