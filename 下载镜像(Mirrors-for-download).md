@@ -2,7 +2,7 @@ If you are suffering from a slow network, the following mirrors might help.
 # 8.7.7
 | File name | OSS | Github |
 |---|---|---|
-| Alibaba_Dragonwell_8.7.7-Experimental_Windows_x64.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8/8.7.7-FP1/Alibaba_Dragonwell_8.7.7-Experimental_Windows_x64.zip)| [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.7.7_jdk8u292-ga/Alibaba_Dragonwell_8.7.7_x64_windows.zip)|
+| Alibaba_Dragonwell_8.7.7-Experimental_Windows_x64.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.7.7/Alibaba_Dragonwell_8.7.7_x64_windows.zip)| [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.7.7_jdk8u292-ga/Alibaba_Dragonwell_8.7.7_x64_windows.zip)|
 | Alibaba_Dragonwell_8.7.7_Linux_x64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.7.7/Alibaba_Dragonwell_8.7.7_x64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.7.7_jdk8u292-ga/Alibaba_Dragonwell_8.7.7_x64_linux.tar.gz) |
 | Alibaba_Dragonwell_8.7.7_Linux_aarch64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.7.7/Alibaba_Dragonwell_8.7.7_aarch64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.7.7_jdk8u292-ga/Alibaba_Dragonwell_8.7.7_aarch64_linux.tar.gz) |
 
