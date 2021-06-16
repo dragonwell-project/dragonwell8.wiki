@@ -9,7 +9,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.7.7) (build 25.292-b1, mixed mode
 ## Bug fix
 ### Base JDK
 - OpenJDK8u292-ga
-```
+
 # Alibaba Dragonwell 8.6.6-GA
 ```
 openjdk version "1.8.0_282"
