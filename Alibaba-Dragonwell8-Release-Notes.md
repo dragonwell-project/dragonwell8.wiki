@@ -6,6 +6,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.7.7) (build 25.292-b1, mixed mode
 ```
 ## Features
 - Include AARCH64 support in 8u292，revert AARCH64 changes in previous versions of Dragonwell8.
+- In this version temporarily Wisp does not support the AARCH64 platform.
 ## Bug fix
 
 ### Base JDK
