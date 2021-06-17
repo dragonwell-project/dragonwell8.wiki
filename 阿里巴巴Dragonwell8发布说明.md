@@ -6,6 +6,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.7.7) (build 25.292-b1, mixed mode
 ```
 ## Features
 - 包含8u292中对AARCH64平台的支持。删除了之前版本中的AARCH64相关代码。
+- 本次的版本中AARCH64平台下的Wisp暂时不支持。
 ## Bug fix
 ### Base JDK
 - OpenJDK8u292-ga
