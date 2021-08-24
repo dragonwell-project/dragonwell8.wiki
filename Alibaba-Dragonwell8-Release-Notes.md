@@ -5,8 +5,12 @@ OpenJDK Runtime Environment (Alibaba Dragonwell 8.8.8) (build 1.8.0_302-b1)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.8.8) (build 25.302-b1, mixed mode)
 ```
 ## Features
+- [Wisp] Thread as Wisp whitelist 
+- [RDMA] support RDMA network using rsocket library
+- [Wisp] Get active thread ids from root container 
 
 ## Bug fix
+- [Wisp] fix possible lost unpark
 
 ### Base JDK
 - OpenJDK8u302-ga
