@@ -6,11 +6,13 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.8.8) (build 25.302-b1, mixed mode
 ```
 ## Features
 - [Wisp] Thread as Wisp whitelist 
+> This feature could specify which thread to be converted to a coroutine
 - [RDMA] support RDMA network using rsocket library
+> Support RdmaPollSelectorProvider as an optional NIO provider
 - [Wisp] Get active thread ids from root container 
 
 ## Bug fix
-- [Wisp] fix possible lost unpark
+- [Wisp] **fix possible lost unpark**
 
 ### Base JDK
 - OpenJDK8u302-ga
