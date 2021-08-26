@@ -5,11 +5,10 @@ OpenJDK Runtime Environment (Alibaba Dragonwell 8.8.8) (build 1.8.0_302-b1)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.8.8) (build 25.302-b1, mixed mode)
 ```
 ## Features
-- 支持RDMA网络，使用librsocket.so库
-- 支持wisp下白名单配置协程
+- 使用librsocket.so库支持RDMA网络, 以selector provider形式提供
 - 支持wisp获取租户下 root租户的活跃id
 ## Bug fix
-- 修复潜在的丢锁问题
+- 修复wispTask状态异常导致潜在的丢锁问题
 ### Base JDK
 - OpenJDK8u302-ga
 
