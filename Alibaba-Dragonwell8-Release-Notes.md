@@ -9,7 +9,7 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.8.8) (build 25.302-b1, mixed mode
 > This feature could specify which thread to be converted to a coroutine
 - [RDMA] support RDMA network using rsocket library
 > Support RdmaPollSelectorProvider as an optional NIO provider
-- [Wisp] Get active thread ids from root container 
+- [RCM] Get active thread ids from root container 
 > [Wisp] Wisp async file IO support
 ## Bug fix
 - [Wisp] **fix possible lost unpark**
