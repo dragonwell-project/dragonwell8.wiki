@@ -7,8 +7,11 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.8.8) (build 25.302-b1, mixed mode
 ## Features
 - 使用librsocket.so库支持RDMA网络, 以selector provider形式提供
 - 支持wisp获取租户下 root租户的活跃id
+- 异步wisp文件IO的支持
 ## Bug fix
 - 修复wispTask状态异常导致潜在的丢锁问题
+- 修复异步wisp文件IO处理中断的NPE
+- 修复异步wisp文件IO关闭阶段的死锁
 ### Base JDK
 - OpenJDK8u302-ga
 
