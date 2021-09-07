@@ -15,7 +15,7 @@ Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样
 Alibaba Dragonwell 是被Alibaba Cloud Linux 2 (Aliyun Linux2) YUM仓库官方支持维护的软件包，这个仓库同时和Aliyun Linux 17.1, RedHat Enterprise Linux 7和CentOS 7保持兼容。
 使用的Alibaba Cloud Linux 2用户可以简单的通过如下命令安装Alibaba Dragonwell软件:
 `sudo yum install -y java-1.8.0-alibaba-dragonwell`
-对于其他使用前面提到的和Alibaba Cloud Linux2兼容的Linux发行版的用户，需要添加一个新的YUM配置到/etc/yum.repos.d目录 (例如: /etc/repos.d/alinux-plus.repo) ,
+对于其他使用前面提到的和Alibaba Cloud Linux2兼容的Linux发行版的用户，需要添加一个新的YUM配置到/etc/yum.repos.d目录 (例如: /etc/yum.repos.d/alinux-plus.repo) ,
 ```
 # plus packages provided by Aliyun Linux dev team
 [plus]
