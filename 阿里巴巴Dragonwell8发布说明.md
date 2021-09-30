@@ -1,3 +1,14 @@
+# Alibaba Dragonwell 8.8.9-GA
+```
+openjdk version "1.8.0_302"
+OpenJDK Runtime Environment (Alibaba Dragonwell 8.8.9) (build 1.8.0_302-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.8.9) (build 25.302-b01, mixed mode)
+```
+## Bug fix
+- 修复wisp小概率下进入调度死循环(现象为调度线程无压力下cpu利用率仍然飚高)
+
+
+
 # Alibaba Dragonwell 8.8.8-GA
 ```
 openjdk version "1.8.0_302"
