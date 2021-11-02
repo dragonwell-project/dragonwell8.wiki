@@ -6,7 +6,7 @@ Alibaba Dragonwell与Java SE标准兼容
 Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样的licensing。阿里会更紧密地和OpenJDK等开源社区协作， 贡献更多的patches， 促进Java技术的持续发展。
 
 # 使用Alibaba Dragonwell
-目前Alibaba Dragonwell只支持Linux x86-64平台，您可以通过如下步骤使用Alibaba Dragonwell
+您可以通过如下步骤使用Alibaba Dragonwell
 ### 安装Alibaba Dragonwell
 - 选项 1, 下载预编译的Dragonwell二进制包
   - 从Alibaba Dragonwell的Github页面下载二进制tar包，链接 https://github.com/alibaba/dragonwell8/releases
