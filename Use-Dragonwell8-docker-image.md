@@ -4,6 +4,8 @@ You may [raise a Dragonwell bug](https://github.com/alibaba/dragonwell8/issues) 
 
 | Image:Tag | arch | OS | slim? |
 |---|---|---|---|
+| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.8.9_jdk8u302-ga_slim | x86_64 | centos | Yes |
+| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.8.9_jdk8u302-ga_slim | aarch64 | centos | Yes |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.8.9_jdk8u302-ga | x86_64 | centos | No |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.8.9_jdk8u302-ga | aarch64 | centos | No |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.8.8_jdk8u302-ga | x86_64 | centos | No |
