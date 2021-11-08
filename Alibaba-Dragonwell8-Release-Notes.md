@@ -5,7 +5,7 @@ OpenJDK Runtime Environment (Alibaba Dragonwell 8.8.9) (build 1.8.0_302-b01)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.8.9) (build 25.302-b01, mixed mode)
 ```
 ## Bug fix
-- [Wisp] Fix scheduler's dead loop burning too much CPU 
+- [Wisp] [#262](https://github.com/alibaba/dragonwell8/issues/262) Fix scheduler's dead loop burning too much CPU 
 # Alibaba Dragonwell 8.8.8-GA
 ```
 openjdk version "1.8.0_302"
@@ -13,14 +13,14 @@ OpenJDK Runtime Environment (Alibaba Dragonwell 8.8.8) (build 1.8.0_302-b1)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.8.8) (build 25.302-b1, mixed mode)
 ```
 ## Features
-- [Wisp] Thread as Wisp whitelist 
+- [Wisp] [#256](https://github.com/alibaba/dragonwell8/issues/256) Thread as Wisp whitelist 
 > This feature could specify which thread to be converted to a coroutine
-- [RDMA] support RDMA network using rsocket library
+- [RDMA] [#246](https://github.com/alibaba/dragonwell8/issues/246) support RDMA network using rsocket library
 > Support RdmaPollSelectorProvider as an optional NIO provider
-- [RCM] Get active thread ids from root container 
-> [Wisp] Wisp async file IO support
+- [RCM] [#237](https://github.com/alibaba/dragonwell8/issues/237) Get active thread ids from root container 
+> [Wisp] [#213](https://github.com/alibaba/dragonwell8/issues/213) Wisp async file IO support
 ## Bug fix
-- [Wisp] **fix possible lost unpark**
+- [Wisp] [#236](https://github.com/alibaba/dragonwell8/issues/236) **fix possible lost unpark**
 - [Wisp] fix deadlock in Wisp async file IO
 - [Wisp] fix NPE when interrupting Wisp File IO
 ### Base JDK
@@ -34,7 +34,7 @@ OpenJDK Runtime Environment (Alibaba Dragonwell 8.7.7) (build 1.8.0_292-b1)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.7.7) (build 25.292-b1, mixed mode)
 ```
 ## Features
-- Include AARCH64 support in 8u292，revert AARCH64 changes in previous versions of Dragonwell8.
+- [#228](https://github.com/alibaba/dragonwell8/issues/228) Include AARCH64 support in 8u292，revert AARCH64 changes in previous versions of Dragonwell8.
 - In this version temporarily Wisp does not support the AARCH64 platform.
 ## Bug fix
 
@@ -50,10 +50,10 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.6.6) (build 25.282-b1, mixed mode
 ```
 ## Features
 - [Wisp] Revert ThreadMXBean support (we cannot get coroutine information from threadmxbean now)
-- [Wisp] Stronger preempt 
-- [RCM] RCM MXbean support 
+- [Wisp] [#204](https://github.com/alibaba/dragonwell8/issues/204) Stronger preempt 
+- [RCM] [#206](https://github.com/alibaba/dragonwell8/issues/206) RCM MXbean support 
 ## Bug fix
-- [Wisp] Fix Critical bug in coroutine stack dump which may lead to VM hang
+- [Wisp] [#218](https://github.com/alibaba/dragonwell8/issues/218) Fix Critical bug in coroutine stack dump which may lead to VM hang
 - [Wisp] Fix critical C1 Crash
 ### Base JDK
 - OpenJDK8u282-ga
