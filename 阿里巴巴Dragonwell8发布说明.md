@@ -5,7 +5,7 @@ OpenJDK Runtime Environment (Alibaba Dragonwell 8.8.9) (build 1.8.0_302-b01)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.8.9) (build 25.302-b01, mixed mode)
 ```
 ## Bug fix
-- 修复wisp小概率下进入调度死循环(现象为调度线程无压力下cpu利用率仍然飚高)
+- [#262](https://github.com/alibaba/dragonwell8/issues/262) 修复wisp小概率下进入调度死循环(现象为调度线程无压力下cpu利用率仍然飚高)
 
 
 
@@ -16,11 +16,11 @@ OpenJDK Runtime Environment (Alibaba Dragonwell 8.8.8) (build 1.8.0_302-b1)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.8.8) (build 25.302-b1, mixed mode)
 ```
 ## Features
-- 使用librsocket.so库支持RDMA网络, 以selector provider形式提供
-- 支持rcm接口获取root租户的活跃id
-- 异步wisp文件IO的支持
+- [#246](https://github.com/alibaba/dragonwell8/issues/246) 使用librsocket.so库支持RDMA网络, 以selector provider形式提供
+- [#237](https://github.com/alibaba/dragonwell8/issues/237) 支持rcm接口获取root租户的活跃id
+- [#213](https://github.com/alibaba/dragonwell8/issues/213) 异步wisp文件IO的支持
 ## Bug fix
-- 修复wispTask状态异常导致潜在的丢锁问题
+- [#236](https://github.com/alibaba/dragonwell8/issues/236) 修复wispTask状态异常导致潜在的丢锁问题
 - 修复异步wisp文件IO处理中断的NPE
 - 修复异步wisp文件IO关闭阶段的死锁
 ### Base JDK
@@ -33,7 +33,7 @@ OpenJDK Runtime Environment (Alibaba Dragonwell 8.7.7) (build 1.8.0_292-b1)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.7.7) (build 25.292-b1, mixed mode)
 ```
 ## Features
-- 包含8u292中对AARCH64平台的支持。删除了之前版本中的AARCH64相关代码。
+- [#228](https://github.com/alibaba/dragonwell8/issues/228) 包含8u292中对AARCH64平台的支持。删除了之前版本中的AARCH64相关代码。
 - 本次的版本中AARCH64平台下的Wisp暂时不支持。
 ## Bug fix
 ### Base JDK
@@ -46,11 +46,11 @@ OpenJDK Runtime Environment (Alibaba Dragonwell 8.6.6) (build 1.8.0_282-b1)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.6.6) (build 25.282-b1, mixed mode)
 ```
 ## Features
-- [Wisp] 不再支持Threadmxbean接口
-- [Wisp] 更强抢占语义
-- [RCM] 增加RCM MXbean 监控
+- [Wisp]  不再支持Threadmxbean接口
+- [Wisp] [#204](https://github.com/alibaba/dragonwell8/issues/204) 更强抢占语义
+- [RCM] [#206](https://github.com/alibaba/dragonwell8/issues/206) 增加RCM MXbean 监控
 ## Bug fix
-- [Wisp] 修复爬协程栈可能导致hang住的严重问题
+- [Wisp] [#218](https://github.com/alibaba/dragonwell8/issues/218) 修复爬协程栈可能导致hang住的严重问题
 - [Wisp] 修复可能触发的C1 Crash问题
 ### Base JDK
 - OpenJDK8u282-ga
