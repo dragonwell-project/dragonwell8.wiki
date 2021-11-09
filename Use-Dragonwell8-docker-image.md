@@ -7,7 +7,7 @@ You may [raise a Dragonwell bug](https://github.com/alibaba/dragonwell8/issues) 
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.8.9_jdk8u302-ga_x86_64_slim | x86_64 | centos | Yes |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.8.9_jdk8u302-ga_aarch64_slim | aarch64 | centos | Yes |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.8.9_jdk8u302-ga_x86_64 | x86_64 | centos | No |
-| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.8.9_jdk8u302_aarch64-ga | aarch64 | centos | No |
+| registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.8.9_jdk8u302-ga_aarch64 | aarch64 | centos | No |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.7.7_jdk8u292-ga | x86_64 | centos | No |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.7.7_jdk8u292-ga | aarch64 | centos | No |
 | registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:dragonwell-8.6.6_jdk8u282-ga | x86_64 | centos | No |
