@@ -21,8 +21,6 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.8.8) (build 25.302-b1, mixed mode
 - [#213](https://github.com/alibaba/dragonwell8/issues/213) 异步wisp文件IO的支持
 ## Bug fix
 - [#236](https://github.com/alibaba/dragonwell8/issues/236) 修复wispTask状态异常导致潜在的丢锁问题
-- 修复异步wisp文件IO处理中断的NPE
-- 修复异步wisp文件IO关闭阶段的死锁
 ### Base JDK
 - OpenJDK8u302-ga
 
@@ -85,8 +83,8 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.5.5) (build 25.275-b1, mixed mode
 - [Issue 154](https://github.com/alibaba/dragonwell8/issues/154) Backport 8204524: Remove memory barriers in copy operations for G1 and ParNew (AArch64)
 - [Issue 155](https://github.com/alibaba/dragonwell8/issues/155) Backport 8164948: Place memory barriers for G1 heap region access (AArch64)
 ### Wisp
-- Wisp2中支持使用CPU时间相关的ThreadMXBean接口 
-- 支持阻塞模式的NIU的读写切换
+- [Issue 132](https://github.com/alibaba/dragonwell8/issues/132) Wisp2中支持使用CPU时间相关的ThreadMXBean接口 
+- [Issue 143](https://github.com/alibaba/dragonwell8/issues/143)  支持阻塞模式的NIO的读写切换
 - [Issue 124] 修复处理EOF错误导致全转下行为不一致
 # Alibaba Dragonwell 8.4.4-GA
 ```
