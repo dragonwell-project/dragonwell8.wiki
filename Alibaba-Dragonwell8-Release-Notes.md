@@ -21,8 +21,6 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.8.8) (build 25.302-b1, mixed mode
 > [Wisp] [#213](https://github.com/alibaba/dragonwell8/issues/213) Wisp async file IO support
 ## Bug fix
 - [Wisp] [#236](https://github.com/alibaba/dragonwell8/issues/236) **fix possible lost unpark**
-- [Wisp] fix deadlock in Wisp async file IO
-- [Wisp] fix NPE when interrupting Wisp File IO
 ### Base JDK
 - OpenJDK8u302-ga
 
@@ -102,9 +100,9 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.5.5) (build 25.275-b1, mixed mode
 - [Issue 146](https://github.com/alibaba/dragonwell8/issues/146) Backport JDK-8205921: Optimize work stealing of GC threads
 - [Issue 155](https://github.com/alibaba/dragonwell8/issues/155) Backport 8164948: Add memory barrier instruction in G1 (AArch64)
 ### Wisp
-- Support CPU Time-related ThreadMXBean interface in Wisp2 
-- Support Wisp Coroutine Switch in blocking NIO mode
-- [Issue 124] Fix wrong EOF behavior when using blocking mode socket API
+- [Issue 132](https://github.com/alibaba/dragonwell8/issues/132) Support CPU Time-related ThreadMXBean interface in Wisp2 
+- [Issue 143](https://github.com/alibaba/dragonwell8/issues/143) Support Wisp Coroutine Switch in blocking NIO mode
+- [Issue 124](https://github.com/alibaba/dragonwell8/issues/124) Fix wrong EOF behavior when using blocking mode socket API
 
 # Alibaba Dragonwell 8.4.4-GA
 ```
