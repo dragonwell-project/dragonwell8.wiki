@@ -15,7 +15,6 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.9.10) (build 25.312-b01, mixed mo
 |[Misc] Fix unstable VersionCheck test                            |[Issue #273](https://github.com/alibaba/dragonwell8/issues/273) |
 |[Misc] System property isolation for RCM                         |[Issue #274](https://github.com/alibaba/dragonwell8/issues/274) |
 |[Wisp] Exited coroutine should not be re-wakeuped                |[Issue #262](https://github.com/alibaba/dragonwell8/issues/262) |
-|[JFR] Fix object profiling stacktrace problem on aarch64 platform|[Issue #189](https://github.com/alibaba/dragonwell11/issues/189)|
 |[Misc] fix unstable coroutine tests                              |[Issue #273](https://github.com/alibaba/dragonwell8/issues/273) |
 dragonwell_patches :  9
 upstream_patches :  138
