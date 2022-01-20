@@ -1,13 +1,13 @@
 
 # Alibaba Dragonwell 8.9.10-GA
 
-| File name | China mainland | United States |
+
+| File name | OSS | Github |
 |---|---|---|
-| Alibaba_Dragonwell_jdk-Alibaba Dragonwell 8.9.10-GA_aarch64_linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/Alibaba_Dragonwell_8.9.10-GA/Alibaba_Dragonwell_Alibaba_Dragonwell_8.9.10-GA_aarch64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/download/dragonwell-8.9.10_jdk8u312-ga/Alibaba_Dragonwell_Alibaba_Dragonwell_8.9.10-GA_aarch64_linux.tar.gz) |
-| Alibaba_Dragonwell_jdk-Alibaba Dragonwell 8.9.10-GA_x64_alpine-linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/Alibaba Dragonwell 8.9.10-GA/Alibaba_Dragonwell_Alibaba Dragonwell 8.9.10-GA_x64_alpine-linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.9.10_jdk8u312-ga/Alibaba_Dragonwell_Alibaba Dragonwell 8.9.10-GA_x64_alpine-linux.tar.gz) |
-| Alibaba_Dragonwell_jdk-Alibaba Dragonwell 8.9.10-GA_x64-linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/Alibaba Dragonwell 8.9.10-GA/Alibaba_Dragonwell_Alibaba Dragonwell 8.9.10-GA_x64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.9.10_jdk8u312-ga/Alibaba_Dragonwell_Alibaba Dragonwell 8.9.10-GA_x64_linux.tar.gz) |
-| Alibaba_Dragonwell_jdk-Alibaba Dragonwell 8.9.10-GA_x86_windows.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/Alibaba Dragonwell 8.9.10-GA/Alibaba_Dragonwell_Alibaba Dragonwell 8.9.10-GA_x86_windows.zip) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.9.10_jdk8u312-ga/Alibaba_Dragonwell_Alibaba Dragonwell 8.9.10-GA_x86_windows.zip) |
-If you are suffering from a slow network, the following mirrors might help.
+| Alibaba_Dragonwell_8.9.10-Experimental_Windows_x64.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.9.10/Alibaba_Dragonwell_8.9.10_x64_windows.zip)| [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.9.10_jdk8u302-ga/Alibaba_Dragonwell_8.9.10_x64_windows.zip)|
+| Alibaba_Dragonwell_8.9.10_Linux_x64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.9.10/Alibaba_Dragonwell_8.9.10_x64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.9.10_jdk8u302-ga/Alibaba_Dragonwell_8.9.10_x64_linux.tar.gz) |
+| Alibaba_Dragonwell_8.9.10_Linux_aarch64.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.9.10/Alibaba_Dragonwell_8.9.10_aarch64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/dragonwell-8.9.10_jdk8u302-ga/Alibaba_Dragonwell_8.9.10_aarch64_linux.tar.gz) |
+
 
 # 8.8.9
 | File name | OSS | Github |
