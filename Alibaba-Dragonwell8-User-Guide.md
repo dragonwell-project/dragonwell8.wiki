@@ -63,6 +63,8 @@ After that, the methods will be compiled by JVM proactively.
 
 
 # Java Flight Recorder
+`Note: This parameter was marked as obsolete in 8.4.4 and removed in 8.5.5, please do not use this parameter when using 8.5.5 or later.`
+
 Java Flight Recorder (JFR) is a tool to collect diagnostic and profiling data for Java applications. It is closely integrated into JVM and its performance overhead is minimal. The overhead is negligible if the default JFR config (`-XX:+EnableJFR`) is enabled.
 
 In Alibaba Dragonwell, an option called "EnableJFR" is used to enable/disable the JFR feature. It's disabled by default. To enable JFR, you may start java with "-XX:+EnableJFR".  For example:
