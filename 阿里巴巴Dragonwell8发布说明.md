@@ -1,27 +1,3 @@
-
-# 8.10.11
- ```
-openjdk version "1.8.0_322"
-OpenJDK Runtime Environment (Alibaba Dragonwell 8.10.11) (build 1.8.0_322-b01)
-OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.10.11) (build 25.322-b01, mixed mode)
- ```
-# Release Notes
-|                             Summary                             |                             Issue                              |
-|-----------------------------------------------------------------|----------------------------------------------------------------|
-|[JFR] Fix object profiling stacktrace problem on aarch64 platform|[Issue #189](https://github.com/alibaba/dragonwell11/issues/189)|
-|[Wisp] fix wisp block on Thread.exit() infinitely                |[Issue #278](https://github.com/alibaba/dragonwell8/issues/278) |
-|[Misc] Use anonymous classes to get RCM config                   |[Issue #276](https://github.com/alibaba/dragonwell8/issues/276) |
-|[JFR] Deprecate public JFR Streaming API                         |[Issue #275](https://github.com/alibaba/dragonwell8/issues/275) |
-|[Misc] Fix unstable VersionCheck test                            |[Issue #273](https://github.com/alibaba/dragonwell8/issues/273) |
-|[Misc] System property isolation for RCM                         |[Issue #274](https://github.com/alibaba/dragonwell8/issues/274) |
-|[Wisp] Exited coroutine should not be re-wakeuped                |[Issue #262](https://github.com/alibaba/dragonwell8/issues/262) |
-|[JFR] Fix object profiling stacktrace problem on aarch64 platform|[Issue #189](https://github.com/alibaba/dragonwell11/issues/189)|
-|[Misc] fix unstable coroutine tests                              |[Issue #273](https://github.com/alibaba/dragonwell8/issues/273) |
-dragonwell_patches :  9
-upstream_patches :  138
-malformed_patches :  1
-internal_patches :  1
-
 # Alibaba Dragonwell 8.9.10-GA
  ```
 openjdk version "1.8.0_312"
