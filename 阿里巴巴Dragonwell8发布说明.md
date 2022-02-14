@@ -1,18 +1,4 @@
 
-# 8.10.11
- ```
-openjdk version "1.8.0_322"
-OpenJDK Runtime Environment (Alibaba Dragonwell 8.10.11) (build 1.8.0_322-b01)
-OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.10.11) (build 25.322-b01, mixed mode)
- ```
-# Release Notes
-|Summary|Issue|
-|-------|-----|
-dragonwell_patches :  0
-upstream_patches :  0
-malformed_patches :  0
-internal_patches :  0
-
 # Alibaba Dragonwell 8.9.10-GA
  ```
 openjdk version "1.8.0_312"
