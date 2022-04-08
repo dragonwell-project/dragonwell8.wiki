@@ -22,9 +22,7 @@ A: Alibaba Dragonwell is under the same licensing terms as the upstream OpenJDK.
 
 A: Please go to our GitHub page (github.com/alibaba/dragonwell) to create an issue. The developers from the Alibaba Dragonwell community will follow up.
 
-You may also join the Dingtalk group via below QR code to participate in discussion.
-
-[[/images/dingtalk_group_QR.png|Dragonwell User Support]]
+You may also join the Dingtalk group via 35434688(Dingtalk grouchat number) to participate in discussion.
 
 7. Q: What operating system does Alibaba Dragonwell support?
 
