@@ -5,6 +5,10 @@ openjdk version "1.8.0_332"
 OpenJDK Runtime Environment (Alibaba Dragonwell 8.11.12) (build 1.8.0_332-b01)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.11.12) (build 25.332-b01, mixed mode)
  ```
+# Features
+### GC
+- 修复了一个OWSTTaskTerminator导致的堆外内存泄漏问题
+
 # Release Notes
 |                  Summary                  |                             Issue                             |
 |-------------------------------------------|---------------------------------------------------------------|

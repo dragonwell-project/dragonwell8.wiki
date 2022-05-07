@@ -5,6 +5,11 @@ openjdk version "1.8.0_332"
 OpenJDK Runtime Environment (Alibaba Dragonwell 8.11.12) (build 1.8.0_332-b01)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.11.12) (build 25.332-b01, mixed mode)
  ```
+
+# Features
+### GC
+- Fixed a C-heap memory leak issue related to OWSTTaskTerminator
+
 # Release Notes
 |                  Summary                  |                             Issue                             |
 |-------------------------------------------|---------------------------------------------------------------|
