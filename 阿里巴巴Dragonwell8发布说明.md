@@ -1,5 +1,5 @@
 
-# 8.11.12
+# Alibaba Dragonwell 8.11.12-GA
  ```
 openjdk version "1.8.0_332"
 OpenJDK Runtime Environment (Alibaba Dragonwell 8.11.12) (build 1.8.0_332-b01)
@@ -9,7 +9,18 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.11.12) (build 25.332-b01, mixed m
 |                  Summary                  |                             Issue                             |
 |-------------------------------------------|---------------------------------------------------------------|
 |[Misc] Update DRAGONWELL_VERSION to 8.10.11|[Issue #291](https://github.com/alibaba/dragonwell8/issues/291)|
-dragonwell_patches :  1
+|[JFR] Revert "[Backport] 8226511: Implement JFR Event Streaming"                                                            |[Issue #293](https://github.com/alibaba/dragonwell8/issues/293)|
+|[JFR] Revert "[Backport] 8233700: EventStream not closed"                                                                   |[Issue #293](https://github.com/alibaba/dragonwell8/issues/293)|
+|[JFR] Revert "[Backport] 8229209: [TESTBUG] test for cross-process JFR event streaming"                                     |[Issue #293](https://github.com/alibaba/dragonwell8/issues/293)|
+|[JFR] Revert "[Backport] 8234703: JFR TestOutOfProcessMigration.java should clean up files"                                 |[Issue #293](https://github.com/alibaba/dragonwell8/issues/293)|
+|[JFR] Revert "[Backport] 8233870: JFR TestSetEndTime.java times out - onClose() is never called"                            |[Issue #293](https://github.com/alibaba/dragonwell8/issues/293)|
+|[JFR] Revert "[Backport] 8234888: EventStream::close doesn't abort streaming thread"                                        |[Issue #293](https://github.com/alibaba/dragonwell8/issues/293)|
+|[JFR] Revert "[Backport] 8234671: JFR api/consumer/recordingstream/TestStart.java failed due to timeout at testStartTwice()"|[Issue #293](https://github.com/alibaba/dragonwell8/issues/293)|
+|[JFR] Revert "[Backport] 8235356: [TESTBUG] Disable 'producer is alive' check in JFR TestCrossProcessStreaming"             |[Issue #293](https://github.com/alibaba/dragonwell8/issues/293)|
+|[JFR] Revert "[Backport] 8234059: Stress test fails with "Unexpected Exception in thread JFR Event Stream""                 |[Issue #293](https://github.com/alibaba/dragonwell8/issues/293)|
+|[JFR] Revert "[Backport] 8236264: Remove jdk.jfr.Recording::setFlushInterval and jdk.jfr.Recording::getFlushInterval"       |[Issue #293](https://github.com/alibaba/dragonwell8/issues/293)|
+|[JFR] Revert "[Backport] 8236263: Remove experimental streaming events"                                                     |[Issue #293](https://github.com/alibaba/dragonwell8/issues/293)|
+dragonwell_patches :  11
 upstream_patches :  10
 malformed_patches :  0
 internal_patches :  0
