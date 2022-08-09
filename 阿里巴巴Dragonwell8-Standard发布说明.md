@@ -1,9 +1,9 @@
 
 # Alibaba Dragonwell 8.12.13-GA
  ```
-openjdk version "1.8.0_342"
-OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition 8.12.13) (build 1.8.0_342-b01)
-OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition 8.12.13) (build 25.342-b01, mixed mode)
+openjdk version "1.8.0_345"
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition 8.12.13) (build 1.8.0_345-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition 8.12.13) (build 25.345-b01, mixed mode)
  ```
 # Release Notes
 |                  Summary                  |                             Issue                             |
