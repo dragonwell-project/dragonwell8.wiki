@@ -1,13 +1,47 @@
 
+# Alibaba Dragonwell 8.12.13-GA
+ ```
+openjdk version "1.8.0_345"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.12.13) (build 1.8.0_345-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.12.13) (build 25.345-b01, mixed mode)
+ ```
+# Release Notes
+|                                                                            Summary                                                                            |                             Issue                             |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------|
+|[Misc] Update DRAGONWELL_VERSION to 8.12.13                                                                                                                    |[Issue #301](https://github.com/alibaba/dragonwell8/issues/301)|
+|[Misc] disable wisp testcase PreemptTest.java by problemlist temporarily                                                                                       |[Issue #388](https://github.com/alibaba/dragonwell8/issues/388)|
+|[Misc] fix jwarmup/issue9780156.sh run fail on ubuntu                                                                                                          |[Issue #383](https://github.com/alibaba/dragonwell8/issues/383)|
+|[Misc] disable wisp testcase CarrierAsPollerTest.java ExecutionTest.java IoTest.java GlobalPollerTest.java Wisp2TimerRemoveTest.java temporarily by problemlist|[Issue #371](https://github.com/alibaba/dragonwell8/issues/371)|
+|[Misc] disable wisp testcase YieldFewNanosTest.java temporarily                                                                                                |[Issue #378](https://github.com/alibaba/dragonwell8/issues/378)|
+|[Misc] fix multi-tenant testcase TestHierachicalTenants.java and TestJGroup.java                                                                               |[Issue #361](https://github.com/alibaba/dragonwell8/issues/361)|
+|[Misc] fix testcase bug LookUpAllAddrsTest.sh                                                                                                                  |[Issue #375](https://github.com/alibaba/dragonwell8/issues/375)|
+|[Misc] fix testcase bug Test8233197.sh                                                                                                                         |[Issue #373](https://github.com/alibaba/dragonwell8/issues/373)|
+|[Misc] fix testcase bug TestClassLoaderLeak.java                                                                                                               |[Issue #369](https://github.com/alibaba/dragonwell8/issues/369)|
+|[Misc] fix testcase bug TestG1OldAllocationPendingStackTrace.java                                                                                              |[Issue #367](https://github.com/alibaba/dragonwell8/issues/367)|
+|[Misc] fix testcase bug RcmCpuTest.java                                                                                                                        |[Issue #364](https://github.com/alibaba/dragonwell8/issues/364)|
+|[Misc] disable wisp testcase Wisp2TimerRemoveTest.java temporarily                                                                                             |[Issue #360](https://github.com/alibaba/dragonwell8/issues/360)|
+|[Misc] disable wisp testcase Wisp2TimerRemoveTest.java temporarily                                                                                             |[Issue #360](https://github.com/alibaba/dragonwell8/issues/360)|
+|[Misc] fix testcase TestWispDetailCounter.java                                                                                                                 |[Issue #358](https://github.com/alibaba/dragonwell8/issues/358)|
+|[Misc] Modify DISTRO_NAME                                                                                                                                      |[Issue #351](https://github.com/alibaba/dragonwell8/issues/351)|
+|[Misc] Fix windows build error                                                                                                                                 |[Issue #330](https://github.com/alibaba/dragonwell8/issues/330)|
+|[Misc] fix test VersionCheck.java                                                                                                                              |[Issue #343](https://github.com/alibaba/dragonwell8/issues/343)|
+|[Misc] fix test TestPropertyContainerImpls.java fail                                                                                                           |[Issue #337](https://github.com/alibaba/dragonwell8/issues/337)|
+|[Misc] Dragonwell environment variables                                                                                                                        |[Issue #330](https://github.com/alibaba/dragonwell8/issues/330)|
+dragonwell_patches :  19
+upstream_patches :  50
+malformed_patches :  3
+internal_patches :  0
+
 # Alibaba Dragonwell 8.11.12-GA
  ```
 openjdk version "1.8.0_332"
 OpenJDK Runtime Environment (Alibaba Dragonwell 8.11.12) (build 1.8.0_332-b01)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.11.12) (build 25.332-b01, mixed mode)
  ```
+
 # Features
 ### GC
-- 修复了一个OWSTTaskTerminator导致的堆外内存泄漏问题
+- Fixed a C-heap memory leak issue related to OWSTTaskTerminator
 
 # Release Notes
 |                  Summary                  |                             Issue                             |
