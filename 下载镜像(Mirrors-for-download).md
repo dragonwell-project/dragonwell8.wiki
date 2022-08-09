@@ -1,4 +1,12 @@
 
+# 8.12.13-Extended
+
+| File name | China mainland | United States |
+|---|---|---|
+| Alibaba_Dragonwell_Extended_jdk-8.12.13_aarch64_linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.12.13/Alibaba_Dragonwell_Extended_8.12.13_aarch64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/download/8.12.13-GA/Alibaba_Dragonwell_Extended_8.12.13_aarch64_linux.tar.gz) |
+| Alibaba_Dragonwell_Extended_jdk-8.12.13_x64_alpine-linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.12.13/Alibaba_Dragonwell_Extended_8.12.13_x64_alpine-linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/8.12.13-GA/Alibaba_Dragonwell_Extended_8.12.13_x64_alpine-linux.tar.gz) |
+| Alibaba_Dragonwell_Extended_jdk-8.12.13_x64-linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.12.13/Alibaba_Dragonwell_Extended_8.12.13_x64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/8.12.13-GA/Alibaba_Dragonwell_Extended_8.12.13_x64_linux.tar.gz) |
+| Alibaba_Dragonwell_Extended_jdk-8.12.13_x86_windows.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.12.13/Alibaba_Dragonwell_Extended_8.12.13_x86_windows.zip) | [download](https://github.com/alibaba/dragonwell8/releases/download/8.12.13-GA/Alibaba_Dragonwell_Extended_8.12.13_x86_windows.zip) |
 # 8.11.12
 
 | File name | China mainland | United States |
