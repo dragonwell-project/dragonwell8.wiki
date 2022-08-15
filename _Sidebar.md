@@ -1,6 +1,7 @@
 * [Home](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell-8-Wiki)
 * User Docs
   * English
+    * [Quickstart Guide](https://github.com/alibaba/dragonwell8/wiki//Alibaba-Dragonwell8-Quickstart-Guide)
     * [User Guide](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-User-Guide)
     * [Extended Edition Release Notes](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Extended-Edition-Release-Notes)
     * [Standard Edition Release Notes](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Standard-Edition-Release-Notes)
