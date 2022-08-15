@@ -1,5 +1,5 @@
 
-# 8.12.13-Standard
+# 8.12.13-Standard-Edition
 
 | File name | China mainland | United States |
 |---|---|---|
@@ -7,7 +7,7 @@
 | Alibaba_Dragonwell_Standard_jdk-8.12.13_x64_alpine-linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.12.13/Alibaba_Dragonwell_Standard_8.12.13_x64_alpine-linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/8.12.13-GA/Alibaba_Dragonwell_Standard_8.12.13_x64_alpine-linux.tar.gz) |
 | Alibaba_Dragonwell_Standard_jdk-8.12.13_x64-linux.tar.gz | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.12.13/Alibaba_Dragonwell_Standard_8.12.13_x64_linux.tar.gz) | [download](https://github.com/alibaba/dragonwell8/releases/download/8.12.13-GA/Alibaba_Dragonwell_Standard_8.12.13_x64_linux.tar.gz) |
 | Alibaba_Dragonwell_Standard_jdk-8.12.13_x64_windows.zip | [download](https://dragonwell.oss-cn-shanghai.aliyuncs.com/8.12.13/Alibaba_Dragonwell_Standard_8.12.13_x64_windows.zip) | [download](https://github.com/alibaba/dragonwell8/releases/download/8.12.13-GA/Alibaba_Dragonwell_Standard_8.12.13_x64_windows.zip) |
-# 8.12.13-Extended
+# 8.12.13-Extended-Edition
 
 | File name | China mainland | United States |
 |---|---|---|
