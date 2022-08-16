@@ -7,7 +7,7 @@ Alibaba Dragonwell is a "friendly fork" under the same licensing terms as the up
 # Component versions
 ## Standard Edition
 The standard edition installer package names provide platform and Java version information in the following formats:
-Alibaba_Dragonwell_Standard--jdk__<Alibaba Dragonwell level><architecture>_<operating system>_.<extension>
+Alibaba_Dragonwell_Standard-jdk__<Alibaba Dragonwell level><architecture>_<operating system>_.<extension>
 
 For example, the Alibaba Dragonwell Standard Edition for Linux on the AARCH64 platform, Alibaba Dragonwell version 8.12.13, has the following package name: Alibaba_Dragonwell_*Standard*_jdk-8.12.13_aarch64_linux.tar.gz
 
