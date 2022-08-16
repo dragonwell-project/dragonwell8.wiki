@@ -7,9 +7,9 @@ Alibaba Dragonwell is a "friendly fork" under the same licensing terms as the up
 # Component versions
 ## Standard Edition
 The standard edition installer package names provide platform and Java version information in the following formats:
-Alibaba_Dragonwell_Standard-jdk__<Alibaba Dragonwell level><architecture>_<operating system>_.<extension>
+Alibaba_Dragonwell_Standard-jdk_\<Alibaba Dragonwell level>\_\<architecture>\_\<operating system>.\<extension>
 
-For example, the Alibaba Dragonwell Standard Edition for Linux on the AARCH64 platform, Alibaba Dragonwell version 8.12.13, has the following package name: Alibaba_Dragonwell_*Standard*_jdk-8.12.13_aarch64_linux.tar.gz
+For example, the Alibaba Dragonwell Standard Edition for Linux on the aarch64 platform, Alibaba Dragonwell version 8.12.13, has the following package name: Alibaba_Dragonwell_Standard_jdk-8.12.13_aarch64_linux.tar.gz
 
 Run the java- version command to check whether the java executable you use is from a standard edition. The following example shows the output from:
 ```
@@ -19,9 +19,9 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition 8.12.13) (build 25
 ```
 ## Extended Edition
 The extended edition installer package names provide platform and Java version information in the following formats:
-Alibaba_Dragonwell_Extended-jdk__<Alibaba Dragonwell level><architecture>_<operating system>_.<extension>
+Alibaba_Dragonwell_Extended-jdk_\<Alibaba Dragonwell level>\_\<architecture>\_\<operating system>.\<extension>
 
-For example, the Alibaba Dragonwell Extended Edition for Linux on the AARCH64 platform, Alibaba Dragonwell version 8.12.13, has the following package name: Alibaba_Dragonwell_Extended_jdk-8.12.13_aarch64_linux.tar.gz
+For example, the Alibaba Dragonwell Extended Edition for Linux on the aarch64 platform, Alibaba Dragonwell version 8.12.13, has the following package name: Alibaba_Dragonwell_Extended_jdk-8.12.13_aarch64_linux.tar.gz
 
 Run the java- version command to check whether the java executable you use is from a standard edition. The following example shows the output from:
 ```
