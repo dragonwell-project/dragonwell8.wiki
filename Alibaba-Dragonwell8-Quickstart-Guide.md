@@ -4,23 +4,20 @@ Alibaba Dragonwell is a "friendly fork" under the same licensing terms as the up
 * Alibaba Dragonwell Standard Edition
 * Alibaba Dragonwell Extended Edition
 
-#Component versions
-
-##Standard Edition
+# Component versions
+## Standard Edition
 The standard edition installer package names provide platform and Java version information in the following formats:
 Alibaba_Dragonwell_Standard-jdk__<Alibaba Dragonwell level><architecture>_<operating system>_.<extension>
 
 For example, the Alibaba Dragonwell Standard Edition for Linux on the AARCH64 platform, Alibaba Dragonwell version 8.12.13, has the following package name: Alibaba_Dragonwell_*Standard*_jdk-8.12.13_aarch64_linux.tar.gz
 
 Run the java- version command to check whether the java executable you use is from a standard edition. The following example shows the output from:
-
 ```
 openjdk version "1.8.0_345"
 OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition 8.12.13) (build 1.8.0_345-b01)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition 8.12.13) (build 25.345-b01, mixed mode)
 ```
-
-##Extended Edition
+## Extended Edition
 The extended edition installer package names provide platform and Java version information in the following formats:
 Alibaba_Dragonwell_Extended-jdk__<Alibaba Dragonwell level><architecture>_<operating system>_.<extension>
 
@@ -32,11 +29,10 @@ openjdk version "1.8.0_345"
 OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.12.13) (build 1.8.0_345-b01)
 OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.12.13) (build 25.345-b01, mixed mode)
 ```
-#Downloading packages
+# Downloading packages
 Navigate to the [Alibaba Dragonwell download](https://github.com/alibaba/dragonwell8/wiki/%E4%B8%8B%E8%BD%BD%E9%95%9C%E5%83%8F(Mirrors-for-download)) page, select a version and choose a package from the available platforms. 
 
-#Release information
-
+# Release information
 Release information is available in the [Standard Edition Release Notes](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Standard-Edition-Release-Notes) and 
 [Extended Edition Release Notes](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Extended-Edition-Release-Notes) pages.
 
