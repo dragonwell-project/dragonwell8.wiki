@@ -15,7 +15,7 @@ Alibaba_Dragonwell_Standard-jdk_\<Alibaba Dragonwell level>\_\<architecture>\_\<
 
 For example, the Alibaba Dragonwell Standard Edition for Linux on the aarch64 platform, Alibaba Dragonwell version 8.12.13, has the following package name: Alibaba_Dragonwell_Standard_jdk-8.12.13_aarch64_linux.tar.gz
 
-Run the java- version command to check whether you use the java executable from a standard edition. The following example shows the output from standard edition:
+Run the java -version command to check whether you use the java executable from a standard edition. The following example shows the output from standard edition:
 ```
 openjdk version "1.8.0_345"
 OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition 8.12.13) (build 1.8.0_345-b01)
@@ -27,7 +27,7 @@ Alibaba_Dragonwell_Extended-jdk_\<Alibaba Dragonwell level>\_\<architecture>\_\<
 
 For example, the Alibaba Dragonwell Extended Edition for Linux on the aarch64 platform, Alibaba Dragonwell version 8.12.13, has the following package name: Alibaba_Dragonwell_Extended_jdk-8.12.13_aarch64_linux.tar.gz
 
-Run the java- version command to check whether you use the java executable from a extended edition. The following example shows the output from extended edition:
+Run the java -version command to check whether you use the java executable from a extended edition. The following example shows the output from extended edition:
 ```
 openjdk version "1.8.0_345"
 OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.12.13) (build 1.8.0_345-b01)
