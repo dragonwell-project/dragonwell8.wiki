@@ -7,6 +7,7 @@
     * [Extended Edition Release Notes](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Extended-Edition-Release-Notes)
     * [FAQ](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-FAQ)
   * 中文文档
+    * [快速指南](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97)
     * [用户指南](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8%E7%94%A8%E6%88%B7%E6%8C%87%E5%8D%97)
     * [Standard版本发布说明](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8-Standard%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E)
     * [Extended版本发布说明](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8-Extended%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E)
