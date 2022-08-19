@@ -38,5 +38,5 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.12.13) (build 25
 
 # Release信息
 [标准版Release Notes](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8-Standard%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E) and 
-[标准版Release NotesRelease Notes](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8-Extended%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E).
+[扩展版Release Notes](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8-Extended%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E).
 
