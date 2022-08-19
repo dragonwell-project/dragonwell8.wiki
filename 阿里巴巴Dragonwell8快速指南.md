@@ -1,4 +1,4 @@
-Alibaba Dragonwell 8快速指南。
+Alibaba Dragonwell 8快速指南
 
 Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样的licensing。从Alibaba Dragonwell 8.12.13开始，提供了两个版本可供用户选择
 
