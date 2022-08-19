@@ -4,7 +4,7 @@ Alibaba Dragonwell is a "friendly fork" under the same licensing terms as the up
 * Alibaba Dragonwell Standard Edition: OpenJDK upstream based and have more enhancements, including bug-fixing, security patches, tooling support, etc.
 * Alibaba Dragonwell Extended Edition: everything in the standard edition, plus: extra customized/significant features optimized for the cloud and widely used in Alibaba's production environment. 
 
-Both Alibaba Dragonwell editions pass the comprehensive Eclipse AQAvit quality assurance test suite to provide a stable and high-quality Java engine for your applications. 
+Both Alibaba Dragonwell 8 editions pass the comprehensive Eclipse AQAvit quality assurance test suite to provide a stable and high-quality Java engine for your applications. 
 
 Alibaba Dragonwell 8 Standard Edition has passed the Java SE 8 Compatibility Test Suite(JCK tests).
 
