@@ -5,7 +5,7 @@ Alibaba Dragonwell是OpenJDK的下游(friendly fork)，使用了和OpenJDK一样
 * Alibaba Dragonwell Standard Edition(标准版):  基于OpenJDK上游，包含更多的提高，比如：bug-fixing, security patches, tooling support等。
 * Alibaba Dragonwell Extended Edition(扩展版):  标准版之上的增强版，包含了大量的面向云计算环境优化的定制特性，这些特性都在Alibaba生产环境得到大规模验证。
 
-Alibaba Dragonwell 8的标准版和扩展版都通过了Eclipse AQAvit的质量测试基准，确保提供给用户稳定的，高质量的Java运行引擎。
+Alibaba Dragonwell 8的标准版和扩展版都通过了Eclipse AQAvit的质量测试基准，确保提供给用户稳定的，高质量的Java运行引擎。  
 Alibaba Dragonwell 8标准版通过了Java SE 8 Compatibility Test Suite(JCK tests)测试基准。
 
 # 版本规范
