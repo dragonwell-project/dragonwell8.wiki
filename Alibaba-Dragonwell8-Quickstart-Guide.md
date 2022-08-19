@@ -1,4 +1,4 @@
-Document to help the users to get started with the Alibaba Dragonwell.
+Document to help the users to get started with the Alibaba Dragonwell 8.
 
 Alibaba Dragonwell is a "friendly fork" under the same licensing terms as the upstream OpenJDK project. Alibaba Dragonwell is available in two editions(starting with 8.12.13):
 * Alibaba Dragonwell Standard Edition: OpenJDK upstream based and have more enhancements, including bug-fixing, security patches, tooling support, etc.
