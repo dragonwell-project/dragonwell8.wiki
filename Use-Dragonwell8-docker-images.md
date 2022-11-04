@@ -1,12 +1,23 @@
 # Naming convention of image
+Below are Docker images published on Aliyun.You can obtained by yourself according to the rules.
 ```
 ${DRAGONWELL_VERSION}-${EDITION}-${OPT}-${OS}(-slim)?
 ```
+- DOCKER REPOSITORY: dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell
 - DRAGONWELL_VERSION: such as 8.12.13, you can also write the latest version number 8 which will point to the latest version.
 - EDITION: standard/extended
 - OPT: ga\d+
 - OS: anolis/centos/ubuntu/alpine
 - slim: the image whose tag has -slim postfix is specially trimmed for smaller image size, and its functionality may be incomplete for your application
+
+# Current supported platforms
+Dragonwell | OS | Architecture | Edition
+-- | -- | -- | --
+8 | centos | amd64,arm64 | extended/standard
+ubuntu | amd64,arm64 | extended/standard
+anolis | amd64,arm64 | extended/standard
+
+</div>
 
 # List of Dragonwell images before 8.12.13
 Below are Docker images published on Aliyun.
