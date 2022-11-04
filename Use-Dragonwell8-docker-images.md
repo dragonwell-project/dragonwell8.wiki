@@ -1,6 +1,7 @@
-# List of Dragonwell images
+# List of Dragonwell images before 8.12.13
 Below are Docker images published on Aliyun, more images are coming.\
-You may [raise a Dragonwell bug](https://github.com/alibaba/dragonwell8/issues) to ask for an image of your OS/arch.
+You may [raise a Dragonwell bug](https://github.com/alibaba/dragonwell8/issues) to ask for an image of your OS/arch.\
+The images listed below are images before 8.12.13, which will be obtained by yourself in the future according to the rules.
 
 | Image:Tag | arch | OS | slim? |
 |---|---|---|---|
