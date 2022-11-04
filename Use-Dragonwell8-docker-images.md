@@ -11,11 +11,11 @@ ${DRAGONWELL_VERSION}-${EDITION}-${OPT}-${OS}(-slim)?
 - slim: the image whose tag has -slim postfix is specially trimmed for smaller image size, and its functionality may be incomplete for your application
 
 # Current supported platforms
-Dragonwell | OS | Architecture | Edition
--- | -- | -- | --
-8 | centos | amd64,arm64 | extended/standard
-ubuntu | amd64,arm64 | extended/standard
-anolis | amd64,arm64 | extended/standard
+|Dragonwell | OS | Architecture | Edition |
+|-- | -- | -- | -- |
+|8 | centos | amd64,arm64 | extended/standard |
+|  |ubuntu | amd64,arm64 | extended/standard |
+|  |anolis | amd64,arm64 | extended/standard |
 
 </div>
 
