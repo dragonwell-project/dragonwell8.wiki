@@ -14,8 +14,8 @@ ${DRAGONWELL_VERSION}-${EDITION}-${OPT}-${OS}(-slim)?
 | Dragonwell | OS | Architecture | Edition |
 | -- | -- | -- | -- |
 | 8 | centos | amd64,arm64 | extended/standard |
-|   |ubuntu | amd64,arm64 | extended/standard |
-|   |anolis | amd64,arm64 | extended/standard |
+| 8 |ubuntu | amd64,arm64 | extended/standard |
+| 8 |anolis | amd64,arm64 | extended/standard |
 
 # List of Dragonwell images before 8.12.13
 Below are Docker images published on Aliyun.
