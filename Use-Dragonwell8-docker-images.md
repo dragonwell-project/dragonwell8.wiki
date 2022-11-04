@@ -80,8 +80,10 @@ Just change the `FROM` line like below:
 
 ```
 FROM dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:8.12.13-extended-ga-centos
-# or use the following command instead.
-COPY --from=dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:8.12.13-extended-ga-centos
-
 # balabala...
+```
+
+# Get JDK from image
+```
+COPY --from=dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:8.12.13-extended-ga-centos /opt/jdk /opt
 ```
