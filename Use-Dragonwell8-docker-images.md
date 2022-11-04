@@ -1,5 +1,5 @@
 # Naming convention of image
-Below are Docker images published on Aliyun.You can obtained by yourself according to the rules.
+Below are Docker images published on Aliyun.You can obtained images after 8.12.13 by yourself according to the rules.
 ```
 ${DRAGONWELL_VERSION}-${EDITION}-${OPT}-${OS}(-slim)?
 ```
@@ -53,10 +53,20 @@ The images listed below are images before 8.12.13, which will be obtained by you
 
 > The image whose tag has `_slim` postfix is specially trimmed for smaller image size, and its functionality may be incomplete for your application.
 
+# Dockerfile of image
+https://github.com/dragonwell-releng/dragonwell-containers
+
 # Pull the image
-For example:
+For example(if the current latest version is 8.12.13):
 ```
-docker pull registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:8.4.4-GA_alpine_x86_64_8u262-b10
+# 8.12.13-extended-ga-anolis
+docker pull dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:8
+docker pull dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:8-anolis
+docker pull dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:8-extended-ga-anolis
+docker pull dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:8.12.13-extended-ga-anolis
+# 8.12.13-standard-ga-centos
+docker pull dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:8-standard-ga-centos
+docker pull dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:8.12.13-standard-ga-centos
 ```
 
 # Run in command line
@@ -69,6 +79,9 @@ $ sudo docker run -v $PWD:$PWD -it --rm registry.cn-hangzhou.aliyuncs.com/dragon
 Just change the `FROM` line like below:
 
 ```
-FROM registry.cn-hangzhou.aliyuncs.com/dragonwell/dragonwell8:8.4.4-GA_alpine_x86_64_8u262-b10
+FROM dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:8.12.13-extended-ga-centos
+# or use the following command instead.
+COPY --from=dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell:8.12.13-extended-ga-centos
+
 # balabala...
 ```
