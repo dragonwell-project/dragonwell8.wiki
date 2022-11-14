@@ -1,3 +1,20 @@
+# Alibaba Dragonwell 8.13.14-GA
+```
+openjdk version "1.8.0_352"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.13.14) (build 1.8.0_352-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.13.14) (build 25.352-b01, mixed mode)
+```
+
+# Commit logs
+|                                            summary                                             |                              cr                               |
+|------------------------------------------------------------------------------------------------|---------------------------------------------------------------|
+|[Wisp] Keep aligning Socket.isConnected() with the normal OpenJDK returning result              |[Issue#437]( https://github.com/alibaba/dragonwell8/issues/437)|
+|[Misc] fix TestPolicy.java and BuildEEBasicConstraints.java fail because of certificates expired|[Issue#433]( https://github.com/alibaba/dragonwell8/issues/433)|
+|[Misc] fix SplittableRandomTest.java intermittently timeout                                     |[Issue#428]( https://github.com/alibaba/dragonwell8/issues/428)|
+|[Misc] Update version                                                                           |[Issue#301]( https://github.com/alibaba/dragonwell8/issues/301)|
+|[Misc] fix TestParGCAllocatorLeak.sh run fail on ubuntu                                         |[Issue#408]( https://github.com/alibaba/dragonwell8/issues/408)|
+|[Misc] disable wisp testcase YieldFewNanosTest.java temporarily                                 |[Issue#378]( https://github.com/alibaba/dragonwell8/issues/378)|
+
 
 # Alibaba Dragonwell 8.12.13-GA
  ```
