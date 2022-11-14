@@ -1,3 +1,20 @@
+# Alibaba Dragonwell 8.13.14-GA
+```
+openjdk version "1.8.0_352"
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition 8.13.14) (build 1.8.0_352-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition 8.13.14) (build 25.352-b01, mixed mode)
+```
+
+# 提交记录
+|                             summary                             |                              cr                               |
+|-----------------------------------------------------------------|---------------------------------------------------------------|
+|[Misc] fix SplittableRandomTest.java intermittently timeout      |[Issue#428]( https://github.com/alibaba/dragonwell8/issues/428)|
+|[Misc] Update version                                            |[Issue#301]( https://github.com/alibaba/dragonwell8/issues/301)|
+|[Misc] fix testcase bug TestG1OldAllocationPendingStackTrace.java|[Issue#367]( https://github.com/alibaba/dragonwell8/issues/367)|
+|[Misc] fix testcase bug TestClassLoaderLeak.java                 |[Issue#369]( https://github.com/alibaba/dragonwell8/issues/369)|
+|[Misc] Update dragonwell version                                 |[Issue#301]( https://github.com/alibaba/dragonwell8/issues/301)|
+
+
 
 # Alibaba Dragonwell 8.12.13-GA
  ```
