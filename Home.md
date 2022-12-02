@@ -5,7 +5,8 @@ Welcome to the Alibaba Dragonwell8 wiki
 Alibaba Dragonwell8 Documentation:
 - [Alibaba Dragonwell8 User Guide](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-User-Guide)
 - [Alibaba Dragonwell8 FAQ](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-FAQ)
-- [Alibaba Dragonwell8 Release Notes](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Release-Notes)
+- [Alibaba Dragonwell8 Extended Release Notes](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Extended-Edition-Release-Notes)
+- [Alibaba Dragonwell8 Standard Release Notes](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Standard-Edition-Release-Notes)
 
 阿里巴巴Dragonwell8文档:
 - [阿里巴巴Dragonwell8用户指南](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8%E7%94%A8%E6%88%B7%E6%8C%87%E5%8D%97)
