@@ -219,6 +219,25 @@ jinfo -flag ArrayAllocationWarningSize=536870912 <pid>
 > 1.窗口 | 显示视图 | 其他...  
 > 2.选择 Mission Control / Flame View  
 
+# Metaspace Dump
+
+Metaspace Dump 功能可以输出 JVM 中 Metaspace 区域的数据，目前支持文本格式的输出，主要用于排查 Metaspace 区域满引发的 FGC 问题。和开发者熟悉的 Heap Dump 功能有些类似。
+
+使用方式（请先确保目标进程使用的是 Alibaba Dragonwell JDK）：
+
+```shell
+$ jcmd <pid> Metaspace.dump filename=<direcotry or file name>
+```
+
+此外还提供了以下 JVM 选项：
+
+- `-XX:+MetaspaceDumpBeforeFullGC`：在 Full GC 前触发一次 Dump，默认关闭。
+- `-XX:+MetaspaceDumpAfterFullGC`：在 Full GC 后触发一次 Dump，默认关闭。
+- `-XX+MetaspaceDumpOnOutOfMemoryError`：在 Metaspace 引发 OOM 时触发一次 Dump，默认关闭。
+- `-XX:MetaspaceDumpPath=<path>`：指定 Metaspace Dump 输出的路径（文件名或目录），默认为进程工作目录下的 java_pid<pid>.mprof。
+
+以上选项可通过 `jinfo` 动态修改。
+
 # Wisp
 Wisp在JVM上提供了一种用户态的线程实现。开启Wisp2后，Java线程不再简单地映射到内核级线程，而是对应到一个协程，JVM在少量内核线上调度大量协程执行，以减少内核的调度开销，提供web服务器的性能。更多技术细节详见Wisp文档。
 [[https://github.com/alibaba/dragonwell8/wiki/images/wisp_framework.png | ]]

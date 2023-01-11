@@ -212,6 +212,25 @@ Enhance the flame graph view to support aggregating the allocation thread stacks
 > 1.Go to Window | Show View | Other...  
 > 2.Select Mission Control / Flame View  
 
+# Metaspace Dump
+
+Metaspace Dump can get a snapshot of JVM Metaspace. Currently, it supports text output format and is mainly used to troubleshoot FGC problems caused by Metaspace. This feature is similar to Heap Dump.
+
+How to use (please make sure that the target JVM process is using Alibaba Dragonwell JDK) :
+
+```shell
+$ jcmd <pid> Metaspace.dump filename=<direcotry or file name>
+```
+
+The following JVM options are provided:
+
+- `-XX:+MetaspaceDumpBeforeFullGC`: Trigger a dump before Full GC. The default is off.
+- `-XX:+MetaspaceDumpAfterFullGC`: Trigger a dump after Full GC. The default is off.
+- `-XX+MetaspaceDumpOnOutOfMemoryError`：Trigger a dump when oom. The default is off.
+- `-XX:MetaspaceDumpPath=<path>`：Specify the path (file name or directory) of Metaspace Dump output. The default is java_pid<pid>.mprof under the process working directory.
+
+The above JVM options can be dynamically changed by `jinfo`.
+
 # Wisp
 Wisp provides a user-mode thread implementation on the JVM. When Wisp2 feature is turned on, Java threads are no longer simply mapped to kernel-level threads but correspond to a coroutine. The JVM schedules a large number of coroutines on a small number of core lines to reduce the scheduling overhead of the kernel and improve the performance of the webserver. For more technical details, see Wisp documentation.
 [[https://github.com/alibaba/dragonwell8/wiki/images/wisp_framework.png | ]]
