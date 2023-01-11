@@ -221,7 +221,7 @@ jinfo -flag ArrayAllocationWarningSize=536870912 <pid>
 
 # Metaspace Dump
 
-Metaspace Dump 功能可以输出 JVM 中 Metaspace 区域的数据，目前支持文本格式的输出，主要用于排查 Metaspace 区域满引发的 FGC 问题。和开发者熟悉的 Heap Dump 功能有些类似。
+Metaspace Dump 功能可以获取 Metaspace 区域的快照，支持文本格式的输出，主要用于排查 Metaspace 区域引发的 FGC 问题。和开发者熟悉的 Heap Dump 功能有些类似。
 
 使用方式（请先确保目标进程使用的是 Alibaba Dragonwell JDK）：
 
