@@ -1,5 +1,5 @@
 # 社区支持
-如果您在使用Alibaba Dragonwell过程中碰到问题，可以使提交[Issue](https://github.com/alibaba/dragonwell8/issues/new/choose)获取支持，社区的开发者们会跟进。
+如果您在使用Alibaba Dragonwell过程中碰到问题，可以提交[Issue](https://github.com/alibaba/dragonwell8/issues/new/choose)获取支持，社区的开发者们会跟进。
 或者您也可以在[常见问题](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)页面，扫描二维码加入Dragonwell钉钉群参与技术讨论以寻求支持。
 
 更多有关Java支持的一些背景信息，可以阅读[Java Is Still Free(3.0.0)](https://medium.com/@javachampions/java-is-still-free-3-0-0-ocrt-2021-bca75c88d23b)。
