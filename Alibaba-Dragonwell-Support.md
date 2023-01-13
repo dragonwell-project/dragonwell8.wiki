@@ -6,7 +6,7 @@ For more background information about Java support options, you can further refe
 # Release Roadmap
 Since 2021,  one feature OpenJDK release will be designated as a Long Term Supported (LTS) release every two years. We will support LTS releases such as 8,11,17,21, etc.  
 
-OpenJDK provides a maintenance/security update based on each LTS version quarterly. The release dates for those updates are typically January, April, July, and October. We will follow this schedule for publishing Alibaba Dragonwell binary releases to ensure you get the latest, most secure builds.
+OpenJDK provides a maintenance/security update based on each LTS version quarterly. The release dates for those updates are typically January, April, July, and October. We will follow this schedule for publishing Alibaba Dragonwell binary releases to ensure you get the latest, free, most secure builds.
 The below table summarizes Dragonwell's support calendar：  
 
 | Dragonwell Version | Release Notes |   End of Public Updates   |
