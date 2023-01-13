@@ -4,7 +4,7 @@ For support, you can [raise an issue](https://github.com/alibaba/dragonwell8/iss
 For more background information about Java support options, you can further refer to [Java Is Still Free (3.0.0)](https://medium.com/@javachampions/java-is-still-free-3-0-0-ocrt-2021-bca75c88d23b) 
 
 # Release Roadmap
-Since 2021,  one feature OpenJDK release will be designated as a Long Term Supported (LTS) release every two years. We will support LTS releases such as 8，11，17，21， etc.  
+Since 2021,  one feature OpenJDK release will be designated as a Long Term Supported (LTS) release every two years. We will support LTS releases such as 8,11,17,21, etc.  
 
 OpenJDK provides a maintenance/security update based on each LTS version quarterly. The release dates for those updates are typically January, April, July, and October. We will follow this schedule for publishing Alibaba Dragonwell binary releases to ensure you get the latest, most secure builds.
 The below table summarizes Dragonwell's support calendar：  
