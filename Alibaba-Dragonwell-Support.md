@@ -9,8 +9,8 @@ Since 2021,  one feature OpenJDK release will be designated as a Long Term Suppo
 OpenJDK provides a maintenance/security update based on each LTS version quarterly. The release dates for those updates are typically January, April, July, and October. We will follow this schedule for publishing Alibaba Dragonwell binary releases to ensure you get the latest, most secure builds.
 The below table summarizes Dragonwell's support calendar：  
 
-| Dragonwell Version | OpenJDK First Availability | Release Notes |   End of Public Updates   |
+| Dragonwell Version | Release Notes |   End of Public Updates   |
 |----------|----------------|:-------------:|:-------------:|
-|   8  | Mar 2014    |[Extended](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Extended-Edition-Release-Notes),[Standard](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Standard-Edition-Release-Notes)           | At Least Jun 2026  |
-|  11  | Sep 2018    |[Extended](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-Extended-Edition-Release-Notes),[Standard](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-Standard-Edition-Release-Notes)        | At Least Sep 2027  |
-|  17  | Sep 2021    |[Standard](https://github.com/alibaba/dragonwell17/wiki/Alibaba-Dragonwell-17-Standard-Edition-Release-Notes)| At Least Sep 2029 |
+|   8  | [Extended](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Extended-Edition-Release-Notes),[Standard](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Standard-Edition-Release-Notes)           | At Least Jun 2026  |
+|  11  | [Extended](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-Extended-Edition-Release-Notes),[Standard](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-Standard-Edition-Release-Notes)        | At Least Sep 2027  |
+|  17  | [Standard](https://github.com/alibaba/dragonwell17/wiki/Alibaba-Dragonwell-17-Standard-Edition-Release-Notes)| At Least Sep 2029 |
