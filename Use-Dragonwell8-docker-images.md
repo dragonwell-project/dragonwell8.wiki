@@ -1,5 +1,5 @@
 # Naming convention of Dragonwell images
-Below are Docker images published on Aliyun and DockerHub.You can obtained images after 8.12.13 by yourself according to the rules.
+Below are Docker images published on Aliyun and DockerHub. You can obtained images after 8.12.13 by yourself according to the rules.
 ```
 ${DRAGONWELL_VERSION}-${EDITION}-${OPT}-${OS}(-slim)?
 ```
