@@ -1,9 +1,9 @@
 # Naming convention of Dragonwell images
-Below are Docker images published on Aliyun.You can obtained images after 8.12.13 by yourself according to the rules.
+Below are Docker images published on Aliyun and DockerHub.You can obtained images after 8.12.13 by yourself according to the rules.
 ```
 ${DRAGONWELL_VERSION}-${EDITION}-${OPT}-${OS}(-slim)?
 ```
-- DOCKER REPOSITORY: dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell
+- DOCKER REPOSITORY: dragonwell-registry.cn-hangzhou.cr.aliyuncs.com/dragonwell/dragonwell or registry.hub.docker.com/alibabadragonwell/dragonwell
 - DRAGONWELL_VERSION: such as 8.12.13, you can also write the latest version number 8 which will point to the latest version.
 - EDITION: standard/extended
 - OPT: ga\d+
@@ -17,8 +17,11 @@ ${DRAGONWELL_VERSION}-${EDITION}-${OPT}-${OS}(-slim)?
 | 8 |ubuntu | amd64,arm64 | extended/standard |
 | 8 |anolis | amd64,arm64 | extended/standard |
 
+# List of Dragonwell images
+https://hub.docker.com/r/alibabadragonwell/dragonwell/tags
+
 # List of Dragonwell images before 8.12.13
-Below are Docker images published on Aliyun.
+Below are Docker images published on Aliyun and DockerHub.
 You may [raise a Dragonwell bug](https://github.com/alibaba/dragonwell8/issues) to ask for an image of your OS/arch.\
 The images listed below are images before 8.12.13, which will be obtained by yourself in the future according to the rules.
 
