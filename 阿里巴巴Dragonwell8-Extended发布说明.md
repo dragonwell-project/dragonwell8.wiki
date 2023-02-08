@@ -1,3 +1,33 @@
+# Alibaba Dragonwell 8.14.15-GA
+```
+openjdk version "1.8.0_362"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.14.15) (build 1.8.0_362-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.14.15) (build 25.362-b01, mixed mode)
+```
+
+# 特性
+## Runtime
+1. 增加了功能类似JAVA_TOOL_OPTIONS环境变量：DRAGONWELL_JAVA_TOOL_OPTIONS和DRAGONWELL_JAVA_TOOL_OPTIONS_JDK_ONLY，但是特定于Alibaba Dragonwell. DRAGONWELL_JAVA_TOOL_OPTIONS_JDK_ONLY如果设置为true的话,意味着DRAGONWELL_JAVA_TOOL_OPTIONS对于jdk自带的工具如jps,jmap,jstat等不起作用，但是其它java应用生效
+2. Wisp: 将 Socket.isConnected() 的行为和 OpenJDK ServerSocket.accept() 的行为保持一致。
+## JIT
+1. 增加了一个新的 VM 选项 'MemNodeLoopContinueThres' 用于解决 C2 中存在的死循环问题，默认值为 200。
+## aarch64
+1. 修复了一些由于弱内存模型导致的 JVM crash 问题。
+
+# 提交记录
+|                                                  summary                                                   |                              cr                               |
+|------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------|
+|[Misc] Update version                                                                                       |[Issue#301]( https://github.com/alibaba/dragonwell8/issues/301)|
+| [Misc] Adding barriers on JVM              | [Issue#457]( https://github.com/alibaba/dragonwell8/issues/457) |
+|[JIT] Fix a deadloop in c2 compiler                                                                         |[Issue#455]( https://github.com/alibaba/dragonwell8/issues/455)|
+|[Misc] Add vendor specific java tool options: DRAGONWELL_JAVA_TOOL_OPTIONS                                  |[Issue#330]( https://github.com/alibaba/dragonwell8/issues/330)|
+|[Wisp] Keep aligning Socket.isConnected() with the normal OpenJDK returning result for ServerSocket.accept()|[Issue#437]( https://github.com/alibaba/dragonwell8/issues/437)|
+
+
+
+
+
+
 # Alibaba Dragonwell 8.13.14-GA
 ```
 openjdk version "1.8.0_352"
