@@ -1,3 +1,40 @@
+# Alibaba Dragonwell 8.14.15-GA
+```
+openjdk version "1.8.0_362"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.14.15) (build 1.8.0_362-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.14.15) (build 25.362-b01, mixed mode)
+```
+
+# features
+## Runtime
+1. Add Alibaba Dragonwell vendor specific JDK_TOOLS_OPTIONS: DRAGONWELL_JAVA_TOOL_OPTIONS and DRAGONWELL_JAVA_TOOL_OPTIONS_JDK_ONLY. If set "DRAGONWELL_JAVA_TOOL_OPTIONS_JDK_ONLY" to true,  the "DRAGONWELL_JAVA_TOOL_OPTIONS" has no effect on JDK tools like jps,jmap,jstat.
+2. Wisp: Aligning Socket.isConnected() behavior with the normal OpenJDK's ServerSocket.accept().
+## JIT
+1. Add a new VM option 'MemNodeLoopContinueThres' to workaround the dead loop problem existing in c2. The default value is 200.
+## aarch64
+1. Some crash due to weak memory model fixed.
+
+# Commit logs
+|                                                  summary                                                   |                              cr                               |
+|------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------|
+|[Misc] Update version                                                                                       |[Issue#301]( https://github.com/alibaba/dragonwell8/issues/301)|
+| [Misc] Adding barriers on JVM              | [Issue#457]( https://github.com/alibaba/dragonwell8/issues/457) |
+|[JIT] Fix a deadloop in c2 compiler                                                                         |[Issue#455]( https://github.com/alibaba/dragonwell8/issues/455)|
+|[Misc] Add vendor specific java tool options: DRAGONWELL_JAVA_TOOL_OPTIONS                                  |[Issue#330]( https://github.com/alibaba/dragonwell8/issues/330)|
+|[Wisp] Keep aligning Socket.isConnected() with the normal OpenJDK returning result for ServerSocket.accept()|[Issue#437]( https://github.com/alibaba/dragonwell8/issues/437)|
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Alibaba Dragonwell 8.13.14-GA
 ```
 openjdk version "1.8.0_352"
