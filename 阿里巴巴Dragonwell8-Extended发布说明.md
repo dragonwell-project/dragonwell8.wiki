@@ -1,3 +1,48 @@
+# Alibaba Dragonwell 8.16.17-GA
+```
+openjdk version "1.8.0_382"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.16.17) (build 1.8.0_382-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.16.17) (build 25.382-b01, mixed mode)
+```
+# Feature
+## GC
+- 默认GC算法从CMS切换为PS
+
+## Misc
+- aarch64架构下默认ReservedCodeCacheSize从128m增大到240m，与其他架构相同
+
+## EagerAppCDS
+- 移植CDS和QuickStart框架到Dragonwell8上。<br/>
+- 修复了QuickStart框架代码在windows上导致编译失败的问题。<br/>
+- 增加了跳过boot classpath检查的JVM选项。<br/>
+- 修复了生成boot classpath过滤了zip文件的问题。
+
+# 提交记录
+|                                     summary                                      |                                     cr                                     |
+|----------------------------------------------------------------------------------|----------------------------------------------------------------------------|
+|[Misc] Update version                                                             |[Issue#301]( https://github.com/dragonwell-project/dragonwell8/issues/301)  |
+|[EagerAppCDS] fix bugs related to EagerAppCDS                                     |[Issue#571]( https://github.com/dragonwell-project/dragonwell8/issues/571)  |
+|[Misc] fix test TestDefaultCodeCacheSize failure                                  |[Issue#579]( https://github.com/dragonwell-project/dragonwell8/issues/579) |
+|[Misc] fix test TestNoMinidumpAtFullGC.java failure (#578)                        |[Issue#577]( https://github.com/dragonwell-project/dragonwell8/issues/577)  |
+|[Misc] fix testPrintYoungGenHisto.sh intermittently fail                          |[Issue#569]( https://github.com/dragonwell-project/dragonwell8/issues/569)  |
+|[Misc] Enlarge default ReservedCodeCacheSize in aarch64 from 128m to … (#568)     |[Issue#567]( https://github.com/dragonwell-project/dragonwell8/issues/567)|
+|[Misc] change default gc in aarch64 from CMS to PS                                |[Issue#561]( https://github.com/alibaba/dragonwell8/issues/561)             |
+|[EagerAppCDS] 1. fix strlen usage 2. change the impl of bootclasspath check in cds|[#Issue559](https://github.com/alibaba/dragonwell8/issues/559)  |
+|[EagerAppCDS] fix bug 1.jstat stdout extra info 2.filter zip for bootcp           |[#Issue557](https://github.com/alibaba/dragonwell8/issues/557)                                                                       |
+|[EagerAppCDS] Add EagerAppCDS Support for JDK8                                    |[#Issue552](https://github.com/alibaba/dragonwell8/issues/552)  |
+|[Misc] Add aarch64 build/test in acitons                                          |[Issue#548]( https://github.com/alibaba/dragonwell8/issues/548)             |
+
+
+
+
+
+
+
+
+
+
+
+
 # Alibaba Dragonwell 8.15.16-GA
 ```
 openjdk version "1.8.0_372"
