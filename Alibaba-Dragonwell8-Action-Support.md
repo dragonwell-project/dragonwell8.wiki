@@ -5,6 +5,7 @@
 # Usage
 
 [Alibaba Dragonwell Usage](https://github.com/actions/setup-java/blob/main/docs/advanced-usage.md#alibaba-dragonwell)
+
 **NOTE:** Alibaba Dragonwell only provides jdk.
 
 ## java-version is defined as major version
