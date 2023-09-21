@@ -21,6 +21,7 @@ steps:
 ```
 The result of the above code
 ![image](https://dragonwell.oss-cn-shanghai.aliyuncs.com/images/actions-dw8-1.jpg)
+
 ##java-version is defined as a specific version number
 Then the corresponding version of dragonwell will be obtained.
 ```
