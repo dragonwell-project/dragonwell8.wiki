@@ -1,9 +1,11 @@
 # Use Dragonwell8 in Github workflow
 
 ## Repositories
- [https://github.com/actions/setup-java](https://github.com/actions/setup-java)
+
+[https://github.com/actions/setup-java](https://github.com/actions/setup-java)
 
 ## Usage
+
 [Alibaba Dragonwell Usage](https://github.com/actions/setup-java/blob/main/docs/advanced-usage.md#alibaba-dragonwell)
 **NOTE:** Alibaba Dragonwell only provides jdk.
 
