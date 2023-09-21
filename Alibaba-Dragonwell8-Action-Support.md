@@ -1,15 +1,13 @@
-# Use Dragonwell8 in Github workflow
-
-## Repositories
+# Repositories
 
 [https://github.com/actions/setup-java](https://github.com/actions/setup-java)
 
-## Usage
+# Usage
 
 [Alibaba Dragonwell Usage](https://github.com/actions/setup-java/blob/main/docs/advanced-usage.md#alibaba-dragonwell)
 **NOTE:** Alibaba Dragonwell only provides jdk.
 
-### java-version is defined as major version
+## java-version is defined as major version
 Then the latest version of dragonwell of the major version will be obtained.
 ```
 steps:
@@ -21,7 +19,7 @@ steps:
 - run: java -version
 ```
 The result of the above code
-###java-version is defined as a specific version number
+##java-version is defined as a specific version number
 Then the corresponding version of dragonwell will be obtained.
 ```
 steps:
