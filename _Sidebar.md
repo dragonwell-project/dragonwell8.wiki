@@ -13,6 +13,7 @@
     * [用户指南](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8%E7%94%A8%E6%88%B7%E6%8C%87%E5%8D%97)
     * [Standard版本发布说明](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8-Standard%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E)
     * [Extended版本发布说明](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8-Extended%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E)
+    * [QuickStart框架使用指南](https://github.com/dragonwell-project/dragonwell8/wiki/QuickStart%E6%A1%86%E6%9E%B6%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
     * [常见问题](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
     * [Alibaba Dragonwell支持](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell%E6%94%AF%E6%8C%81)
 * Developer Docs
