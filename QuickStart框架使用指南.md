@@ -67,9 +67,9 @@ EagerAppCDS本身配置了一些常用的ClassLoader，但是如果用户自定�
 ### 补充说明
 #### 工具补充
 
-1. 我们提供了 ** jcmd ** 的相关命令以供用户手动dump：
+1. 除了进程退时时触发dump以外,还可以通过jcmd供用户手动dump：
 - 使用 `jcmd <pid> QuickStart.dump` 命令来非交互式做 dump，只会生效一次。（如果不使用 jcmd，那么默认会在用户进程退出时做dump）
-2. 进程可以通过读取 ** 环境变量 ** 来获取QuickStart是否生效以及当前运行的角色
+2. 进程可以通过读取环境变量来获取QuickStart是否生效以及当前运行的角色
 - 在进程内读取 `ALIBABA_QUICKSTART_ROLE` 这个环境变量：
    - a. 如果没检索到此变量，说明 quickstart 没生效
    - b. 如果检查到 `TRACER`/`REPLAYER`/`NORMAL` 这些字符串，都说明 quickstart 生效了。其中 
