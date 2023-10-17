@@ -23,9 +23,9 @@
 通过增加`-Xquickstart`参数体验QuickStart的加速启动效果。
 ```git
 # Trace阶段： 第一次运行生成dump文件，用于后续加速启动（也可以直接运行java类而非jar包）
-<Alibaba-Dragonwell11>/bin/java -Xquickstart:verbose -jar <jar-name>
+<Alibaba-Dragonwell8>/bin/java -Xquickstart:verbose -jar <jar-name>
 # Replay阶段： 此后（第二次以及之后）运行使用dump文件，达成快速启动
-<Alibaba-Dragonwell11>/bin/java -Xquickstart:verbose -jar <jar-name>
+<Alibaba-Dragonwell8>/bin/java -Xquickstart:verbose -jar <jar-name>
 ```
 #### 参数说明
 **使用QuickStart框架的java参数的格式是：-Xquickstart[:option,...]，用户可以通过**`-Xquickstart:help`**查看细节说明**
@@ -100,5 +100,4 @@ CDS加速的是Class加载的性能，如果启动过程中加载的类数量不
 | JavaAgent对类做了redefine或者transform | javaagent可以通过命令行参数或者动态的attach。<br/>命令行参数检查是否有-javaagent<br/>动态attach可以检查一下是否运行有其它java进程 | 无法规避。由于transform实际上修改了Class,会导致Class以及相关的子类都会失效，可能会影响大量的类无法加速。<br/>可以通过尽量减少不必要的transform来缓解 |
 | jar的文件大小或者时间发生了变化 | 检查日志中quickstart是否有相关的warning或者error | 要确保jar大小以及修改时间与dump时的一致性 |
 | 业务应用的 ClassLoader 没有被注册在 EagerAppCDS 的配置文件中（我们已经生成了规则自动注册了包括 tomcat 的`WebappClassLoader`、springboot 的 `LaunchedURLClassLoader`等等。但是业务应用完全可以自定义自己的 classloaders。这样这些不在白名单的 loaders 不会被 EagerAppCDS 识别。 | 业务应用自身熟悉自己定义的 classloader 的话，可以识别出来；以及如果非以上原因的情况下加速效果不好的话，可以考虑这点。 | 1. 可以通过`com.alibaba.util.Utils.registerClassLoader(ClassLoader loader, String name)`这个 API 给自定义的某个 classloader **对象（注意是对象级别）** 注册一个独一无二的自定义名称，这样 EagerAppCDS 就可以识别这个我们自定义的 classloader。<br/>2. 写一个 xml 的配置文件来让EagerAppCDS 自动识别。这种方法可以避免侵入业务代码。
- |
 
