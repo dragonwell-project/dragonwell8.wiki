@@ -1,3 +1,32 @@
+# Alibaba Dragonwell 8.17.18-GA
+```
+openjdk version "1.8.0_392"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.17.18) (build 1.8.0_392-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.17.18) (build 25.392-b01, mixed mode)
+
+```
+# 特性
+## EagerAppCDS
+- 去除cld中的lambda使用
+- 修复windows构建失败
+- 修复cld中definePackage的错误
+- EagerAppCDS额外增加路径替换功能：用户需要设置-Dcom.alibaba.cds.cp.reloc.envs表示需要替换的环境变量，这个变量替换会作用于cds中的trace阶段中记录的classpath路径，e.g. - Trace阶段：用户设置了-Dcom.alibaba.cds.cp.reloc.envs=ABC,DEF; export ABC="ABC"; export DEF="DEF"，在第一次运行时，cds记录了classpath是ABC/xxx.jar;DEF/yyy.jar - Replay阶段：当用户使用CDS再次运行程序时，如果export ABC="abc"; export DEF="def"，则在校验时，CDS会自动寻找abc/xxx.jar和def/yyy.jar来进行验证
+## Wisp
+- 禁止了针对slowdebug模式的wisp jtreg测试用例在其他版本下的测试
+## JIT
+- 修复C2偶尔清除RootNode的bug
+# 提交记录
+|                            summary                             |                                    cr                                    |
+|----------------------------------------------------------------|--------------------------------------------------------------------------|
+|[Misc] Update version                                           |[Issue#301]( https://github.com/dragonwell-project/dragonwell8/issues/301)|
+|[EagerAppCDS] fix bug caused by using lambda in ClassLoader.java|[Issue#603]( https://github.com/dragonwell-project/dragonwell8/issues/603)|
+|[Wisp] only test c1 assertion failure in slowdebug mode         |[Issue#605]( https://github.com/dragonwell-project/dragonwell8/issues/605)|
+|[EagerAppCDS] fix build failure on windows                      |[Issue#601]( https://github.com/dragonwell-project/dragonwell8/issues/601)|
+|[EagerAppCDS] fix bug: definePackage should check cld's parent  |[Issue#598]( https://github.com/dragonwell-project/dragonwell8/issues/598)|
+|[EagerAppCDS] enable classpath change by replacing given env var|[Issue#595]( https://github.com/dragonwell-project/dragonwell8/issues/595)|
+|[JIT] avoid clear root in MemNode::can_see_stored_value()       |[CR#594](https://github.com/dragonwell-project/dragonwell8/pull/594)      |
+
+
 # Alibaba Dragonwell 8.16.17-GA
 ```
 openjdk version "1.8.0_382"
