@@ -76,6 +76,11 @@ EagerAppCDS本身配置了一些常用的ClassLoader，但是如果用户自定�
       - I. `TRACER` 说明 quickstart 在 trace 的步骤中；
       - II. `REPLAYER` 说明 quickstart 在 replay 的过程中；
       - III. 如果是 `NORMAL` 说明当前在 quickstart 的一个特殊中间流程中，可以不用特殊处理。
+#### 路径替换功能
+在8.17.18版本后额外增加路径替换功能：用户需要设置`-Dcom.alibaba.cds.cp.reloc.envs` 表示需要替换的环境变量，这个变量替换会作用于cds中的trace阶段中记录的classpath路径，e.g.
+- Trace阶段：用户设置了`-Dcom.alibaba.cds.cp.reloc.envs=ABC,DEF; export ABC="ABC"; export DEF="DEF";` ，在第一次运行时，cds记录了classpath是ABC/xxx.jar;DEF/yyy.jar
+- Replay阶段：当用户使用CDS再次运行程序时，如果`export ABC="abc"; export DEF="def"` ，则在校验时，CDS会自动寻找abc/xxx.jar和def/yyy.jar来进行验证
+
 #### 报错处理
 | 报错名称 | 错误描述 | 原因 | 解决 |
 | --- | --- | --- | --- |
