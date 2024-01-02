@@ -1,3 +1,32 @@
+# Alibaba Dragonwell 8.17.18-GA
+```
+openjdk version "1.8.0_392"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.17.18) (build 1.8.0_392-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.17.18) (build 25.392-b01, mixed mode)
+
+```
+# Feature
+## EagerAppCDS
+- remove the usage of lambda in ClassLoader.java
+- fix windows build failure
+- fix the bug in cld's definePackage
+- EagerAppCDS adds path replacement function: Users need to set -Dcom.alibaba.cds.cp.reloc.envs to represent the environment variables that need to be replaced. This variable replacement will affect the classpath path recorded in the trace phase of CDS, e.g. -Trace: The user has set -Dcom.alibaba.cds.cp.eloc.envs=ABC,DEF; export ABC="ABC"; export DEF="DEF", during the first run, cds recorded the classpath as ABC/xxx. jar;DEF/yyy.jar -Replay: When the user runs the program again using CDS, export ABC="abc" and export DEF="def", CDS will automatically search for abc/xxx.jar and def/yyy.jar during verification
+## Wisp
+- disable a jtreg test in release mode and fastdebug mode
+## JIT
+- Fixed the bug that C2 occasionally clears the RootNode.
+# Commit logs
+|                            summary                             |                                    cr                                    |
+|----------------------------------------------------------------|--------------------------------------------------------------------------|
+|[Misc] Update version                                           |[Issue#301]( https://github.com/dragonwell-project/dragonwell8/issues/301)|
+|[EagerAppCDS] fix bug caused by using lambda in ClassLoader.java|[Issue#603]( https://github.com/dragonwell-project/dragonwell8/issues/603)|
+|[Wisp] only test c1 assertion failure in slowdebug mode         |[Issue#605]( https://github.com/dragonwell-project/dragonwell8/issues/605)|
+|[EagerAppCDS] fix build failure on windows                      |[Issue#601]( https://github.com/dragonwell-project/dragonwell8/issues/601)|
+|[EagerAppCDS] fix bug: definePackage should check cld's parent  |[Issue#598]( https://github.com/dragonwell-project/dragonwell8/issues/598)|
+|[EagerAppCDS] enable classpath change by replacing given env var|[Issue#595]( https://github.com/dragonwell-project/dragonwell8/issues/595)|
+|[JIT] avoid clear root in MemNode::can_see_stored_value()       |[CR#594](https://github.com/dragonwell-project/dragonwell8/pull/594)      |
+
+
 # Alibaba Dragonwell 8.16.17-GA
 ```
 openjdk version "1.8.0_382"
