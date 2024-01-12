@@ -64,7 +64,7 @@ com.alibaba.jwarmup.JWarmUp.notifyApplicationStartUpIsDone()
 
 Java Flight Recorder (JFR) 是一款用于收集Java应用运行过程中的诊断及性能数据的工具，目前已经被集成进Alibaba Dragonwell中。在使用默认配置的情况下，JFR带来的额外开销将小于2%，因此可以用在生产环境。
 
-Alibaba Dragonwell通过参数EnableJFR来控制是否打开JFR功能，默认关闭。你可以使用 ‘-XX:+EnableJFR’ 开启JFR，如：
+Alibaba Dragonwell在8.12.16版本之前（包括8.12.16）通过参数EnableJFR来控制是否打开JFR功能，默认关闭；在8.12.16之后的版本移除了此选项。你可以使用 ‘-XX:+EnableJFR’ 开启JFR，如：
 ```
 java -XX:+EnableJFR -XX:StartFlightRecording=duration=1m,filename=rec.jfr MyApp
 ```
