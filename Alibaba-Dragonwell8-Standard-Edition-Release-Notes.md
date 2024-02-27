@@ -1,3 +1,17 @@
+# Alibaba Dragonwell 8.18.19-GA
+```
+openjdk version "1.8.0_402"
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition 8.18.19) (build 1.8.0_402-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition 8.18.19) (build 25.402-b01, mixed mode)
+
+```
+# Commit logs
+|                                  summary                                  |                                    cr                                    |
+|---------------------------------------------------------------------------|--------------------------------------------------------------------------|
+|[Misc] Update version                                                      |[Issue#301]( https://github.com/dragonwell-project/dragonwell8/issues/301)|
+|Merge pull request #616 from dragonwell-project/dragonwell_standard-8.18.19|[CR#616](https://github.com/dragonwell-project/dragonwell8/pull/616)      |
+
+
 # Alibaba Dragonwell 8.17.18-GA
 ```
 openjdk version "1.8.0_392"
