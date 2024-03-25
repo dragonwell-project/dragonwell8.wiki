@@ -1,3 +1,18 @@
+# Alibaba Dragonwell 8.18.19-GA
+```
+openjdk version "1.8.0_402"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.18.19) (build 1.8.0_402-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.18.19) (build 25.402-b01, mixed mode)
+
+```
+# 提交记录
+|                              summary                               |                                    cr                                    |
+|--------------------------------------------------------------------|--------------------------------------------------------------------------|
+|[Misc] Update version                                               |[Issue#301]( https://github.com/dragonwell-project/dragonwell8/issues/301)|
+|[EagerAppCDS] fix testcases due to upstream updates                 |[Issue#618](https://github.com/dragonwell-project/dragonwell8/pull/618)   |
+|[EagerAppCDS] Enhancement for support apps with fixed jmxremote port|[Issue#613]( https://github.com/dragonwell-project/dragonwell8/issues/613)|
+
+
 # Alibaba Dragonwell 8.17.18-GA
 ```
 openjdk version "1.8.0_392"
