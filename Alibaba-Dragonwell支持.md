@@ -13,4 +13,5 @@ LTS版本Maintenance/Security的更新，Alibaba Dragonwell将保持和OpenJDK�
 |----------| :-------------:|:-------------:|
 |   8  | [Extended](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8-Extended%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E),[Standard](https://github.com/alibaba/dragonwell8/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell8-Standard%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E)          | 至少2026年6月 |
 |  11  | [Extended](https://github.com/alibaba/dragonwell11/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell11-Extended%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E),[Standard](https://github.com/alibaba/dragonwell11/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell11-Standard%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E)              | 至少2027年9月 |
-|  17  | [Standard](https://github.com/alibaba/dragonwell17/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell17-Standard%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E)              | 至少2029年9月 |
+|  17  | [Standard](https://github.com/alibaba/dragonwell17/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell17-Standard%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E)              | 至少2027年9月 |
+|  21  | [Standard](https://github.com/dragonwell-project/dragonwell21/wiki/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4Dragonwell21-Standard%E5%8F%91%E5%B8%83%E8%AF%B4%E6%98%8E)              | 至少2029年11月 |
