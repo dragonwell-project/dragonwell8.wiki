@@ -13,4 +13,6 @@ The below table summarizes Dragonwell's support calendar：
 |----------|:-------------:|:-------------:|
 |   8  | [Extended](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Extended-Edition-Release-Notes),[Standard](https://github.com/alibaba/dragonwell8/wiki/Alibaba-Dragonwell8-Standard-Edition-Release-Notes)           | At Least Jun 2026  |
 |  11  | [Extended](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-Extended-Edition-Release-Notes),[Standard](https://github.com/alibaba/dragonwell11/wiki/Alibaba-Dragonwell-11-Standard-Edition-Release-Notes)        | At Least Sep 2027  |
-|  17  | [Standard](https://github.com/alibaba/dragonwell17/wiki/Alibaba-Dragonwell-17-Standard-Edition-Release-Notes)| At Least Sep 2029 |
+|  17  | [Standard](https://github.com/alibaba/dragonwell17/wiki/Alibaba-Dragonwell-17-Standard-Edition-Release-Notes)| At Least Sep 2027 |
+|  21  | [Standard](https://github.com/dragonwell-project/dragonwell21/wiki/Alibaba-Dragonwell-21-Standard-Edition-Release-Notes)| At Least Nov 2029 |
+
