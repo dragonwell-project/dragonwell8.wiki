@@ -1,3 +1,11 @@
+# Alibaba Dragonwell 8.19.20-GA
+```
+openjdk version "1.8.0_412"
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition 8.19.20) (build 1.8.0_412-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition 8.19.20) (build 25.412-b01, mixed mode)
+
+```
+
 # Alibaba Dragonwell 8.18.19-GA
 ```
 openjdk version "1.8.0_402"
