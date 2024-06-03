@@ -1,3 +1,21 @@
+# Alibaba Dragonwell 8.19.20-GA
+```
+openjdk version "1.8.0_412"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.19.20) (build 1.8.0_412-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.19.20) (build 25.412-b01, mixed mode)
+
+```
+## 提交记录
+|                                  summary                                  |                                    cr                                    |
+|---------------------------------------------------------------------------|--------------------------------------------------------------------------|
+|[Misc] Update version                                                      |[Issue#301]( https://github.com/dragonwell-project/dragonwell8/issues/301)|
+|Merge pull request #631 from dragonwell-project/dragonwell_extended-8.19.20|[CR#631](https://github.com/dragonwell-project/dragonwell8/pull/631)      |
+|Merge pull request #635 from lingjun-cg/master                             |[CR#635](https://github.com/dragonwell-project/dragonwell8/pull/635)      |
+|[Misc] Remove the obsoleted testcase: coroutine/c1AssertFailTest.sh        |[Issue#634]( https://github.com/dragonwell-project/dragonwell8/issues/634)|
+|[JFR] fix complie errors for a jfr testcase                                |[Issue#620]( https://github.com/dragonwell-project/dragonwell8/issues/620)|
+|[GC] fix complie errors for elastic-heap and jfr testcase                  |[Issue#620]( https://github.com/dragonwell-project/dragonwell8/issues/620)|
+
+
 # Alibaba Dragonwell 8.18.19-GA
 ```
 openjdk version "1.8.0_402"
