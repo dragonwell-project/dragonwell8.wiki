@@ -34,7 +34,7 @@ A: 目前Dragonwell支持Java8，11，17，21等LTS版本。
 
 9. 如何在Windows/MacOS开发环境使用 Alibaba Dragonwell？
 
-A: 在Windows上， Dragownell提供了JDK版本以方便在Windows上开发环境使用。MacOS操作系统上，对于希望基于Alibaba Dragonwell的功能来构建自己应用的开发者来说，我们提供了额外的API Jars包来协助你们的开发过程。这些API Jars包请从[这里](https://github.com/alibaba/dragonwell8/releases)下载，用户可以在IDE中把这些jar包导入到项目class path里。另外，如果你的项目使用了maven，请确保jar包被放置到如下正确的位置, 并且在pom文件中增加下列合适的依赖。
+A: 在Windows上，Dragownell提供了JDK版本以方便在开发环境使用。MacOS操作系统上，对于希望基于Alibaba Dragonwell的功能来构建自己应用的开发者来说，我们提供了额外的API Jars包来协助你们的开发过程。这些API Jars包请从[这里](https://github.com/alibaba/dragonwell8/releases)下载，用户可以在IDE中把这些jar包导入到项目class path里。另外，如果你的项目使用了maven，请确保jar包被放置到如下正确的位置, 并且在pom文件中增加下列合适的依赖。
 ```
 $HOME/.m2/repository/com/alibaba/dragonwell/java8-api/8.0.0/java8-api-8.0.0.jar
 $HOME/.m2/repository/jdk/jfr/1.0.0/jfr-1.0.0.jar
