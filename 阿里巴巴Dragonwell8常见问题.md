@@ -22,9 +22,7 @@ A: Dragonwell使用与OpenJDK一样的license发布，您可以从该项目的Gi
 
 A: 请前往项目的Github页面(github.com/alibaba/dragonwell)提交issue获取支持，社区的开发者们会跟进.
 
-您也可以通过扫描下面的二维码加入Dragonwell 钉钉 群参与技术讨论以寻求支持。
-
-[[/images/dingtalk_group_QR.png|钉钉群“Dragonwell User Support”]]
+您也可以通过搜索钉钉群号[35434688]加入Dragonwell 钉钉 群参与技术讨论以寻求支持。
 
 7. Q: Dragonwell支持哪些操作系统?
 
