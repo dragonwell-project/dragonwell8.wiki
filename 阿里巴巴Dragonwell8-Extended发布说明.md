@@ -1,3 +1,41 @@
+# Alibaba Dragonwell 8.20.21-GA
+```
+openjdk version "1.8.0_422"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.20.21) (build 1.8.0_422-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.20.21) (build 25.422-b01, mixed mode)
+
+```
+## 特性
+### Backport
+#### Misc
+- 8334441: 移植了上游对ca相关测试的要求
+- 8261354: MethodIteratorHost 报错SIGSEGV， 出现jvm crash
+#### JIT
+- 6563994: 修复JIT编译时处理redefine class时的bug
+#### Runtime
+- 8166197: aarch64下G1在Full GC时可能会发生hang
+### Runtime
+#### java.math
+- 优化了BigDecimal类在大数据场景下的性能，可通过UseBigDecimalOpt使用本优化
+### GC
+#### ParallelGC
+- 优化了重IO场景下的表现，可通过UseIOPrioritySizePolicy使用本优化
+## 提交记录
+|                                                summary                                                |                                    cr                                    |
+|-------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
+|[Misc] Update version                                                                                  |[Issue#301]( https://github.com/dragonwell-project/dragonwell8/issues/301)|
+|[Backport] 8334441: Mark tests in jdk_security_infra group as manual                                   |[Issue#669]( https://github.com/dragonwell-project/dragonwell8/issues/669)|
+|[Misc] optimize BigDecimal.divide                                                                      |[Issue#665]( https://github.com/dragonwell-project/dragonwell8/issues/665)|
+|[GC] Fix option type in IOPrioritySizePolicy                                                           |[CR#663]( https://github.com/dragonwell-project/dragonwell8/pull/663)     |
+|[GC] Add IO related size policy for Parallel GC                                                        |[CR#662]( https://github.com/dragonwell-project/dragonwell8/pull/662)     |
+|[Backport] 6563994: assert(wf.check_method_context(ctxk, m), "proper context") failed                  |[Issue#656]( https://github.com/dragonwell-project/dragonwell8/issues/656)|
+|[Misc] Support build with gcc 10                                                                       |[Issue#654]( https://github.com/dragonwell-project/dragonwell8/issues/654)|
+|[Misc] Reduce runner permissions                                                                       |[Issue#651]( https://github.com/dragonwell-project/dragonwell8/issues/651)|
+|[Backport] 8166197: assert(RelaxAssert \|\| w != Thread::current()->_MutexEvent) failed: invariant (#648)|[Issue#647]( https://github.com/dragonwell-project/dragonwell8/issues/647)|
+|[EagerAppCDS] fix bug by clearing buffer before using                                                  |[Issue#646]( https://github.com/dragonwell-project/dragonwell8/issues/646)|
+|[Backport] 8261354: SIGSEGV at MethodIteratorHost                                                      |[CR#642]( https://github.com/dragonwell-project/dragonwell8/pull/642)     |
+
+
 # Alibaba Dragonwell 8.19.20-GA
 ```
 openjdk version "1.8.0_412"
