@@ -1,3 +1,19 @@
+# Alibaba Dragonwell 8.23.22-GA
+```
+openjdk version "1.8.0_432"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.23.22) (build 1.8.0_432-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.23.22) (build 25.432-b01, mixed mode)
+
+```
+## Commit logs
+|                                            summary                                            |                                    cr                                    |
+|-----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
+|[Misc] Update version                                                                          |[Issue#301]( https://github.com/dragonwell-project/dragonwell8/issues/301)|
+|[Misc] Problemlist compiler/tiered/LevelTransitionTest.java                                    |[Issue#469]( https://github.com/dragonwell-project/dragonwell8/issues/469)|
+|[JFR] Test jfr/event/gc/detailed/TestPromotionFailedEventWithParallelScavenge.java crash (#691)|[Issue#690]( https://github.com/dragonwell-project/dragonwell8/issues/690)|
+|[GC] Fix data type in IOPrioritySizePolicy                                                     |[Issue#672]( https://github.com/dragonwell-project/dragonwell8/issues/672)|
+
+
 # Alibaba Dragonwell 8.20.21-GA
 ```
 openjdk version "1.8.0_422"
