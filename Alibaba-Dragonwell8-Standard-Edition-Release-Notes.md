@@ -1,3 +1,17 @@
+# Alibaba Dragonwell 8.24.23-GA
+```
+openjdk version "1.8.0_442"
+OpenJDK Runtime Environment (Alibaba Dragonwell Standard Edition 8.24.23) (build 1.8.0_442-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Standard Edition 8.24.23) (build 25.442-b01, mixed mode)
+
+```
+## Commit logs
+|                          summary                          |                                    cr                                    |
+|-----------------------------------------------------------|--------------------------------------------------------------------------|
+|[Misc] Update version                                      |[Issue#301]( https://github.com/dragonwell-project/dragonwell8/issues/301)|
+|[Misc] Problemlist compiler/tiered/LevelTransitionTest.java|[Issue#469]( https://github.com/dragonwell-project/dragonwell8/issues/469)|
+
+
 # Alibaba Dragonwell 8.23.22-GA
 ```
 openjdk version "1.8.0_432"
