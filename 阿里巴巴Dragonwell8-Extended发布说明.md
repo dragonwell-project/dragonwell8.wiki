@@ -1,3 +1,16 @@
+# Alibaba Dragonwell 8.27.26-GA
+```
+openjdk version "1.8.0_472"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.27.26) (build 1.8.0_472-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.27.26) (build 25.472-b01, mixed mode)
+
+```
+## 提交记录
+|       summary       |                                    cr                                    |
+|---------------------|--------------------------------------------------------------------------|
+|[Misc] Update version|[Issue#301]( https://github.com/dragonwell-project/dragonwell8/issues/301)|
+
+
 # Alibaba Dragonwell 8.26.25-GA
 ```
 openjdk version "1.8.0_462"
