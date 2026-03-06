@@ -1,3 +1,23 @@
+# Alibaba Dragonwell 8.28.27-GA
+```
+openjdk version "1.8.0_482"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.28.27) (build 1.8.0_482-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.28.27) (build 25.482-b01, mixed mode)
+
+```
+## 特性
+### JIT
+#### AI-Ext
+- 支持 AI Extension（AI 增强版）特性，专为 AI、大数据场景设计，可将 Spark TPC-DS 性能提升 5%+。
+## 提交记录
+|                    summary                    |                                    cr                                    |
+|-----------------------------------------------|--------------------------------------------------------------------------|
+|[Misc] Update version                          |[Issue#301]( https://github.com/dragonwell-project/dragonwell8/issues/301)|
+|[JIT] Fix build issues on Windows              |[Issue#748]( https://github.com/dragonwell-project/dragonwell8/issues/748)|
+|[JIT] Fix compilation issues about AI-Extension|[Issue#746]( https://github.com/dragonwell-project/dragonwell8/issues/746)|
+|[JIT] Introduce AI-Extension                   |[Issue#739]( https://github.com/dragonwell-project/dragonwell8/issues/739)|
+
+
 # Alibaba Dragonwell 8.27.26-GA
 ```
 openjdk version "1.8.0_472"
