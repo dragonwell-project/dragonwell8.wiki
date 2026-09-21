@@ -1,3 +1,18 @@
+# Alibaba Dragonwell 8.30.29-GA
+```
+openjdk version "1.8.0_502"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.30.29) (build 1.8.0_502-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.30.29) (build 25.502-b01, mixed mode)
+
+```
+## 提交记录
+|                      summary                      |                                    cr                                    |
+|---------------------------------------------------|--------------------------------------------------------------------------|
+|[Misc] Update version                              |[Issue#301]( https://github.com/dragonwell-project/dragonwell8/issues/301)|
+|[Misc] Modify the way to get maven3 binary         |[Issue#761]( https://github.com/dragonwell-project/dragonwell8/issues/761)|
+|[Backport] 8268801: Improve PKCS attribute handling|[CR#768](https://github.com/dragonwell-project/dragonwell8/issues/768)    |
+
+
 # Alibaba Dragonwell 8.29.28-GA
 ```
 openjdk version "1.8.0_492"
